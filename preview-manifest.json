@@ -1,0 +1,12 @@
+{
+  "preview": "AutoBridge R20 clean WordPress static snapshot",
+  "source": "AutoBridge-R20-r4-review-20261204-localized.zip",
+  "source_sha256": "49b0d3f07b0f2a42ae561d1f3bcc2cb5b567b66abd7337c6e2205d8aec875765",
+  "wordpress_package": "AutoBridge-R20-clean-wordpress-20261209.zip",
+  "wordpress_package_sha256": "834fa625df6bc93de34c1af9cec4cf9deeeab69664c48f18ebccbc87de5c9bc3",
+  "formal_urls": 636,
+  "published_objects": 25,
+  "languages": ["en","ar","de","es","fr","id","ja","ko","pt-br","th","vi","zh"],
+  "indexable": false,
+  "note": "GitHub Pages cannot run WordPress or PHP. This is a static snapshot for review only."
+}
