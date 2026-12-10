@@ -75,5 +75,46 @@
 		onScroll();
 	}
 
+	// Owner-approved WhatsApp handoff. Keep the visible form markup and button
+	// styling; the browser opens WhatsApp in a new tab with the entered details.
+	var whatsappNumber = '8618696848703';
+	var fieldValue = function (form, name) {
+		var field = form.elements.namedItem(name);
+		return field ? String(field.value || '').trim() : '';
+	};
+	var openWhatsApp = function (message) {
+		var url = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message);
+		var link = document.createElement('a');
+		link.href = url;
+		link.target = '_blank';
+		link.rel = 'noopener noreferrer';
+		link.style.display = 'none';
+		document.body.appendChild(link);
+		link.click();
+		document.body.removeChild(link);
+	};
+	var quoteForms = document.querySelectorAll('.quote-form[data-whatsapp="1"]');
+	Array.prototype.forEach.call(quoteForms, function (form) {
+		form.addEventListener('submit', function (event) {
+			event.preventDefault();
+			var lines = ['New sourcing inquiry'];
+			[['Name', 'name'], ['Quantity', 'quantity'], ['Brand', 'brand'], ['Model', 'model'], ['Country', 'country']].forEach(function (row) {
+				var value = fieldValue(form, row[1]);
+				if (value) { lines.push(row[0] + ': ' + value); }
+			});
+			lines.push('Page: ' + window.location.href);
+			openWhatsApp(lines.join('\n'));
+		});
+	});
+	var contactForms = document.querySelectorAll('.abd-contact-form[data-whatsapp="1"]');
+	Array.prototype.forEach.call(contactForms, function (form) {
+		form.addEventListener('submit', function (event) {
+			event.preventDefault();
+			var topicField = form.elements.namedItem('abd_topic');
+			var topic = topicField && topicField.options[topicField.selectedIndex] ? topicField.options[topicField.selectedIndex].text : '';
+			var lines = ['New contact message', 'Name: ' + fieldValue(form, 'abd_name'), 'Email: ' + fieldValue(form, 'abd_email'), 'Topic: ' + topic, '', fieldValue(form, 'abd_message')];
+			openWhatsApp(lines.join('\n'));
+		});
+	});
 
 })();
