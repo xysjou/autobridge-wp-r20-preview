@@ -3851,7 +3851,7 @@
       "status": "notice"
     }
   ],
-  "candidate_commit": "3091193648e6a82edbec73b83efd2fa8afc3a451",
+  "candidate_commit": "8661e8ba8f4fc49b0e11589d5e954f5bde927482",
   "candidate_release": "https://github.com/xysjou/autobridge-drive-ops/releases/tag/r20-wp-candidate-20261210c",
   "candidate_zip_size": 42296905,
   "frozen_candidate_b_sha256": "eb5e31fec55a85e36b16e66ff73effceb09bdc72255e54bdafe26f4cd6ba8d9f",
