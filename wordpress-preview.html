@@ -1,45 +1,13 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>AutoBridge R20 Clean WordPress — 预览说明</title>
-<style>
-body{margin:0;background:#f4f1ea;color:#0d1b2a;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-main{max-width:920px;margin:0 auto;padding:48px 24px 80px}
-h1{font:700 38px/1.15 Georgia,serif;margin:0 0 12px}
-h2{font:700 24px/1.3 Georgia,serif;margin:36px 0 12px}
-p,li{max-width:760px}
-code{background:#e8e3d8;padding:2px 6px;border-radius:3px}
-.box{background:#fff;border:1px solid #d8d1c2;padding:20px 22px;margin:20px 0}
-a{color:#9a5b00}
-</style>
-</head>
-<body>
-<main>
-<p style="letter-spacing:.18em;font-size:12px;color:#9a5b00">AUTOBRIDGE · WORDPRESS REBUILD</p>
-<h1>R20 Clean WordPress 预览</h1>
-<p>这是基于 Owner 确认的 <strong>AutoBridge-R20-r4-review-20261204-localized.zip</strong> 重建的 WordPress 内容与主题静态快照。它不是生产环境，也不是 GitHub Pages 上运行的 WordPress 后台。</p>
-<div class="box">
-<strong>预览边界</strong>
-<ul>
-<li>GitHub Pages 只能托管静态 HTML；WordPress 后台、数据库和 PHP 不在 Pages 上运行。</li>
-<li>完整 WordPress 包在 GitHub Release 中，按 README 用 Docker 或 PHP 8.2 + MariaDB 10.11 安装。</li>
-<li>本快照全站 <code>noindex, nofollow</code>，不会进入 Google 索引。</li>
-</ul>
-</div>
-<h2>基线内容</h2>
-<ul>
-<li>R20 正式 URL 基线：636 条。</li>
-<li>WordPress 已发布内容：6 台车型、6 篇 Buyer Guides、1 篇 News、12 个页面。</li>
-<li>12 种语言：en, ar, de, es, fr, id, ja, ko, pt-br, th, vi, zh。</li>
-<li>中文路径固定 <code>/zh/</code>；<code>/zh-cn/</code> 只做单跳 301 到 <code>/zh/</code>。</li>
-</ul>
-<h2>安装包</h2>
-<p>WordPress 包包含 R20 SQL、主题、mu-plugins、12 语私有数据、uploads、Docker Compose、安装和验收脚本。安装后先保持 <code>noindex</code>，完成 636 URL、canonical、hreflang、sitemap 和 301 复检，再由 Owner 解除。</p>
-<p><a href="https://github.com/xysjou/autobridge-drive-ops/releases/tag/r20-wp-clean-20261209">下载 WordPress 包（GitHub Release）</a> · <a href="/autobridge-wp-r20-preview/">进入站点预览</a></p>
-<div class="box"><strong>包校验</strong><br>SHA-256 <code>8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337</code><br>ZIP 26 MB · 636 条正式 URL 基线 · 25 个已发布对象</div>
-</main>
-</body>
-</html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>AutoBridge R20 候选预览说明</title>
+<style>body{margin:0;background:#f4f1ea;color:#0d1b2a;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}main{max-width:920px;margin:0 auto;padding:48px 24px 80px}h1{font:700 38px/1.15 Georgia,serif;margin:0 0 12px}h2{font:700 24px/1.3 Georgia,serif;margin:36px 0 12px}p,li{max-width:760px}code{background:#e8e3d8;padding:2px 6px;border-radius:3px}.box{background:#fff;border:1px solid #d8d1c2;padding:20px 22px;margin:20px 0}a{color:#9a5b00}</style></head><body><main>
+<h1>AutoBridge R20 候选预览</h1>
+<div class="box"><p><strong>候选：</strong>20261210c</p>
+<p><strong>候选 ZIP SHA-256：</strong><code>PENDING</code></p>
+<p><strong>唯一安装基线：</strong><code>8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337</code></p>
+<p><strong>参考快照：</strong><code>xysjou/xysjou.github.io@305452589f036950c5b961ff33784c3a275479d7</code></p>
+<p><strong>AGENTS 固定提交：</strong><code>766d258ad3701652137b2f4b6db8c1653370c42a</code></p></div>
+<h2>这是什么</h2><p>这是同一 WordPress 候选生成的静态快照，用于逐页视觉和内容复核。GitHub Pages 不能运行 PHP，因此表单搜索由静态索引模拟；canonical、hreflang、og:url 和 JSON-LD 仍指向正式域名。</p>
+<h2>边界</h2><ul><li>全站 <code>noindex, nofollow</code>，robots.txt 禁止抓取。</li><li>不是生产发布，不改变生产、CDN 或 GSC。</li><li>页面链接已改到 <code>/autobridge-wp-r20-preview/</code> 子路径；外部链接保持原地址。</li></ul>
+<p><a href="/autobridge-wp-r20-preview/">进入预览首页</a></p></main></body></html>

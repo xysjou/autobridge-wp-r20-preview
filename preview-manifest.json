@@ -1,25 +1,3862 @@
 {
   "preview": "AutoBridge R20 clean WordPress static snapshot",
-  "source": "AutoBridge-R20-r4-review-20261204-localized.zip",
-  "source_sha256": "49b0d3f07b0f2a42ae561d1f3bcc2cb5b567b66abd7337c6e2205d8aec875765",
-  "wordpress_package": "AutoBridge-R20-clean-wordpress-20261209.zip",
-  "wordpress_package_sha256": "8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337",
+  "candidate": "20261210c",
+  "candidate_zip_sha256": "7d4d51b2b76c65ef2da76d9a6c5a20a9261d0edfaa30794e44c3fc4aebba1e6d",
+  "baseline_sha256": "8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337",
+  "reference_commit": "305452589f036950c5b961ff33784c3a275479d7",
+  "agents_commit": "766d258ad3701652137b2f4b6db8c1653370c42a",
   "formal_urls": 636,
-  "published_objects": 25,
-  "languages": [
-    "en",
-    "ar",
-    "de",
-    "es",
-    "fr",
-    "id",
-    "ja",
-    "ko",
-    "pt-br",
-    "th",
-    "vi",
-    "zh"
-  ],
+  "generated_pages": 640,
   "indexable": false,
-  "note": "GitHub Pages cannot run WordPress or PHP. This is a static snapshot for review only."
+  "note": "Review-only static snapshot generated from the 20261210c WordPress candidate. Canonical, hreflang and JSON-LD stay on the formal domain; WordPress sitemap remains empty behind the review gate. The visible banner keeps the pre-bind wording; this manifest binds candidate commit and ZIP SHA-256.",
+  "pages": [
+    {
+      "url": "https://www.autobridgeexport.com/",
+      "file": "index.html",
+      "sha256": "4241d73a571e981259ebdc54fdfd88786e16d69858cc89c0035ada99184b8b83",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/",
+      "file": "ar/index.html",
+      "sha256": "46a97c0a4e27cf50c56ddc85f2303bd10f00c33f087555e10b49c3d94887f55d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/",
+      "file": "de/index.html",
+      "sha256": "a1d4c8ea45cfc004ffa7489a637197cbb188620df063f9142f7224ff584b7cb8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/",
+      "file": "es/index.html",
+      "sha256": "f86f9eecb7d70bedc4be4e8fd0f5e3b63ba2e4176043da65291200f64152bf93",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/",
+      "file": "fr/index.html",
+      "sha256": "85dc774ba0fb27bbb792b684dcdaa484d48bc2e9b9cadc34cdea1ed3a56db446",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/",
+      "file": "id/index.html",
+      "sha256": "18c5e580ec01b6a35c94e6ece48a4146c6fad4c37149112e699e9e14d14e9a41",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/",
+      "file": "ja/index.html",
+      "sha256": "f47cc1599aaa35fbde8e700ad5a2582a402f1f9b7bc716fb6f6cfa51a68eb24c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/",
+      "file": "ko/index.html",
+      "sha256": "f8febfb5d4b8c24bc5ae104916b2d6822fb91b8f8b294b27a735e99fae427773",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/",
+      "file": "pt-br/index.html",
+      "sha256": "4e45e5af5fd6f7058e6b1aefdfe1831f3924d8d7ae70c70d5801a5aaa568d2dc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/",
+      "file": "th/index.html",
+      "sha256": "b195c480caa40065665bcb5ce91eb34f209a0614c16762822d827abdbf7e7695",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/",
+      "file": "vi/index.html",
+      "sha256": "6e358e23f0fe9058afe9c42963e7362d515b11bdd47274a03debbfde10eb621b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/",
+      "file": "zh/index.html",
+      "sha256": "0f7e2e02383b68a2e4625af02ebef661a0855dbe634c59208b9c0f92b60d3830",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/about-us/",
+      "file": "about-us/index.html",
+      "sha256": "abf7ada8744005a835702dd4db94fe0cb2e26b8ab4a13057f40c5df5b55b31cb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/about-us/",
+      "file": "ar/about-us/index.html",
+      "sha256": "6443c4f8e93208afe9365e6a357016c3d3e7543009c6eeb8afe5080ca575fcb2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/about-us/",
+      "file": "de/about-us/index.html",
+      "sha256": "f443e860d455746a89283e4ea361925e3ea98ecfbc4b2a86ab03daae837f4e5b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/about-us/",
+      "file": "es/about-us/index.html",
+      "sha256": "97adafd94323784871de6d6874f230b68cccddff1140dfda67286616399f9c89",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/about-us/",
+      "file": "fr/about-us/index.html",
+      "sha256": "322fa8045ae742d8f778d98cbd13cde6bb917e8a67632aa6bb4ace2077d8a7e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/about-us/",
+      "file": "id/about-us/index.html",
+      "sha256": "762261c948e0e5c97e20d72186efe1a3cf57dd194a416b93b1759b703b8952a2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/about-us/",
+      "file": "ja/about-us/index.html",
+      "sha256": "bd499f126b1b125d146b372e67a323f8aa188a936ee7b3f18968a7d073b7b5d3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/about-us/",
+      "file": "ko/about-us/index.html",
+      "sha256": "f09e71d778c61a0bdad8c28cfcbfc83f645a553adc1aef6412cf84939114e429",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/about-us/",
+      "file": "pt-br/about-us/index.html",
+      "sha256": "076f8abb6d37534c0b85df7919b192c4868be57efb76cf620b4eabf1b0c97c9a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/about-us/",
+      "file": "th/about-us/index.html",
+      "sha256": "de0879ae320fda39e44cea1a9680dd945aef0a407597ce0b0b420c3bb4e6d792",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/about-us/",
+      "file": "vi/about-us/index.html",
+      "sha256": "e038ab9dd2f82c85848ccd5e6dac2ddc4a56cc08fc48fad4f56cba97b44fc26a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/about-us/",
+      "file": "zh/about-us/index.html",
+      "sha256": "525b3879ddb213d01dc6b13afd841193acaeb76a870fc50557a9bf316010b1a8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ai-content-policy/",
+      "file": "ai-content-policy/index.html",
+      "sha256": "49e7f503450bf0b5abfea56f87071d1d9101036072a7b668b9af03067204edaf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/ai-content-policy/",
+      "file": "ar/ai-content-policy/index.html",
+      "sha256": "3acf76c8244be315617d251ace5eea02152fa1657387e7e86602bf7c9460788b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/ai-content-policy/",
+      "file": "de/ai-content-policy/index.html",
+      "sha256": "a5f6ecf8b3ea395e5691c7c801bf82d5845c2a48e105ad1a940cb22e7b7384c5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/ai-content-policy/",
+      "file": "es/ai-content-policy/index.html",
+      "sha256": "06b9c1ea94ca3bcd471de253b4a3d07a8b2e85a3a61b78accec7c93703b3a210",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/ai-content-policy/",
+      "file": "fr/ai-content-policy/index.html",
+      "sha256": "3b20680498190f8fc09e671bfc9cee63d9a87a0e0686282b65802a97215807f4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/ai-content-policy/",
+      "file": "id/ai-content-policy/index.html",
+      "sha256": "b3e7b713c89d89668a230f7b523d2c564db7e832d291c4c09a99e9111f9b51e2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/ai-content-policy/",
+      "file": "ja/ai-content-policy/index.html",
+      "sha256": "8a5e1e6c283ba02e1f83f116af8f338f60ab64921e7991f9ea86eb34954e2906",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/ai-content-policy/",
+      "file": "ko/ai-content-policy/index.html",
+      "sha256": "c09d3a06ef1db658ba0a17df9335f7cc1167f79adb5460e833a4295e3ba65930",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/ai-content-policy/",
+      "file": "pt-br/ai-content-policy/index.html",
+      "sha256": "97c352137ed07bd6e9af6b5c4b1410281e8e2cbdbe266075e51017f2c593a0af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/ai-content-policy/",
+      "file": "th/ai-content-policy/index.html",
+      "sha256": "e77f23c661ec993f2b695b59767698832f0d292a57bdf615d464233ba34b8a26",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/ai-content-policy/",
+      "file": "vi/ai-content-policy/index.html",
+      "sha256": "81c892dfbe571e43837ac849d5e3ea2f286f60c76dbc6261b1a1c587f7b4b635",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/ai-content-policy/",
+      "file": "zh/ai-content-policy/index.html",
+      "sha256": "b7270ed7ad8e316dfadae26af72f82e852be44702373d5f776129c90934f5f6a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/",
+      "file": "buyer-guides/index.html",
+      "sha256": "b8de2b50754169dd3e7e04e18b14a4b9bbcb459356382da4ccd18969cd8a1e29",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/",
+      "file": "ar/buyer-guides/index.html",
+      "sha256": "9e71a17dddd9e369eca5c4e7136933dd40a755323a9c3e7a6f3de66691e0ba58",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/",
+      "file": "de/buyer-guides/index.html",
+      "sha256": "37ed6c684ce3cdbff58e77a5807981f9f92ce4a1824440d3142bf66cf1c9b6fe",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/",
+      "file": "es/buyer-guides/index.html",
+      "sha256": "2c6c4e7da8c99aad25096ccbcc2c3da8ef8354535b54e843561ca4d64884fca3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/",
+      "file": "fr/buyer-guides/index.html",
+      "sha256": "57f24513ab9dcf6c55d02699bf59754d5717821cd7a23d6d9870b8c6e9907f81",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/",
+      "file": "id/buyer-guides/index.html",
+      "sha256": "2073bcd4c0e802eeaab2c218fa6d3ee2bacfb427c652b26f2efde43f3b839998",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/",
+      "file": "ja/buyer-guides/index.html",
+      "sha256": "fadaaa7e86a71fd3819c8d7d43d7910a26136dcf10b81a5c6a1644fcd6b71873",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/",
+      "file": "ko/buyer-guides/index.html",
+      "sha256": "068bc7ddf3c33beec58eaed16acddd04bda57d7a96284c2626a84839acc64b1c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/",
+      "file": "pt-br/buyer-guides/index.html",
+      "sha256": "1a85cf4c83df70a5c20ca898c89765ce257cbe968a36265f2ba9dd78141d89c6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/",
+      "file": "th/buyer-guides/index.html",
+      "sha256": "4630f1ebb2abb496b059b25908c6c7d1387df6c00353e0897bfea24ef99294f4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/",
+      "file": "vi/buyer-guides/index.html",
+      "sha256": "cbd195a8829620d00885cfc567537837bfecbaad6179bfb08f4832cc3bc961e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/",
+      "file": "zh/buyer-guides/index.html",
+      "sha256": "45f79af54deb970b58a3d7bfc5df3bec46619b2bc569f54cd6a6d6ea322ab661",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/contact/",
+      "file": "contact/index.html",
+      "sha256": "b3dfa9bfda942ba2335fcf139c7163e1006027448053ce011e903aa88dd41f92",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/contact/",
+      "file": "ar/contact/index.html",
+      "sha256": "e2690ea12ad9000030e3245f74b5dd501532516d25c2da1eadaca0b0de9ab102",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/contact/",
+      "file": "de/contact/index.html",
+      "sha256": "bb9cadcf9768048bf96ba6aa2438ec24eb96b791de0b9be73ee3b6d387376c19",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/contact/",
+      "file": "es/contact/index.html",
+      "sha256": "8dc97f24bb40a8062aa72d2832005ad2aa7c212aa2b45fe9978a5736baac4c09",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/contact/",
+      "file": "fr/contact/index.html",
+      "sha256": "ea6e68ec06edf7d1efee129a1e0b217471b9f1946eae44c9b22133913fd07da6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/contact/",
+      "file": "id/contact/index.html",
+      "sha256": "453d70e77eac30eb4799a6c37005a0d4b4321eb56cbd1e9982068c8bbc1b0317",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/contact/",
+      "file": "ja/contact/index.html",
+      "sha256": "b9ac2e034b0acdc675fc24deb082ce8ff0c7e08232a94ad242ccbcdbfc7c6db1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/contact/",
+      "file": "ko/contact/index.html",
+      "sha256": "605a13863be6837e676c92808e8adbb303e501869d0271f12a9f9396a438b6ae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/contact/",
+      "file": "pt-br/contact/index.html",
+      "sha256": "6f554cce89d63fb6cd14778d41d43c1893bfc07caea8924eec8588d7f6d869b2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/contact/",
+      "file": "th/contact/index.html",
+      "sha256": "88568ef5905e9e0e8085d29ba4eecc0ea1f9eb97f58ecb980b4a85e6d3dd3ae6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/contact/",
+      "file": "vi/contact/index.html",
+      "sha256": "81bbd09c09a0a24eac64215acda2cc71a70716c79c37df03e623fd43176188c0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/contact/",
+      "file": "zh/contact/index.html",
+      "sha256": "a4806700eea2b6bdd3e7dd8df5faf11402ee230b0ff2e4aad5bdbb159e98a950",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/corrections-policy/",
+      "file": "corrections-policy/index.html",
+      "sha256": "04219a7193bb2b85d62297ef6d35f418336ad4d73400fee0a965402671e8fdbe",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/corrections-policy/",
+      "file": "ar/corrections-policy/index.html",
+      "sha256": "cf68575d197ada5789e220541a9f123aea65041da41a829c39a42a39f6bce601",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/corrections-policy/",
+      "file": "de/corrections-policy/index.html",
+      "sha256": "563e02f169002b3dfff54fecac3037ce59f1b494608451327a2f82d0aeb375da",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/corrections-policy/",
+      "file": "es/corrections-policy/index.html",
+      "sha256": "3104f5e8c915e4e37451b630bdd346b11654fd9ae9e60b00d6e725c51c95ba5c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/corrections-policy/",
+      "file": "fr/corrections-policy/index.html",
+      "sha256": "b44ce309d8a1a57ce135a9283e5c54e8b667eb655a1ea6efce5eecbdf49bfd07",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/corrections-policy/",
+      "file": "id/corrections-policy/index.html",
+      "sha256": "99b5e8c576647ecd0a6bb51e644cb86110a6de151e022fd57c499b9036d37e3e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/corrections-policy/",
+      "file": "ja/corrections-policy/index.html",
+      "sha256": "7a09e562b120336ad20913484f52119e6e1e4244e54a86e4c6c680edf1214b2c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/corrections-policy/",
+      "file": "ko/corrections-policy/index.html",
+      "sha256": "2bd1459c457755373172935f63c79ceb982661982f1b41302adfed30e7195709",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/corrections-policy/",
+      "file": "pt-br/corrections-policy/index.html",
+      "sha256": "33c59feab27a737a2494f70738d91555ce4f4d68720df32f842fe0ad2344bffb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/corrections-policy/",
+      "file": "th/corrections-policy/index.html",
+      "sha256": "0883f13868d65f934705cd007f4025584455fc52dc503459360795b5bdda4df6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/corrections-policy/",
+      "file": "vi/corrections-policy/index.html",
+      "sha256": "83e8269644a2569fc7d50207f2e5230985273f87b8950b52ee2b95bf76832871",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/corrections-policy/",
+      "file": "zh/corrections-policy/index.html",
+      "sha256": "419f5ef58eac0d03adaf6e254c1a37fc6b38ca43c44f88018ae847a8e67c3f67",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/editorial-policy/",
+      "file": "editorial-policy/index.html",
+      "sha256": "52da94c3198f19bf6af6932af885fdf13e391fdb16ef18757b00bb29a717fb22",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/editorial-policy/",
+      "file": "ar/editorial-policy/index.html",
+      "sha256": "a884f062ce7023fb1ddc6957e1cf4f6e3ddc50c02229570817006ce5735b3b2a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/editorial-policy/",
+      "file": "de/editorial-policy/index.html",
+      "sha256": "9ea9ed4202eb343dbfb16856d4eff8e7069927f486078f80d4c51732c2f4b4c9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/editorial-policy/",
+      "file": "es/editorial-policy/index.html",
+      "sha256": "956e08d9079ba55ed5a6b588513d6cbb6df82e358c880c27ac9d38a931daee21",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/editorial-policy/",
+      "file": "fr/editorial-policy/index.html",
+      "sha256": "422de3e015616df8bbc15ab3709b163b9797ddcd81918b32b4c24af02aa30a7c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/editorial-policy/",
+      "file": "id/editorial-policy/index.html",
+      "sha256": "f87f3ab38a4bcf3cf2ff769f88b58d9f1765afc9b70d0a28dd078eaa2b32f7a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/editorial-policy/",
+      "file": "ja/editorial-policy/index.html",
+      "sha256": "c0bb445f0fbd10a94858e9c652e3b362a2f53a77092ce8e846fd3a845781a5e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/editorial-policy/",
+      "file": "ko/editorial-policy/index.html",
+      "sha256": "318c86d5310c6a7ca17ec4707ca9c4f25a46f5bc50440e067e7e176911776007",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/editorial-policy/",
+      "file": "pt-br/editorial-policy/index.html",
+      "sha256": "5a3d77347b8ee40b2156c54b531ac9a6d6e5a557dce6120f8a5129ebfed8221a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/editorial-policy/",
+      "file": "th/editorial-policy/index.html",
+      "sha256": "431d6deec2e922bdb1dc7fbcdc142c3e3b5347b3d349fd9636d9988e73ad873e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/editorial-policy/",
+      "file": "vi/editorial-policy/index.html",
+      "sha256": "d5c661a40e9691b14933635ba6af4bd10b2339a059da1056b4dadd3fcf56e78f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/editorial-policy/",
+      "file": "zh/editorial-policy/index.html",
+      "sha256": "b59d4a71342f0d168787f7195535edca17da401e59e16348433419916298dc4a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/image-credits/",
+      "file": "image-credits/index.html",
+      "sha256": "c8dd461ecf54e0bcd217836892eac69d546414be5f570e077c97e14b4fdd4fba",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/image-credits/",
+      "file": "ar/image-credits/index.html",
+      "sha256": "219970be94b94f7dd945e8716b4f6cedc3f397960b1f4c32a98afd758c8bcd46",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/image-credits/",
+      "file": "de/image-credits/index.html",
+      "sha256": "bd71b339af132cc6dab2efeaf47a142bd2901c0bbf85d1b270782f29c5baf663",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/image-credits/",
+      "file": "es/image-credits/index.html",
+      "sha256": "4f657da0fa665bd4270bd2f8bb0184ec098fe055f12e547656aae7b4d6167078",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/image-credits/",
+      "file": "fr/image-credits/index.html",
+      "sha256": "1d5b1d85e7023bc485fcf670d0fa578f8286e58c06af4fd0eeb936dc598669d0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/image-credits/",
+      "file": "id/image-credits/index.html",
+      "sha256": "c72135b06d2b630ae67ac452037e95bfad66c0702ae81b62a787497d1bfd40b5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/image-credits/",
+      "file": "ja/image-credits/index.html",
+      "sha256": "1ccb350f32a2634110b93069350ded41127361f8ab3d9bd26496aab864d6047e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/image-credits/",
+      "file": "ko/image-credits/index.html",
+      "sha256": "219d0e7b15235b35859dfedbaafa3387eb73ab25afcd22297defa841ab7a54ac",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/image-credits/",
+      "file": "pt-br/image-credits/index.html",
+      "sha256": "5cb08ac4b394928603fb14df0ed95e7be8cfd56db2242653ff77c6bc66ef1851",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/image-credits/",
+      "file": "th/image-credits/index.html",
+      "sha256": "90d4c9364f6965f6c918fd4760a8a6dadf9c04806a0112fa60c466843f5177ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/image-credits/",
+      "file": "vi/image-credits/index.html",
+      "sha256": "664845e9f36944a26d2e6a64a802da8fa3471fa9c173154713b7cc4fbace23dc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/image-credits/",
+      "file": "zh/image-credits/index.html",
+      "sha256": "ad9536f9a059fbcd3b38159f81342b6d5fea587cebb7b12a11480c90b57e942c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/",
+      "file": "news/index.html",
+      "sha256": "011d345e3209feb4630c557ed4460aaff4f48b33c9a6da44baf6555424cd0b57",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/",
+      "file": "ar/news/index.html",
+      "sha256": "7350bdeedbd94e3a8ac7f75c858a3d6e4e5fef7b9dc64d1dcfae1454fe9b0314",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/",
+      "file": "de/news/index.html",
+      "sha256": "7fb3a2e0a87331f0528deaa9ba3311dee511c0ef93af2e3254b1de513b78bc61",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/",
+      "file": "es/news/index.html",
+      "sha256": "90bce4f7a2d3873eb4d28f18958ac82ba9d162674dcfc4a7416b64c7d917a7a9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/",
+      "file": "fr/news/index.html",
+      "sha256": "69d78926aecfe34245e4496de5897813f3b15b76bafae78a2aa54d6737810bd9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/",
+      "file": "id/news/index.html",
+      "sha256": "3bf0cbf3910b8909f22c129fcb948e516f6c46f7137f86391f97acb9dba6a2c7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/",
+      "file": "ja/news/index.html",
+      "sha256": "5e4746e1d648239faf02d0208c955b0a2e40ec83e2dc10b8f9b5e9770df0a0e8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/",
+      "file": "ko/news/index.html",
+      "sha256": "08a66a054f03abd27ea7c2d9a967c673a8870315107679ef1cd04ac612c1ca7a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/",
+      "file": "pt-br/news/index.html",
+      "sha256": "3a5452bb45761ae099acb06041a0d90bd12573333c20078e9cbffdb7008ba85f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/",
+      "file": "th/news/index.html",
+      "sha256": "65c7cd885985f215d3d7602815ac77e748b4c3d13c7af59f8e7d80cbecadd385",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/",
+      "file": "vi/news/index.html",
+      "sha256": "63f1922f2db5b4fa0aa561a92d249f39e83db64e6ea8208a5642093deecca426",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/",
+      "file": "zh/news/index.html",
+      "sha256": "21d3bfd89a22d78f6ae6045a6ca8750ad17a6907c6cdb58e9a0f3844392a55a5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/privacy-policy/",
+      "file": "privacy-policy/index.html",
+      "sha256": "c12f316b46fdc3b61617aea88f3ecaf3b1475b608fc871ceeb93172f4fe300fb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/privacy-policy/",
+      "file": "ar/privacy-policy/index.html",
+      "sha256": "cb1dc34b51aa1045f2702dedb764fa78a0ecb11286d8dfd07583e1f6fac3a9d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/privacy-policy/",
+      "file": "de/privacy-policy/index.html",
+      "sha256": "612bf1bb471b8682058dfe9536c68667ba0a42239b66aee38a3691f5fae674eb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/privacy-policy/",
+      "file": "es/privacy-policy/index.html",
+      "sha256": "3f142f784027e40574e0782afaac6c83cff9a25a85df64cd77fcb60221e87a84",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/privacy-policy/",
+      "file": "fr/privacy-policy/index.html",
+      "sha256": "7c83c726b0ff8f283b74621cfd0e6717d475d5013e06f31580d667a82e921986",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/privacy-policy/",
+      "file": "id/privacy-policy/index.html",
+      "sha256": "2edfa9cacb2fe24cda42708b6a95d89742405a0b01dc4f95c62e420e302a945e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/privacy-policy/",
+      "file": "ja/privacy-policy/index.html",
+      "sha256": "faf6eccaaa204b768e6a3e5a6ca537ccdb7ee29f62a1770ff8afab954f940a12",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/privacy-policy/",
+      "file": "ko/privacy-policy/index.html",
+      "sha256": "6b3c42b0402005e19a1a2786e03a1e935456bc9d5bf4c52d49f21d18631791b6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/privacy-policy/",
+      "file": "pt-br/privacy-policy/index.html",
+      "sha256": "d01ac9a79a9c36b152ffba7369fcc6c3d2671ab615e7831b5dda830e7d37bdb7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/privacy-policy/",
+      "file": "th/privacy-policy/index.html",
+      "sha256": "6cbefbd9645c9c8a3662239c0ef049406e343a3284e4030ee482662bab6582f2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/privacy-policy/",
+      "file": "vi/privacy-policy/index.html",
+      "sha256": "71c6e95965aad27db17a09c7652745b314db16cc59a65feb1b268cc9ab4faa1e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/privacy-policy/",
+      "file": "zh/privacy-policy/index.html",
+      "sha256": "838ba829d080d9f0d1c65c642e843e3a23c5d841bc90107656b4c23a83b39d1f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/sources-methodology/",
+      "file": "sources-methodology/index.html",
+      "sha256": "e04d9ceae778775144e47aca1495fde983bb9d65b707c7fb7b75a6f4a3a7f86a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/sources-methodology/",
+      "file": "ar/sources-methodology/index.html",
+      "sha256": "100fe12c17885812fa1a2f98f0fca7bf0914e08e2b87ca9f34d4a20574c3effd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/sources-methodology/",
+      "file": "de/sources-methodology/index.html",
+      "sha256": "6fa060bea42644ac7e9926c46e1e65a2cec6e85beea0d1ee8b90ebaab7c4cbf4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/sources-methodology/",
+      "file": "es/sources-methodology/index.html",
+      "sha256": "aefac661998bd3c81819256a61963e1bc8ca8a0d177f8f56ea3ba800bb6213dc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/sources-methodology/",
+      "file": "fr/sources-methodology/index.html",
+      "sha256": "4a14f132113b0e589da178f25041a15cd699644fa3996649db9bc1e58f7a7ab7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/sources-methodology/",
+      "file": "id/sources-methodology/index.html",
+      "sha256": "2071d1e44c1d91d81d34091aef538825c6b0659bd3eb8d31b44f6a36d4d34b52",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/sources-methodology/",
+      "file": "ja/sources-methodology/index.html",
+      "sha256": "4df5b920d1c71f6d54c5045816558001d39a1f944af4391d02aed78a054efbf1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/sources-methodology/",
+      "file": "ko/sources-methodology/index.html",
+      "sha256": "2b30dda695cd581ce7391386a1de73ea59279eb72e70c57dd256013a0125415e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/sources-methodology/",
+      "file": "pt-br/sources-methodology/index.html",
+      "sha256": "818b5fefe9285e23acc2b81df2a4f0fb5c2a8002b68668884a52a445feba98c7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/sources-methodology/",
+      "file": "th/sources-methodology/index.html",
+      "sha256": "a56b1be5b6dbc74ccb52fdf2cbb2f56569a688e67c6a493671119e8c1459f386",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/sources-methodology/",
+      "file": "vi/sources-methodology/index.html",
+      "sha256": "f6ded3090256df7715d26a7f1d42dedec7cab9528223148b62c3e28e931d2baf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/sources-methodology/",
+      "file": "zh/sources-methodology/index.html",
+      "sha256": "4fda3137b751ceaf9eecd32688be8634032dad90618b378fd2d998e18bb19413",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/terms-of-use/",
+      "file": "terms-of-use/index.html",
+      "sha256": "95235278b6b098395799cf35ae8be5dcd0f0ba6dc67978d157d468335e7c6eca",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/terms-of-use/",
+      "file": "ar/terms-of-use/index.html",
+      "sha256": "ec9157b7618c5dffb8cfdf8caff5e09feb185275db27ba62018f6d5090505c78",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/terms-of-use/",
+      "file": "de/terms-of-use/index.html",
+      "sha256": "346a0df95df706d4c42f2a30fb208b6b3f225ce555b7d4aea61ba7aca77fa55b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/terms-of-use/",
+      "file": "es/terms-of-use/index.html",
+      "sha256": "e2bd39bcf07a454a510416be86fc93ba442d0b1081b0e9e05784a13d15cd2adf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/terms-of-use/",
+      "file": "fr/terms-of-use/index.html",
+      "sha256": "042e9da4cbab18751135f4f93690082a027418bc32acf80c550ae5582331f43b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/terms-of-use/",
+      "file": "id/terms-of-use/index.html",
+      "sha256": "9e6e0235ae6f0777652ab3e68f5e34cb1ce46a60096053f633c64e5c45caa508",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/terms-of-use/",
+      "file": "ja/terms-of-use/index.html",
+      "sha256": "d73996ec1b8bb1ad9f04c3801e087b77e2ef79158243e6a6b0c882552f9df0ad",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/terms-of-use/",
+      "file": "ko/terms-of-use/index.html",
+      "sha256": "2f57f06be0cc3745abe328604b4325d2ca5fde938bbac96ed62021b13e7fa660",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/terms-of-use/",
+      "file": "pt-br/terms-of-use/index.html",
+      "sha256": "65cef92ecb16ab721b6e14249cf33f55d4b27e209f8d0b60093930c34bc1a5a9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/terms-of-use/",
+      "file": "th/terms-of-use/index.html",
+      "sha256": "98baea571105d68561c54ac5c82f74d2f9ce47be464eeddfd4b39c4733de676a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/terms-of-use/",
+      "file": "vi/terms-of-use/index.html",
+      "sha256": "279d52f82ec2925b7f718a593c08dd55b237c467bdf958e82319e154fde7f2ef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/terms-of-use/",
+      "file": "zh/terms-of-use/index.html",
+      "sha256": "8307ef695d4cc35964f6e2cd68fcda31493438c00f5066f843bfe5850f259030",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/",
+      "file": "vehicles/index.html",
+      "sha256": "e880afebd7fcc425a26573d6951c86e1acb69929a03b4bd2f403cc2673506272",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/",
+      "file": "ar/vehicles/index.html",
+      "sha256": "5ab7279956231be72797c74de97646099c017739b427aa6e6e4416e64f4c30a7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/",
+      "file": "de/vehicles/index.html",
+      "sha256": "ae20b16cb09ed57e1f2574085506a9689f76ec139a8f04610839b55eaf923f14",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/",
+      "file": "es/vehicles/index.html",
+      "sha256": "0ebe0dc9539132105ea8eb724d88925dcd10762a0f9968c2ea58ef483e23a94e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/",
+      "file": "fr/vehicles/index.html",
+      "sha256": "95be5027f31834ad66e833f1e33533114eae488ba505966692d13ba1524924e3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/",
+      "file": "id/vehicles/index.html",
+      "sha256": "c0b95b6ae2024a63cf354ee8642c9ddcc6240d924ff904bf3d25e213fcce2bdd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/",
+      "file": "ja/vehicles/index.html",
+      "sha256": "81e8ca7189e1871e92265f7448fa5dfd325e048b412c4547ea8d0a32157e726f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/",
+      "file": "ko/vehicles/index.html",
+      "sha256": "afb6f90e87c097dfd6334195d090faec03dbbe833453b386553cc143da26c812",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/",
+      "file": "pt-br/vehicles/index.html",
+      "sha256": "4eaeba09edd29927596e5766f148f6eb52247b18f4bc5db5b1a9e75e2a904464",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/",
+      "file": "th/vehicles/index.html",
+      "sha256": "92c71bdd23169c3ff417635964366ba052ef1c07eee434b493709ab4116dde36",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/",
+      "file": "vi/vehicles/index.html",
+      "sha256": "7ba74bde6f5d6adf7ff15b79e9c855126b4064788c3a39813f43c2fb083d77ef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/",
+      "file": "zh/vehicles/index.html",
+      "sha256": "4dbc05a1047f6a8a9df5e84c8258fa16ee859606758a9da69ecc647cc0a82246",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/author/autobridge_admin/",
+      "file": "ar/author/autobridge_admin/index.html",
+      "sha256": "54b79bc980d9e325c6531c55ac872c4be4169e3ad4ac10064bcf85a91c30b4c8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/author/autobridge_admin/",
+      "file": "author/autobridge_admin/index.html",
+      "sha256": "cd6a7de753d84ea627ff7afe92df097fd9d2bb8703db35f7349fab5e0e217531",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/author/autobridge_admin/",
+      "file": "de/author/autobridge_admin/index.html",
+      "sha256": "455caa216cda3faccb459b7bc2aef4ccb9cf931aa616f7592b7a723688c975f8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/author/autobridge_admin/",
+      "file": "es/author/autobridge_admin/index.html",
+      "sha256": "0507ee72e7c142b70e66bad4c03c2338ec8ad919e89d897695f442e48d38b85e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/author/autobridge_admin/",
+      "file": "fr/author/autobridge_admin/index.html",
+      "sha256": "6bd3e5359bb9fcc6446c59f82123b9c0341d79e34e13e8d546f4fbf167e2c321",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/author/autobridge_admin/",
+      "file": "id/author/autobridge_admin/index.html",
+      "sha256": "e8844534d6addb04dddce7a8267a392e9ef71ab605b76332ea22b7d582d85983",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/author/autobridge_admin/",
+      "file": "ja/author/autobridge_admin/index.html",
+      "sha256": "287e93385002b17b016c1d4285c174b616f10422703c399d8a94e7aba52caf1d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/author/autobridge_admin/",
+      "file": "ko/author/autobridge_admin/index.html",
+      "sha256": "e97a1762fd93971028cb35eda4792a86fa9e8b9e460f1af09453a7b9cf030b23",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/author/autobridge_admin/",
+      "file": "pt-br/author/autobridge_admin/index.html",
+      "sha256": "d4bf81e7c651ba9cebc10c132bd56e4fc6683e3ff8374b97ddf63a631879adea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/author/autobridge_admin/",
+      "file": "th/author/autobridge_admin/index.html",
+      "sha256": "033463bb5e2851c0c9ea7d5627a5bbcad2cfd4dabb6de3da3ad010493fe79a9b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/author/autobridge_admin/",
+      "file": "vi/author/autobridge_admin/index.html",
+      "sha256": "d8f1bddf58c5e58b74f06f85a16b8572a0b7b2927e051f6d069efd55de47378c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/author/autobridge_admin/",
+      "file": "zh/author/autobridge_admin/index.html",
+      "sha256": "cbd008a4723ac8747e4d3f1ba030d752f99d600815c4a65b07dfaf29eaf70e9d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/export-spec-trap/",
+      "file": "ar/buyer-guides/export-spec-trap/index.html",
+      "sha256": "f6e4da5f26c4e9ebbbecf16706b10feb8a4f4ff77f66a564c00ee8410a4d9b63",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/export-spec-trap/",
+      "file": "buyer-guides/export-spec-trap/index.html",
+      "sha256": "4b36bf9d3f39e975e3f410b4b6318a71451f31c2f1666643aca536ae43e21e27",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/export-spec-trap/",
+      "file": "de/buyer-guides/export-spec-trap/index.html",
+      "sha256": "865ffde67253087bbcfa78defd4ec67ccf1d0ad697ef0426dccb9875627631af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/export-spec-trap/",
+      "file": "es/buyer-guides/export-spec-trap/index.html",
+      "sha256": "83050bbf13a1faf339b8e46329be90143f54ce87a4ebca220d1da8b092cb8a24",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/export-spec-trap/",
+      "file": "fr/buyer-guides/export-spec-trap/index.html",
+      "sha256": "0f4ff81fac99b517fb9fffac2dff65dd40a16c2f4eee32150fbb52f010ed0682",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/export-spec-trap/",
+      "file": "id/buyer-guides/export-spec-trap/index.html",
+      "sha256": "35ebd75eaccbe1dae89e1f2b4e2257283d8693fe6957fdea650a0a788e872cb7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/export-spec-trap/",
+      "file": "ja/buyer-guides/export-spec-trap/index.html",
+      "sha256": "706dab2631dd471f74c1f8913eec125046725c86e2c9d3add45e023e87893fff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/export-spec-trap/",
+      "file": "ko/buyer-guides/export-spec-trap/index.html",
+      "sha256": "2e8cc223b0ef2a414522bb7047066b4dca4d7030455ec50cbf00b83f2fb5636c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/export-spec-trap/",
+      "file": "pt-br/buyer-guides/export-spec-trap/index.html",
+      "sha256": "7cea72cb47bff3686130862fcce987f9959a83cd812dc1d3ccb45b4f82de4233",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/export-spec-trap/",
+      "file": "th/buyer-guides/export-spec-trap/index.html",
+      "sha256": "1a9ff5e3a5fa8ae5c19dc00139d1ecfb93eb68df0a975f9503fd2500306c0c9a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/export-spec-trap/",
+      "file": "vi/buyer-guides/export-spec-trap/index.html",
+      "sha256": "bb796ba0351007a05e4d99010d8c5f5688d9975da2c72c9d6a7d598be8038e91",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/export-spec-trap/",
+      "file": "zh/buyer-guides/export-spec-trap/index.html",
+      "sha256": "b9501b34b3b3aef5766f67a205eaaef6ac18101729cc38e4159c730fc1c0991f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/import-documents-checklist/",
+      "file": "ar/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "11eceb3debffa58a28d9b8490d938d80f617e80ad24011a0351c5f18a04786e7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/import-documents-checklist/",
+      "file": "buyer-guides/import-documents-checklist/index.html",
+      "sha256": "8a647ec0abb788bf1ee0c3d02f270b6dd410ad38f6741d8743ea2d3122dee125",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/import-documents-checklist/",
+      "file": "de/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "50b71d8e40fc430022656ebd9554ccb487da16acf6161492eb7c5e53c7fb871a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/import-documents-checklist/",
+      "file": "es/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "f5d7e665cefceeab98201cc16bf39adca6947771d3fa72a793a3b40a6a099e0e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/import-documents-checklist/",
+      "file": "fr/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "dbd7c4e2aacbe23fcf404ec3f9e95de10e1765c079391c6b787cee90e91373b5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/import-documents-checklist/",
+      "file": "id/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "b1ae53e2dd818ed5079d6cec07838b0de39e65cd8d11136ece52e3f6ff51cf37",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/import-documents-checklist/",
+      "file": "ja/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "45df3d8b78db734025e13498b9de4e9686c586b0b796fd7fb5cdef50a372ce55",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/import-documents-checklist/",
+      "file": "ko/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "8475d1a2cb192e8521eaeb090df5976abc1b5b7cfaede5a6d777756ca57ec27c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/import-documents-checklist/",
+      "file": "pt-br/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "11ed791f0dd104b9a27b2625e423b12f4df0a624684df17bc996a588c7c008a9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/import-documents-checklist/",
+      "file": "th/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "4adf95950efe08a5430382f3aa07117ac13e539f71f32beb3868ea682fc53276",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/import-documents-checklist/",
+      "file": "vi/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "0397270d53ae82fb3b418de900d3ea99d2827c4c7737e79554e03064e99126fd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/import-documents-checklist/",
+      "file": "zh/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "738c65a73a590223480a10d9f10a8113607471af0e496fad966c16ad5e9e59af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "ar/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "4e10cc6cec4a45be96179a6762bb4869d887c216c264fd16294141089b87b8c9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "637a78c03dd6676bd36ed3b1f41d7b0fb7a7bd22458931f0fcaedf6db250d81e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "de/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "d070fe844fa52516a7b1d65901dcf8f968a6b9aabfa5bc983bd231d70d833d32",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "es/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "65c2fc53405c0c7b9e2fe0ae97a10918676a6dbfa14ceb1dd6f8208a1b57b1f9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "fr/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "25b944d3e82c040313d67f7a803b40b6d0915f2e595ac09a919dea63ff0823d3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "id/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "c03a68d896679ad73c580d73e8204d56241dbbf2c71739b30b067d3cb953ad32",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "ja/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "166c4057d382782a52e5177106bca4cd5f7832cc850466fa9f1494492a3158db",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "ko/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "192a7e2d268f88b09b250140a0f4cb6979665a610bd853ceb6ba1d3a1fab35ed",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "pt-br/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "7084f19c608d681aa881fcce6d33fa0a071c58c58b08c789d4a3f8576e9b850b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "th/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "f4360c549892f656d400b7aa3c8a63ba1bfee010860bd32a87fb95e9f46495d5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "vi/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "fc34f01ef7657e450cfaae5317c63a20f0dbc4b8165427bf23bd2cf564a57ca1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "zh/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "9b55dfd4aca552b456d69aea2ffe8920b3cf59f02b4b72272f93e199ee7bfbaa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/wltp-vs-cltc/",
+      "file": "ar/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "d1d5d85402b31999d9e06e3f7c932ffadf3b0123d3d7c6ef246e2a0cdab9f95b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/wltp-vs-cltc/",
+      "file": "buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "1c97631373bf56508642f67e6a6980c1deba80c83e8ecec50b8ff74ba5a9be0d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/wltp-vs-cltc/",
+      "file": "de/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "90d4a42f064e1478618113b00518aa16d093cbe75c87fd45abc0136b9e0bffd0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/wltp-vs-cltc/",
+      "file": "es/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "34c51777fcfac3854164cc14c79488a0d62795b49fbe3f47f6fc6dbdd0933179",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/wltp-vs-cltc/",
+      "file": "fr/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "bca35170efd7f6495c820438f461f4b69bdf574cdc1c7a6f69da617f5d0f3973",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/wltp-vs-cltc/",
+      "file": "id/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "90141ef686ff8d820a41a81127d399ac6faf43aa44f6836e39cf28da07aaaa92",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/wltp-vs-cltc/",
+      "file": "ja/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "4489593eb32bdeae53449386d07efbffce41b274a95ce0591bc9a912eee7b5a2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/wltp-vs-cltc/",
+      "file": "ko/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "28496b94f6067e8bbf85f96bc776d2d39b1f96419f270ee4edece36c34d72bfb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/wltp-vs-cltc/",
+      "file": "pt-br/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "be1bfdfcbff10e7307c9f4910cb828f4c03e71c3688fa63a1657fbfcebb1f811",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/wltp-vs-cltc/",
+      "file": "th/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "836933c5110c5355e0ddf13dddd7d46df031e7d5eb3023b75c56f2a77b5806fa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/wltp-vs-cltc/",
+      "file": "vi/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "fec19c9bb396d1bb996ce13e4a3ea083a716acf8ed9cd71966f5bb73e1388815",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/wltp-vs-cltc/",
+      "file": "zh/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "5b850d5433cf017044a0ee648380976a774eff81e491ad0178cda9b9ab5fd738",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "ar/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "8cbe21eb92ebc583584f97a09df375712a9d7cf3a1aeecddda2370f032947550",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "de/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "93ba5dbdcd5f4cade374c205299b967dcf0e4cda05ea5072763d25744a7a1b1b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "es/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "dceb420370f32a766380426859de9e80c7506db061cc305936015b6dc5559ab5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "fr/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "52b5412af9de184d1f287b32c2cdc5acf6bb1fc30da061ea87dceca1c714d081",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "id/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "703291cda3e29a7fabe2af53c3d094eafa2e76e4f989d7794a5a5858bab3427b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "ja/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "62d1436368bc093dfba071485fad4c9db30f4ca5cd6b6a874a24543aff104c90",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "ko/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "72e41d1cebabde28a3c7f2e0557cb9f71f852f0060921c3a6dccdfc9ccb7daf2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "d400138a17965c423aa5afa3ecdfe14af54e5b809ac3f25dbe174bd0867498cc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "pt-br/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "119b4f62685c97a57625bb2cf62940e93b2715ae245b6a1a3309e2ce49a5e259",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "th/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "f81d861b376a31f095cf2c57f619e6e3140a0a9efa86c25d76282c6a8ffd3e49",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "vi/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "bd1322c2bd55e8612a9af8b2e17baea5fc45e4a7cc5241c5939a3cf87204aa23",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "zh/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "a7543da7c86297c67c1a6b0df3e26281bb1a71ba9d62e9a467aab2b26c08f3ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/news/",
+      "file": "ar/news/category/news/index.html",
+      "sha256": "9564c6c2f50a2ad6d93c6c32fdd965a6767b2cd466cffd32b8e7245549cc2901",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/news/",
+      "file": "de/news/category/news/index.html",
+      "sha256": "fbcee016540dbef5171897fee020ca2d7b399c63db5e42d3dfe032248fd878a8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/news/",
+      "file": "es/news/category/news/index.html",
+      "sha256": "e2a07bb166c89091986e180eea6e4510160a8a994b1a2a4ef0fa1d6026cb8e61",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/news/",
+      "file": "fr/news/category/news/index.html",
+      "sha256": "a437cff611ed2e9c056e6ec46d9a5b075bd97f796fdbfe252bca8194ec963cb5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/news/",
+      "file": "id/news/category/news/index.html",
+      "sha256": "a74eab0e38425ae913998f75ec65803fef39bf1c18e2fd68db0623f86b4e66ca",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/news/",
+      "file": "ja/news/category/news/index.html",
+      "sha256": "17b0847fdd3d0ac044f67b865388c1ebdded79991c2d91acca896d32f83caf69",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/news/",
+      "file": "ko/news/category/news/index.html",
+      "sha256": "0c34fa7b4b8833b5258d542f0d97fcf65b07071ee6d0aa6f62b3ab5592155a3f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/news/",
+      "file": "news/category/news/index.html",
+      "sha256": "93628593a02dee80d586d637cce08347460446b69a8c86b736117e9c87895ebe",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/news/",
+      "file": "pt-br/news/category/news/index.html",
+      "sha256": "7bbe12e015838b27b75335115b0108cb9f401888160ed070b76e406550225736",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/news/",
+      "file": "th/news/category/news/index.html",
+      "sha256": "e13887bc124d823925cc57576a0674ed1e42a007c059851b1206f834bbdf4a8d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/news/",
+      "file": "vi/news/category/news/index.html",
+      "sha256": "1306df068f9be5b32a4027f96699a0724fd6ff5a4ab8d01f02c88878789f2d13",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/news/",
+      "file": "zh/news/category/news/index.html",
+      "sha256": "fafdc0d28ac6b2f44c47b30181abef986d7c62e58536e0beb140bde527271d55",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/buyer-guides/buying-guides/",
+      "file": "ar/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "dd952a75351c7260ddcf179cd9ef442ce21d6f5928b44b88d9247803fbdecb47",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/buyer-guides/buying-guides/",
+      "file": "de/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "82ec295babfd883889291d739597f921a5048e07086e5ee03bd9c81b1a7cd7a3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/buyer-guides/buying-guides/",
+      "file": "es/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "fc73f7ed2b11e64ae1e446e9e94c07c112f4148c090624e45e2f8e6124ee62d7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/buyer-guides/buying-guides/",
+      "file": "fr/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "a4567613e54bba663735d45f3c4d8b39178f1bf529a8b7946ac6a9dd1d043558",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/buyer-guides/buying-guides/",
+      "file": "id/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "618fbd8d9a8eba0a21818bd59c706e7f14d9f3354988d17897a4f4eaeb594a51",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/buyer-guides/buying-guides/",
+      "file": "ja/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "5035ecf2e8b02a66da3909b291cb77a61a5ac56416b7e72e3f93469d4eb335f6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/buyer-guides/buying-guides/",
+      "file": "ko/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "0b35ebfea1f61108aee79cbedb336b05bfad84051c2476194911069baf3ee733",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/buyer-guides/buying-guides/",
+      "file": "news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "d07eb46fa2f5fd9be9bea30267ca7095c017d20fce7427f0ba2093bebe473e70",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/buyer-guides/buying-guides/",
+      "file": "pt-br/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "bb882d52e6c1761a235048b35233f5a7428119e7e27278b799fe3f6f1c8719bd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/buyer-guides/buying-guides/",
+      "file": "th/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "7e23c370453a587e522fc7e3661013f308c0c42accfd05de2244ad76163ad39b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/buyer-guides/buying-guides/",
+      "file": "vi/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "c9dfc1586078113f32dc6b9d85e19e708c7c333854e1f73c30e4f33703854594",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/buyer-guides/buying-guides/",
+      "file": "zh/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "56046e39645154384fab4a5303604d4ec3c0c5b83f4f64d0b9651b8fb833f1cd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/buyer-guides/ev-guides/",
+      "file": "ar/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "84f9d20fee01be6eb8c543bfa718c8d02f3cb44e1108826e70c4df4fa6ca8443",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/buyer-guides/ev-guides/",
+      "file": "de/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "37a76c38d6995b3e5e23612064e391123fd0770d1daeb086707e05b53563d84e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/buyer-guides/ev-guides/",
+      "file": "es/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "58648322b76152e7d572ddfbc04720a12db98b426bf5d047521cb398d6e03c1b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/buyer-guides/ev-guides/",
+      "file": "fr/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "338c179575a90eac926c1216abc544f0e301230dffe43b857f7e5dc36f663a28",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/buyer-guides/ev-guides/",
+      "file": "id/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "1f03a4c523c6b8484bf3c67ed7af98a1b269dabb3b2677ddc4869992f5b63e33",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/buyer-guides/ev-guides/",
+      "file": "ja/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "c320f5f7ed294830913420e6b97c0bc408e25d70998bfda6e825815cc94ed5ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/buyer-guides/ev-guides/",
+      "file": "ko/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "85c690b45dcfa53a57dee2e6a34de55880111bc5d1beb5bada2b5db6eaeae13a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/buyer-guides/ev-guides/",
+      "file": "news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "42d41f6ce93920db0622387c33aad517637b1821ed3096794dd91417c77bbc58",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/buyer-guides/ev-guides/",
+      "file": "pt-br/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "870e134207374c79971cb442be26d7fba9e06dd08c4646ce1247983117bf3e5b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/buyer-guides/ev-guides/",
+      "file": "th/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "b9bc99efdca22950e55335e7fb96a7f136b731775078cf78b82f60373a309d6d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/buyer-guides/ev-guides/",
+      "file": "vi/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "ea17ed4ddbf36432d46be084baedc52bc29e6ce893cb75cfddd056aad4f4873b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/buyer-guides/ev-guides/",
+      "file": "zh/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "eae2e051921986284822024f8a7498e61bd03fec4ed39d1724725dc97be73108",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/buyer-guides/import-export-guides/",
+      "file": "ar/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "6db9fc95c41818954a5b749511e73def2745e0bba72e88417a3a82fb8a027738",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/buyer-guides/import-export-guides/",
+      "file": "de/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "25e912360e26b88fb81b679c73354a06ee356a6abd1f9c638c8e3eaa3b2943bf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/buyer-guides/import-export-guides/",
+      "file": "es/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "ee8976f53047ecb3d939442607062e5cecd695789497e860a8e6e1bd121736aa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/buyer-guides/import-export-guides/",
+      "file": "fr/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "3713c7e3fca3d865358289bcbb1af6f2e343ee776d9a8d7424faf009b1d8a7b2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/buyer-guides/import-export-guides/",
+      "file": "id/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "a893e7c8a3759c11e699002d42284381a76e399b951fd007ba51c4b26a0da561",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/buyer-guides/import-export-guides/",
+      "file": "ja/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "1659fcc8ba3d2a3659c661ae4e00c0208cd149731c35ae1d4f5ba0b5b4b7c0fb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/buyer-guides/import-export-guides/",
+      "file": "ko/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "93b4b6b722a18497ce45587db331af4d98fba75bb64fcc444a3476309f46d222",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/buyer-guides/import-export-guides/",
+      "file": "news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "94d6f994b742ded44db7b9c66d301529369fd02bec7b8d128df7a1f53940d3f9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/buyer-guides/import-export-guides/",
+      "file": "pt-br/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "52acd2b2302be0ef291e2909a1abdb941ca6ec42742c9dff3c72261e05f4d619",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/buyer-guides/import-export-guides/",
+      "file": "th/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "b7e46ae0d70e2d5a49eeb1cfcd6d184b01cba72fe98821caa8e0d68a45a4a5ca",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/buyer-guides/import-export-guides/",
+      "file": "vi/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "c3bbdea162d8eadea00a4e2e330a4aca9e236220939a10435d029acf43d1bf7e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/buyer-guides/import-export-guides/",
+      "file": "zh/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "0dd33740397a1f513e240160772a4e4d46d86a3ac4bb150c03546c276e608fed",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/vehicles/electric-vehicles/",
+      "file": "ar/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "ba2f270024ecdbe34554044759d3b10674cd2e72228953bd6260fdf3c35a2749",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/vehicles/electric-vehicles/",
+      "file": "de/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "9ca46851f9cde676a6df0a3c80b5dcf81be7efdb6ee653842f410a41de38c799",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/vehicles/electric-vehicles/",
+      "file": "es/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "d472b015beec939172f7d6d63b776e45b8dc2f0bf9b04a1af6ece560eac182e0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/vehicles/electric-vehicles/",
+      "file": "fr/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "022636dcec2dff83402f4d07897ce821160e8b92ce88d000ce25206050d8f82e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/vehicles/electric-vehicles/",
+      "file": "id/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "e739bf57fd7ceb783a1d5f3cc0e6a06aed094a34d1c0b367952d2ca0ffb3186b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/vehicles/electric-vehicles/",
+      "file": "ja/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "6ca190b1d412c39fe6218cd412f546239a58fea73ba90c0974743989c4b23849",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/vehicles/electric-vehicles/",
+      "file": "ko/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "f033a4ce899b108c58be9dad9c800f973d9ac8cae15eebd4c51c01a5659040b0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/vehicles/electric-vehicles/",
+      "file": "news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "96ff5987bbf931fccb38a583690ddfffa6456730377827e2fc58becf06144d2b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/vehicles/electric-vehicles/",
+      "file": "pt-br/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "8541d46a51dedafdda8f65c038e3afa8bd337ed69818c9996ce4c610fec12409",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/vehicles/electric-vehicles/",
+      "file": "th/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "6decf19054c819838d0d49d06941be709ae0501db91352a332f8c92958f06022",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/vehicles/electric-vehicles/",
+      "file": "vi/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "627338614067ec9a140a7134ae87814a723b40505d41bc98412cb4b20457e965",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/vehicles/electric-vehicles/",
+      "file": "zh/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "27dfd9592300124cf01a49f1bcb15f6c14a389a286d6436bf2fb08f5e77d88a9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/vehicles/hybrid-phev/",
+      "file": "ar/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "e8ea120eafb70c3d6be5c74abbf9e8b397c734d2e18c595bf3581b46c83a3979",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/vehicles/hybrid-phev/",
+      "file": "de/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "a0786cc497a74f60f65f909f880c520ead2e4c04056e895fc172c2b8e152debc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/vehicles/hybrid-phev/",
+      "file": "es/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "373fe8cd878ab14f1e1bbd4c5b024bf6dc37ede5dc861b6848490ef87e52c80b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/vehicles/hybrid-phev/",
+      "file": "fr/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "e8f0c5163b844f72c7157fbfe7547400abf5af0332e8ca49028ed49c2bdb35ee",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/vehicles/hybrid-phev/",
+      "file": "id/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "52a7cb185023380b5717df85e107baa9e126394746b156495ca3ff37e356e8c6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/vehicles/hybrid-phev/",
+      "file": "ja/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "ebda304243087aa534ac5bf587a94d296c70635a1f85254d169337f17f491dc4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/vehicles/hybrid-phev/",
+      "file": "ko/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "b5b2872c0b993c7d1382a804f32e64ed46bc33a84c5cc5f69143ec94465ab2c7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/vehicles/hybrid-phev/",
+      "file": "news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "96c51cd1b468130ddedc1fd5da51667ee7ad4ad44cf793d74f9fc7b4d1b5d266",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/vehicles/hybrid-phev/",
+      "file": "pt-br/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "4a023c1e2107ba5b6269651ed56d811c5a3c49fbd03c23d44ac5930d0ffda6f2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/vehicles/hybrid-phev/",
+      "file": "th/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "df02cb0bdb0502c4ef3f7a40c85c70d8a9c11d73cdbc21e6dba2af631d6206b3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/vehicles/hybrid-phev/",
+      "file": "vi/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "916b157cd619dd657e4d96aeca3fc631cd92cc0c9f68ccd1a6c004245c97c154",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/vehicles/hybrid-phev/",
+      "file": "zh/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "28e8df1ac29dda58ec0a1f743dd43714b2f64a66a8717a1df307ac4f0247e42b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/byd/",
+      "file": "ar/news/tag/byd/index.html",
+      "sha256": "80ae3c6d8feb0aa62081cdfd550cb2785d941a241c83be7f486d0fbeec840405",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/byd/",
+      "file": "de/news/tag/byd/index.html",
+      "sha256": "6fc2304ab923326b1894ca889c8e1b6746b5489974821a44fc21a23479096af7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/byd/",
+      "file": "es/news/tag/byd/index.html",
+      "sha256": "f1af80d1ec6fdc602c0b48e90b1f3a1c81043c09d7c3648b753e1e1e6da9a16e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/byd/",
+      "file": "fr/news/tag/byd/index.html",
+      "sha256": "5b469b5c3650c5c8611fac241dd7b62dfc4de76664d973215562301652f03f48",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/byd/",
+      "file": "id/news/tag/byd/index.html",
+      "sha256": "00a2b2cd9733b43003da92c6f8c56454ed2d5c2ee93dc952b4d5bbfefe25d6cc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/byd/",
+      "file": "ja/news/tag/byd/index.html",
+      "sha256": "1296f99eddea142b1babeac547b9123a539b96e0ea49d17787380865d005a2ed",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/byd/",
+      "file": "ko/news/tag/byd/index.html",
+      "sha256": "af315d7ebabc73f7e4184158c7ea8d14f3471467510c3b3381b82d549dac99e1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/byd/",
+      "file": "news/tag/byd/index.html",
+      "sha256": "01555af1baa845e895df224fa87f09114fa9ee52aac099ba3d529e5fdfdc0ec5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/byd/",
+      "file": "pt-br/news/tag/byd/index.html",
+      "sha256": "cde425a2adf35886e76d1899dd1b54af6b5a3a3e43bba0dc3ad0f13a6a76dfbb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/byd/",
+      "file": "th/news/tag/byd/index.html",
+      "sha256": "efc27b113b5312c5b8be39d0bfcd4ba74ca93ec82a583519a0e0c7a880ee6aa7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/byd/",
+      "file": "vi/news/tag/byd/index.html",
+      "sha256": "f14a16c9bbeb4253f80a7e0a84507b2c5a2362d54ca6f217e8c6b684a7ac4fec",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/byd/",
+      "file": "zh/news/tag/byd/index.html",
+      "sha256": "4e3fe69faef68b2dfd60c5a255b6d4707a64d6bcbdbf4f64d692bddbfefe71b2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/chery/",
+      "file": "ar/news/tag/chery/index.html",
+      "sha256": "ce8cbd1d6d47f51c85c08c5c9828eea84c1acf9fb8a8ab4e75f5df8783b64f9c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/chery/",
+      "file": "de/news/tag/chery/index.html",
+      "sha256": "2d9f0d0d45bdead6c520616cffa8e73f66510a5749a1b1507bb51ba98c43a212",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/chery/",
+      "file": "es/news/tag/chery/index.html",
+      "sha256": "e463b25a19a13bacd1d9ba07d9ba6a2ece61c14241c5d244345ed64cc0a4cddf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/chery/",
+      "file": "fr/news/tag/chery/index.html",
+      "sha256": "f154caa249fe2d88bb40a15dd2f1b7d30de2b85458addc5981a8635ed2b4a0e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/chery/",
+      "file": "id/news/tag/chery/index.html",
+      "sha256": "07f3c9c7c41c927021313e9fef80b5fbb61a598e27bbd8e294de2c2320e8d467",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/chery/",
+      "file": "ja/news/tag/chery/index.html",
+      "sha256": "c7bbfdbb78ed76c19fda41d8143994add5c6bedce4106620f8f844ed5669cebc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/chery/",
+      "file": "ko/news/tag/chery/index.html",
+      "sha256": "31deafa168480b6ffe9d97dd66b23cedfe1126373172ac0d6531b916c9b394c9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/chery/",
+      "file": "news/tag/chery/index.html",
+      "sha256": "f234671a7e19ac661cbd1324a05bf3f42d61f2b62bc501750de949b6ca7037bd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/chery/",
+      "file": "pt-br/news/tag/chery/index.html",
+      "sha256": "fc6d47dd84993e03b22b5540cf112fe16576baae9bff85bcbf8b55b9625865ea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/chery/",
+      "file": "th/news/tag/chery/index.html",
+      "sha256": "8ef3d853cc4ac9f7a72212f3ecaa669c8b8bb75172f35cd0e09076c2b2ea1acc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/chery/",
+      "file": "vi/news/tag/chery/index.html",
+      "sha256": "71bae25b4692bc0a4caa99245776cf125b57d9e55b2609932c96a6a0abca12af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/chery/",
+      "file": "zh/news/tag/chery/index.html",
+      "sha256": "1315c5a626d9d22b00508fd09bdacdcc995e60eed9da0f6c34fd7dfc4d515307",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/cltc/",
+      "file": "ar/news/tag/cltc/index.html",
+      "sha256": "d1ca19abaf4abfdbe5709cf629fbc954206a544f21f339018073a157933d319a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/cltc/",
+      "file": "de/news/tag/cltc/index.html",
+      "sha256": "0308623633a7970f370269a5b83f1eb4c93062c043f1bd400b9a29572349c384",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/cltc/",
+      "file": "es/news/tag/cltc/index.html",
+      "sha256": "857dc99dd15af45bff736bfd0b80a379ee7c0867a08f5860144f6aa7aff8c907",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/cltc/",
+      "file": "fr/news/tag/cltc/index.html",
+      "sha256": "d5a090ea312ab82cd1787b0e5d3b37b07295905039f4c3c4a400db9a78923852",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/cltc/",
+      "file": "id/news/tag/cltc/index.html",
+      "sha256": "8cb47f72dfb4bbfcc7fef233ee9aaefc29438bcfe2e187919c27f5c1bb89c37e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/cltc/",
+      "file": "ja/news/tag/cltc/index.html",
+      "sha256": "5853696c42f1beae29bc02804e3c13ff46532159f0f0d162ff8ae63cef8d70dc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/cltc/",
+      "file": "ko/news/tag/cltc/index.html",
+      "sha256": "e64321f9bae7b0a3b226d1fb4b3d3523b9114bc30067e9d5bf2c3072e770700d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/cltc/",
+      "file": "news/tag/cltc/index.html",
+      "sha256": "cc3842565e515edd9910488d450fedb2d5959fdf1d3194124307799417eed639",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/cltc/",
+      "file": "pt-br/news/tag/cltc/index.html",
+      "sha256": "59af37b04fc355f18298f656d2c605f51d7d3a84ad3f98af77b170fe5a8b26a8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/cltc/",
+      "file": "th/news/tag/cltc/index.html",
+      "sha256": "11eaf264e5a520765b6ca50fdf848d7765f7ac3d89bd7e57899a278c0d2fbea8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/cltc/",
+      "file": "vi/news/tag/cltc/index.html",
+      "sha256": "1f4ad15d8146c123b9f08c80e72747b23890d5de5d05baeb926f5283e1a8a254",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/cltc/",
+      "file": "zh/news/tag/cltc/index.html",
+      "sha256": "b2982d801e3d50b8b28ac27f4c7c29a5d09a109d91523137dd6234415967ac9e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/customs/",
+      "file": "ar/news/tag/customs/index.html",
+      "sha256": "2cb2e259ed0e8975fe25efb5bf8624e68f4128b4a213c5bbe363ed59a643fa2e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/customs/",
+      "file": "de/news/tag/customs/index.html",
+      "sha256": "b0e9eeba8149bb0580a695316403608d0aaa4d8b6233e82031111ddce78b1474",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/customs/",
+      "file": "es/news/tag/customs/index.html",
+      "sha256": "3447594065ca36e6e34c668286618b42efd9a8743fcfdbd9b06815bbe422da01",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/customs/",
+      "file": "fr/news/tag/customs/index.html",
+      "sha256": "da79a6d71c67f92a6da99b8637dc22ec3e6cf93d967ab77808dae1cf3a0cc329",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/customs/",
+      "file": "id/news/tag/customs/index.html",
+      "sha256": "a75fdf33cc92cab33aacb788c84bc30cb32c83f6cbc5d674788e0381ab3d1bc5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/customs/",
+      "file": "ja/news/tag/customs/index.html",
+      "sha256": "126f19fac2fac4d7d100f84414f2c72cd00342debfbf3639b73be12540404ce4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/customs/",
+      "file": "ko/news/tag/customs/index.html",
+      "sha256": "1254887ab8ac76828ccb1b0e20df2601ec19d2adb7e7f7ad9410ad3ee7e0be05",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/customs/",
+      "file": "news/tag/customs/index.html",
+      "sha256": "d15362a1e9fe6e3ef98b2f61f1333f6056aec4e805e7dfe0defc435dfc072882",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/customs/",
+      "file": "pt-br/news/tag/customs/index.html",
+      "sha256": "6aa6b7b7ac6afbde4b7364128f937cff3c07adb433c9e33118e7a1baa2c7fe1a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/customs/",
+      "file": "th/news/tag/customs/index.html",
+      "sha256": "ae59f69cc91d7ab7c5703b9fba2920fb1b2d5012db4295a2ea1979d650ee6926",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/customs/",
+      "file": "vi/news/tag/customs/index.html",
+      "sha256": "978287f2e6cc9c15192a0a9c824b27fc3af2940d6f6a0ba382eb87256356e7b0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/customs/",
+      "file": "zh/news/tag/customs/index.html",
+      "sha256": "940cdfcad767a5352740b596545471e605905d079238bbdb5ce3b7c59dd718e7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/dolphin/",
+      "file": "ar/news/tag/dolphin/index.html",
+      "sha256": "e168253f7e70ce8bbc43cf76f28401414e6c20853b0adb965cdb32c2057c570e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/dolphin/",
+      "file": "de/news/tag/dolphin/index.html",
+      "sha256": "b70a369e99da6ca7af60a5c68260aff660447d1a57bfa2744422f0d962e74edb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/dolphin/",
+      "file": "es/news/tag/dolphin/index.html",
+      "sha256": "c626e2e7b27cc253bc6ac3a6a3cf22fba22618dd354b267c00b8837558c8e130",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/dolphin/",
+      "file": "fr/news/tag/dolphin/index.html",
+      "sha256": "b0dfd79323eba4048aefaab5ced118b78e4540ed68ae13af73a9a95bc3249d43",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/dolphin/",
+      "file": "id/news/tag/dolphin/index.html",
+      "sha256": "bb52bab91f5e673718f5416b5fd561c7e0d92d113343271514cebbc2cec3a7d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/dolphin/",
+      "file": "ja/news/tag/dolphin/index.html",
+      "sha256": "766291f6859e8e310a7e353b2f2cf301504eea69e4eb828ec400c40e23a9f0d2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/dolphin/",
+      "file": "ko/news/tag/dolphin/index.html",
+      "sha256": "7e12740b7feec8e482db304aabbb6eddfc51a9201ac5e85e77469fcad34e3534",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/dolphin/",
+      "file": "news/tag/dolphin/index.html",
+      "sha256": "5321a2fc56906e8130eac428d53d79bf63051fd432a58e24dadf83b85a32d8af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/dolphin/",
+      "file": "pt-br/news/tag/dolphin/index.html",
+      "sha256": "cb2d05ed8b85f53f16b33f15639ef720a694bcfd4b35dbd999917ddaf070cebf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/dolphin/",
+      "file": "th/news/tag/dolphin/index.html",
+      "sha256": "443aa5867b01bf5647d9ece7177f0f408929ac69f94dd1acef2f566329c9379a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/dolphin/",
+      "file": "vi/news/tag/dolphin/index.html",
+      "sha256": "3f279ec8278212e10ff74f46b2f85f3e8bf3b036781d49e868f7d16c9a86af1b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/dolphin/",
+      "file": "zh/news/tag/dolphin/index.html",
+      "sha256": "70895f757b565a16e733ba10254d4d09d91e25760395db6fb58e994509f872b1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/electric-vehicle/",
+      "file": "ar/news/tag/electric-vehicle/index.html",
+      "sha256": "60952ea5e9c11e2bf14f91fe9c597057c584f98afc3382371b47fdb701201724",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/electric-vehicle/",
+      "file": "de/news/tag/electric-vehicle/index.html",
+      "sha256": "ed6488d18790cfb319a3f1ea48c6b895fb61b94e38d1f06f73451cce18a92cae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/electric-vehicle/",
+      "file": "es/news/tag/electric-vehicle/index.html",
+      "sha256": "1421eb1fb3d5e366d47f69dbde2f9f4f3539aa2edce2117b8de6f881aa94bb99",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/electric-vehicle/",
+      "file": "fr/news/tag/electric-vehicle/index.html",
+      "sha256": "17ccef25142be68e7be8d705600d3a6ae76f106312756e2f1e748c48179f5d47",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/electric-vehicle/",
+      "file": "id/news/tag/electric-vehicle/index.html",
+      "sha256": "51de3c06250b5707c9a234afd312dad1a2500190dac8d03282b4f9390a9c5942",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/electric-vehicle/",
+      "file": "ja/news/tag/electric-vehicle/index.html",
+      "sha256": "edd90fc45282c693edd58c60ebb4fd22eb35d80e9d68919c53f52a90deb36d24",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/electric-vehicle/",
+      "file": "ko/news/tag/electric-vehicle/index.html",
+      "sha256": "3e963ef63133e8f46117292f03b196370de7084cc8c74766ae0752893a1635ea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/electric-vehicle/",
+      "file": "news/tag/electric-vehicle/index.html",
+      "sha256": "e151e1f2ab9b3892d825459420d082bdc6437a32a550143309b407d78d27c6f3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/electric-vehicle/",
+      "file": "pt-br/news/tag/electric-vehicle/index.html",
+      "sha256": "a1e7b3f3471e320b4ca3b959c71014050b171bf0b5a3508ddea7194da74c59dd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/electric-vehicle/",
+      "file": "th/news/tag/electric-vehicle/index.html",
+      "sha256": "477c712b946658105fa7254f46944cfc3cb3f21099d06772877a1ef4670c6f50",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/electric-vehicle/",
+      "file": "vi/news/tag/electric-vehicle/index.html",
+      "sha256": "91d80d51390396760b50b23063802c12a73eb157dfa60caa4c49e37505c146ed",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/electric-vehicle/",
+      "file": "zh/news/tag/electric-vehicle/index.html",
+      "sha256": "2f5859aba237f5ab687dd88ceffe521f187afd54efd1889fa6c30786b3a4a3cc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/europe/",
+      "file": "ar/news/tag/europe/index.html",
+      "sha256": "3edbb94281217fa5c250c600cdade7f6f82e25a500f7cf5a6e6b180782bbb3ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/europe/",
+      "file": "de/news/tag/europe/index.html",
+      "sha256": "579b978426efdad6143aaf8054e6db00083e97c1b5126020228f2095708ad311",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/europe/",
+      "file": "es/news/tag/europe/index.html",
+      "sha256": "007e6b579d4cc17b3a5732e33b6db2d6691352f98ba774ed8a2487011370337a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/europe/",
+      "file": "fr/news/tag/europe/index.html",
+      "sha256": "271c1b613e1e65e95d12d1d83ca4f19b790dd63660b0096b3ed507d3069c9192",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/europe/",
+      "file": "id/news/tag/europe/index.html",
+      "sha256": "22c28fea8d9052b2770e1cb6ea190138da4349fb5d66cb976b268867517dcc77",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/europe/",
+      "file": "ja/news/tag/europe/index.html",
+      "sha256": "f1644212346071b0fcb623adbc4541f3b116d7ddd89c84613721daf46c4ea618",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/europe/",
+      "file": "ko/news/tag/europe/index.html",
+      "sha256": "73f874a8a19c67649737fe95ffa537243c28999a1769d1d4a0743f5b97acbf34",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/europe/",
+      "file": "news/tag/europe/index.html",
+      "sha256": "fb9b5ad90cbeb1aae47c36142d273e367cab201fbc43522074f297fed834cba0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/europe/",
+      "file": "pt-br/news/tag/europe/index.html",
+      "sha256": "d4ec688d903b29b7496594deb36396297819b0643f211950450afe73b66c03ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/europe/",
+      "file": "th/news/tag/europe/index.html",
+      "sha256": "8086aea55cd2203a5ec046ee3b74e19b507cd8eb01ca273713f383329369d9b8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/europe/",
+      "file": "vi/news/tag/europe/index.html",
+      "sha256": "2fb14e988d3317478bc3a8b4afc756a6ee56049f00c6c555dd351dac9d9a6665",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/europe/",
+      "file": "zh/news/tag/europe/index.html",
+      "sha256": "f1a8366916a657d58ad97de1d841eed0998e23ec35fc638481a673a41d3f7eb8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/ev-buying/",
+      "file": "ar/news/tag/ev-buying/index.html",
+      "sha256": "c9dfdc7316fa17659bb2a2fcaa2b0ac37b594850be3a4d90900c3b48484afaae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/ev-buying/",
+      "file": "de/news/tag/ev-buying/index.html",
+      "sha256": "42af7827717f4ac96b1d7a15d931e26ee3d69410e3d8225d08cd35596506d6b9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/ev-buying/",
+      "file": "es/news/tag/ev-buying/index.html",
+      "sha256": "2a71a6c7a86fcdd05113e0b3d4ea2fbe88d80a16a326a0a6695718594afaa167",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/ev-buying/",
+      "file": "fr/news/tag/ev-buying/index.html",
+      "sha256": "cda7a641918357ef37b2d3c52311943fd408acbb3ddcbebfb4a918e6a33ff43b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/ev-buying/",
+      "file": "id/news/tag/ev-buying/index.html",
+      "sha256": "b092dd8f1e9df626f0d92349f8f89571921b9aebeebe609f492121784826c336",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/ev-buying/",
+      "file": "ja/news/tag/ev-buying/index.html",
+      "sha256": "62f27ef652f507ece450be499b01692f040e5e61f595ebad6f799043f053e918",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/ev-buying/",
+      "file": "ko/news/tag/ev-buying/index.html",
+      "sha256": "bd630b0021460b27e3ef36fc3564ddc00612567c15389f12dc8493c3c634ba4c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/ev-buying/",
+      "file": "news/tag/ev-buying/index.html",
+      "sha256": "180693f95b9d68953c9709853e16d1e33b94f1c52d3e53228307ca7b81dc0cf2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/ev-buying/",
+      "file": "pt-br/news/tag/ev-buying/index.html",
+      "sha256": "62aa774b28e4657522e9bae97f050b4a80ea08bab01171bde7ebb60235acffe0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/ev-buying/",
+      "file": "th/news/tag/ev-buying/index.html",
+      "sha256": "00e39f8aa716246e7851054975b9346856d74750043f3a2874c291d4b8aa653a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/ev-buying/",
+      "file": "vi/news/tag/ev-buying/index.html",
+      "sha256": "6d1d9f0ec1e75c1f2941d830ee4395c27a1d58b2d7880877a956a8a5cde01c08",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/ev-buying/",
+      "file": "zh/news/tag/ev-buying/index.html",
+      "sha256": "6633bc67376fa45f11ca509b5f9a5a94caa3520ac394916c7a70402e44019718",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/export-spec/",
+      "file": "ar/news/tag/export-spec/index.html",
+      "sha256": "3fb330794ed24ededb4ab7a93d10f82a8dd27fd902396a1f9df224007ef89fae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/export-spec/",
+      "file": "de/news/tag/export-spec/index.html",
+      "sha256": "231c5b0350447cd1afbf5bc2f0a93de575611a6c36a4104c9a4a5b02c5cd7b4f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/export-spec/",
+      "file": "es/news/tag/export-spec/index.html",
+      "sha256": "5dbb2243f5c9584c2cfb99eb671028a2160770335762b616285b3dbc275dcdda",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/export-spec/",
+      "file": "fr/news/tag/export-spec/index.html",
+      "sha256": "66411c745e774257f248137ef0600bcaec6c04ebd0d7b55b3ab3cefd3a4cdd76",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/export-spec/",
+      "file": "id/news/tag/export-spec/index.html",
+      "sha256": "2d605eb3b7cac8db6892663a95cdf415c40f6f6ffb93c74043ebf673a2872593",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/export-spec/",
+      "file": "ja/news/tag/export-spec/index.html",
+      "sha256": "10e939eae4c9434b0b5200676e0f544a76123d5e47fe1cb0f7c572b9194fa39a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/export-spec/",
+      "file": "ko/news/tag/export-spec/index.html",
+      "sha256": "49a2ebf62c07ff2e456d3e1590e0b59d69a847d8bcedf6099bcdb4f015897b4e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/export-spec/",
+      "file": "news/tag/export-spec/index.html",
+      "sha256": "db5e32df650fda281f5ec77f4962f94d1029033197ed4b27db2e44ceafb5ce2f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/export-spec/",
+      "file": "pt-br/news/tag/export-spec/index.html",
+      "sha256": "534310d43ed1e1c0899c9fd916d6016c50741b19c22c38dd2a59e260be613cf6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/export-spec/",
+      "file": "th/news/tag/export-spec/index.html",
+      "sha256": "f17caf3ed2958b84e46ab175750ed80b910b8a3caa1dfec05e43636e597a964c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/export-spec/",
+      "file": "vi/news/tag/export-spec/index.html",
+      "sha256": "2dab4ecdf07f56b23c438b839591c8152282167f9012e4078875c35efa2c8be3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/export-spec/",
+      "file": "zh/news/tag/export-spec/index.html",
+      "sha256": "a9e8c27e35b884b2047e5c9bfeb256a4e2c9a33de0e171c1e792a5bdad0a9bb0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/family-suv/",
+      "file": "ar/news/tag/family-suv/index.html",
+      "sha256": "752983300fb3ddb1523064e359f2680e6c3a0411f55c919dcd0695d6b81dd8a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/family-suv/",
+      "file": "de/news/tag/family-suv/index.html",
+      "sha256": "4a79dc443d96d94d2778538bb20ed474edba880dc37f3a66d161a83cb3906200",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/family-suv/",
+      "file": "es/news/tag/family-suv/index.html",
+      "sha256": "f96d5fffd5c07d92f0a970a28e685521fb964103087c8d999d2572d64a4e1841",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/family-suv/",
+      "file": "fr/news/tag/family-suv/index.html",
+      "sha256": "7aae22041f77b2d3d489a203e2d01193d42025a571ffe9618080d68abae6965b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/family-suv/",
+      "file": "id/news/tag/family-suv/index.html",
+      "sha256": "576cc4d91733803121af6d5024dc07210bb851b97772223dea992b813a32b592",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/family-suv/",
+      "file": "ja/news/tag/family-suv/index.html",
+      "sha256": "39f7f584bac7449c9bf4722e18a102dcd097da16a9cb7ffe0b0d18c69edcd2ab",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/family-suv/",
+      "file": "ko/news/tag/family-suv/index.html",
+      "sha256": "11c4e521ffe0854c5cbc507581b9baeea41770428cd78d4e7e1a4b5f913845eb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/family-suv/",
+      "file": "news/tag/family-suv/index.html",
+      "sha256": "b0685f374447d1fbb994eb8f37145d195efbf10610a3b9224b8684ce45f425b8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/family-suv/",
+      "file": "pt-br/news/tag/family-suv/index.html",
+      "sha256": "f9dd72a7310f5acaffb1b8e1925e7e5f0159a0d6f45d92dbce45ae69994717aa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/family-suv/",
+      "file": "th/news/tag/family-suv/index.html",
+      "sha256": "4d70ad3e62db8b3e5057bbb6306116499fbd290a3eb0b6f66d267af0cc9b2c58",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/family-suv/",
+      "file": "vi/news/tag/family-suv/index.html",
+      "sha256": "35084c9a2925976e6328b0153d8c729589e5ff36f5efa93f9de4530b25a4d69d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/family-suv/",
+      "file": "zh/news/tag/family-suv/index.html",
+      "sha256": "0f0f2b2e5a25626abad9b6da0ec9967cd24876c4fcf359235a0d440dba15a2f5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/global-market/",
+      "file": "ar/news/tag/global-market/index.html",
+      "sha256": "0def8e8858cca0af276d6c8c05f2e334982080248e19a31bdd5d30248a7d95ac",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/global-market/",
+      "file": "de/news/tag/global-market/index.html",
+      "sha256": "ab00546f11f50dfa07ea19651f97daad115904207352c3a2bfe84bcebf8fbe30",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/global-market/",
+      "file": "es/news/tag/global-market/index.html",
+      "sha256": "ad226bf911aa6043260ef02b0f7fa93d327489f4d4c9eff1aece83253b885947",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/global-market/",
+      "file": "fr/news/tag/global-market/index.html",
+      "sha256": "cfe6390b6b275c43a5d20600970433c935e2ab82acc538a2f6b1f4901973986d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/global-market/",
+      "file": "id/news/tag/global-market/index.html",
+      "sha256": "e663ac1e930739d98769a812525d110c539bbfee44c3486cbd146fed9f13bbe5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/global-market/",
+      "file": "ja/news/tag/global-market/index.html",
+      "sha256": "edb94efcf83cc59195e64ceb523a33b197f61657e47d3d8058c25b9647316aaf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/global-market/",
+      "file": "ko/news/tag/global-market/index.html",
+      "sha256": "a3f0d6734729aabc6a0a00b3b795b96082beeaf9030e9567ec8ddaac0c244fe3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/global-market/",
+      "file": "news/tag/global-market/index.html",
+      "sha256": "a872a59a3fb71c13c48bc27c749f2b2daa5da71d6faabd4a2f67a758e6881f0d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/global-market/",
+      "file": "pt-br/news/tag/global-market/index.html",
+      "sha256": "6d70d6703d0592237fdae5f720d1e73a9d84a0c85429cbcde12f3cf43ef72408",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/global-market/",
+      "file": "th/news/tag/global-market/index.html",
+      "sha256": "fefef66f91fc071db3a3ec505d70bc46d19336ce73de579d9d435fa96ba58176",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/global-market/",
+      "file": "vi/news/tag/global-market/index.html",
+      "sha256": "af53ae0fa8748e63f6cb534fad0b854fb725e3cd49fd1d9f48e3cf90027d290c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/global-market/",
+      "file": "zh/news/tag/global-market/index.html",
+      "sha256": "a9a0ae0a82528f175b30cac2f9403746e87fb0f0ab1ea36075ba8acea2db4272",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/homologation/",
+      "file": "ar/news/tag/homologation/index.html",
+      "sha256": "2d61b2c69957560f445cc898688e235f04041c29cde0d30b9bc380d506174ac6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/homologation/",
+      "file": "de/news/tag/homologation/index.html",
+      "sha256": "9ff08a7f2a15bd66d84a053c1f5803f0c320a849353b79e8784d965c45106aef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/homologation/",
+      "file": "es/news/tag/homologation/index.html",
+      "sha256": "ad05e485095a5cf44646e2eacdb0be508b391fb4187ac4dd01cf39c437ab8a0b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/homologation/",
+      "file": "fr/news/tag/homologation/index.html",
+      "sha256": "ffd00c300fbeb773938dbbcb397c4e14998cd240084656bfb44f14598eed521e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/homologation/",
+      "file": "id/news/tag/homologation/index.html",
+      "sha256": "c664dea757ce8dad1e6583a78bb6c33392c10c343f28133921b74461929d5429",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/homologation/",
+      "file": "ja/news/tag/homologation/index.html",
+      "sha256": "a93c5146af68e9776ba3b7082646b9a5453491615f423537ac950e3a2a0a04b6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/homologation/",
+      "file": "ko/news/tag/homologation/index.html",
+      "sha256": "81b752e946140a0096e6f2b7d616be82db0b05770b4410d78a4b64c865af3c25",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/homologation/",
+      "file": "news/tag/homologation/index.html",
+      "sha256": "75f2af3db807de485c002c6c6be79c5253cabdaa2bd509a409a79391cbff322c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/homologation/",
+      "file": "pt-br/news/tag/homologation/index.html",
+      "sha256": "cc0a9780375f65f397f00ca340872d594a8da5288cf256aea0c91b9d3f861836",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/homologation/",
+      "file": "th/news/tag/homologation/index.html",
+      "sha256": "8aae55634a2405ffb7c3e65f12068a2445bef703832a3dee6545a42ba14eab9c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/homologation/",
+      "file": "vi/news/tag/homologation/index.html",
+      "sha256": "2881d217a6e092456bf111ea019abf7b0b9439f9c6a0a5ce845292b7a62b20c8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/homologation/",
+      "file": "zh/news/tag/homologation/index.html",
+      "sha256": "3b45525f5838444aa963816b5f0484d4af26403c79769df30e3048b24ffe7588",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/import/",
+      "file": "ar/news/tag/import/index.html",
+      "sha256": "12a42ae0a3cef4411c475b59b7cddcb62b7f45496c81fad846f92e9b5b3be47e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/import/",
+      "file": "de/news/tag/import/index.html",
+      "sha256": "469c09adbef5f8e2e45a789e02a276483ea261e464a1b4ca822fbfc3aa8d3931",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/import/",
+      "file": "es/news/tag/import/index.html",
+      "sha256": "ad4dfbbf3e2122589d913703a73d8db78050cb0df5e0679b07e4e670b2e3c621",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/import/",
+      "file": "fr/news/tag/import/index.html",
+      "sha256": "8646ab4d820043d9c77040babcb73308405cefd7b4d06f5de4e3c7cc99440e95",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/import/",
+      "file": "id/news/tag/import/index.html",
+      "sha256": "b367512288e8f0ed82c770e0315fcc265131cd630e08c2a2a72f900a3d89eab3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/import/",
+      "file": "ja/news/tag/import/index.html",
+      "sha256": "77b46598cbf88fa283ddd2a41445dd17d9ad65b8a80761ca06dcaa7e6a9bcb89",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/import/",
+      "file": "ko/news/tag/import/index.html",
+      "sha256": "3a0aae5b2fa10186e3733cf06e7044a60663104f37c175b9e52f623732f3a0bd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/import/",
+      "file": "news/tag/import/index.html",
+      "sha256": "22563a17b3a702b26d115fbcd0f7dd027d76aea7676ce3c0557efad6e6599279",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/import/",
+      "file": "pt-br/news/tag/import/index.html",
+      "sha256": "6c52c1594d73725f44719ec352c1d383b18df810d54ba897bbfd39bc6ab49445",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/import/",
+      "file": "th/news/tag/import/index.html",
+      "sha256": "284f2c3c780ec59633f771508dcb848043c00be22a8c9de028e140f2f261eb08",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/import/",
+      "file": "vi/news/tag/import/index.html",
+      "sha256": "d4546b09175e5edf786ba581371a35c37f90fd7c7e085d9b71b9bccde43937db",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/import/",
+      "file": "zh/news/tag/import/index.html",
+      "sha256": "b2002d9f3f4eb3dec68ffc71cd9bd168a1fba88129d20485b75c8ea4eb11181a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/market-scope/",
+      "file": "ar/news/tag/market-scope/index.html",
+      "sha256": "c834c6a80b2978edf4d585bd82bcdb5b7bbf1e555290dd3a2300ec2e0a220925",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/market-scope/",
+      "file": "de/news/tag/market-scope/index.html",
+      "sha256": "d380ef43dbd954a459e5d5957f15ff32b62ad08d8f10a8a10496644d396cddbb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/market-scope/",
+      "file": "es/news/tag/market-scope/index.html",
+      "sha256": "af4fa30faa990604fd141f533498821f010268f026c975d6930bb14db1f3aac6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/market-scope/",
+      "file": "fr/news/tag/market-scope/index.html",
+      "sha256": "b2d61824e2057315206ace6c4b2721e9832bc1104dc3fb6bae0f83678d198526",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/market-scope/",
+      "file": "id/news/tag/market-scope/index.html",
+      "sha256": "9e0f0a513f4ec890cd5b6b593f768486ec4e45e409702290b2332bfac8d8ccd4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/market-scope/",
+      "file": "ja/news/tag/market-scope/index.html",
+      "sha256": "4495bc483f463f38ea713a47d6912568b3549ec99e7c61d9afa2ce281ec3db7f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/market-scope/",
+      "file": "ko/news/tag/market-scope/index.html",
+      "sha256": "daeccd2be15c83e15f43ba781f39b3f2a049fc1c362faa94c64937c82ba929bc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/market-scope/",
+      "file": "news/tag/market-scope/index.html",
+      "sha256": "681c1e3ea73c3ffba7cb85484cfb1b34768a8f80ce0c01b75a1a7c3fe7540464",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/market-scope/",
+      "file": "pt-br/news/tag/market-scope/index.html",
+      "sha256": "5ba1f9b1698c14e70b86764501867a42dca987b70af34bbb598202451243e738",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/market-scope/",
+      "file": "th/news/tag/market-scope/index.html",
+      "sha256": "05b7a501eb7376a35abbd6ac39d99198c439cc124ac969cf2bca5f40d57fd655",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/market-scope/",
+      "file": "vi/news/tag/market-scope/index.html",
+      "sha256": "934f022cfe16c124461ba33673deb65090e9aec66eb31b06a6216edf1705ae4c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/market-scope/",
+      "file": "zh/news/tag/market-scope/index.html",
+      "sha256": "10d766a37b3410227a615a5afcc4101c9cd2a4dadc2c1c814b8688a3260d1344",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/market-specific/",
+      "file": "ar/news/tag/market-specific/index.html",
+      "sha256": "75a567e78793981455b2ccabbf02415f79d13e48c1104236fec6018a966bd862",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/market-specific/",
+      "file": "de/news/tag/market-specific/index.html",
+      "sha256": "d849fce71e19cd4f7cf871af704a0aeb63ec66ad30bec667fe6582dac9135fa9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/market-specific/",
+      "file": "es/news/tag/market-specific/index.html",
+      "sha256": "a54ec2b39e3ea25951f41ff89bdcf1c8f0932a5e1e8b48d5a547489c0feb099d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/market-specific/",
+      "file": "fr/news/tag/market-specific/index.html",
+      "sha256": "cb2866ca2ebc955a28e9c38cba2a103a33f7ab77299ca4049a8d94fc5bcddd14",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/market-specific/",
+      "file": "id/news/tag/market-specific/index.html",
+      "sha256": "44daff8cbf62c2e1a35aae9ff54d823f563bc252ba99690580be843e49e07428",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/market-specific/",
+      "file": "ja/news/tag/market-specific/index.html",
+      "sha256": "6b6f3e56c7a9ef9d95bc0e68b9a575ec23fcf1a02c3e5fecd5bba4653e6cba68",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/market-specific/",
+      "file": "ko/news/tag/market-specific/index.html",
+      "sha256": "d0c2443f62139586b981274197a6612fa76c7c44cb81129ee0aadc2c63ea775b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/market-specific/",
+      "file": "news/tag/market-specific/index.html",
+      "sha256": "3e8d69a18c8b8a2b4f03835ec0fb8ada75ae2ed6b834ae0a2a5f85dafe85ef22",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/market-specific/",
+      "file": "pt-br/news/tag/market-specific/index.html",
+      "sha256": "e494aa8644797944b27efd1ae527cc3a4557341b711f0eb78baebe5dbf531770",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/market-specific/",
+      "file": "th/news/tag/market-specific/index.html",
+      "sha256": "999c7c0b2d25dff1057b72b6a5127d28ab11dd537c02cf231562079acd628556",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/market-specific/",
+      "file": "vi/news/tag/market-specific/index.html",
+      "sha256": "b43a7df6c58d641f1e7362fbcc393c5d66b26c7a2077ae82e7afb649628cf8c5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/market-specific/",
+      "file": "zh/news/tag/market-specific/index.html",
+      "sha256": "c63b40adb4c699f107916d398ef29fa17f155b8f3b015b61e93adcf3d876ee81",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/mg/",
+      "file": "ar/news/tag/mg/index.html",
+      "sha256": "7df0ccf5ba6e7d1be7da3bb711c7ac505e5f219b52fe93ad5cd748be6c57292a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/mg/",
+      "file": "de/news/tag/mg/index.html",
+      "sha256": "d826353878b0285890e496e406638e201ed2b822f387920eb4c4e53b9ea0ad13",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/mg/",
+      "file": "es/news/tag/mg/index.html",
+      "sha256": "c3d68769d6028d0742d85bafad2ce55cd30b4954a19fcea3f843be1dca5025bc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/mg/",
+      "file": "fr/news/tag/mg/index.html",
+      "sha256": "0696ae0b8a7cbea3e1f85b223cc15c4067c4b22a1013fff2d68a02a98a7f7830",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/mg/",
+      "file": "id/news/tag/mg/index.html",
+      "sha256": "09e52be56cf1d662ff6e9f33c1f056fda1ac78d4fa33b72c2da2d27851d032c4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/mg/",
+      "file": "ja/news/tag/mg/index.html",
+      "sha256": "adf5d05c20e80cf05afa465233e38b2a7dc9c2b9e92f0f500daca1bc49fe0994",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/mg/",
+      "file": "ko/news/tag/mg/index.html",
+      "sha256": "b54facb054cb30e2c6a48f046fc018c0d1b0f3b04108cbbbed76a8f21439f005",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/mg/",
+      "file": "news/tag/mg/index.html",
+      "sha256": "c6a09b0ece1c9285e38e99cdad6e249a5d838626632a06c511dbc686233da141",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/mg/",
+      "file": "pt-br/news/tag/mg/index.html",
+      "sha256": "ac4ba5ebf8cd1a2c972ce5758fd187d7a78f9993799660ed8aeb278462cc96c5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/mg/",
+      "file": "th/news/tag/mg/index.html",
+      "sha256": "3e732f10ae9ecc7c0e9caf1b2a7db26baf407d13a4d00077956004d2f9c296a1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/mg/",
+      "file": "vi/news/tag/mg/index.html",
+      "sha256": "0a4dcafe481ccf07fb0734a9135abdc19553285810822cfc272f40fd2084992b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/mg/",
+      "file": "zh/news/tag/mg/index.html",
+      "sha256": "27de0fb614c7c76e3c241f837937b332d921199672dcdf7b25168a1416156d4e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/mg4/",
+      "file": "ar/news/tag/mg4/index.html",
+      "sha256": "42ea423d6bbee117260ad7146e7beaaa42bf72bc8032ebeaaeffcafb8faf6008",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/mg4/",
+      "file": "de/news/tag/mg4/index.html",
+      "sha256": "da3c357516c0f2fd81f6d9a247a0b859e7143b65ce5c37c9b795ce40e1acfa2c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/mg4/",
+      "file": "es/news/tag/mg4/index.html",
+      "sha256": "56ab80ff14f9c7aa76b1912533d317e4f455494feca67804c04e3ed3a7609495",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/mg4/",
+      "file": "fr/news/tag/mg4/index.html",
+      "sha256": "7a0e7c45cd3d75fa1cb400c4760522ac770410912848b51befc324f4a591fc45",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/mg4/",
+      "file": "id/news/tag/mg4/index.html",
+      "sha256": "d59e88dfc149c95540f10984a16bee671b125db33b0b6fd14373d76db1a25ef8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/mg4/",
+      "file": "ja/news/tag/mg4/index.html",
+      "sha256": "50729cd913c5bda4667cb4e22da28143d56267bdbd30ff620c24326a540d022f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/mg4/",
+      "file": "ko/news/tag/mg4/index.html",
+      "sha256": "1778990b0e108616159a28c268fc519aa7b648b0685a4f5bed697c99a40cf559",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/mg4/",
+      "file": "news/tag/mg4/index.html",
+      "sha256": "79a0fb2a081a4da4dbe0ed6e69573ae2c26ca087f0a0eddef47be433e6459042",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/mg4/",
+      "file": "pt-br/news/tag/mg4/index.html",
+      "sha256": "9389665b0ee2ee2312677417250ca4c68fadafa2e96cd623c38144826f447c5e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/mg4/",
+      "file": "th/news/tag/mg4/index.html",
+      "sha256": "6df59754bd330ff59bacc62374c7ca53e87f411153b1281082ef38327d66ad92",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/mg4/",
+      "file": "vi/news/tag/mg4/index.html",
+      "sha256": "fb88853ab53576640c9a34258de327607db4e78684952809c50bcd4b9d4b5be3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/mg4/",
+      "file": "zh/news/tag/mg4/index.html",
+      "sha256": "a16bbc87d843b8183e83dedd8cdf7480c4b0e55b75108e769cc490bd3b9346ac",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/phev/",
+      "file": "ar/news/tag/phev/index.html",
+      "sha256": "5cdb43161b299fabf1dc9f0e00998231e4afad628d63b18b7c030fd25353c686",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/phev/",
+      "file": "de/news/tag/phev/index.html",
+      "sha256": "020daa405f8b840046bd3af1f7baf94ff117f881aa75c630cd060b158938ca6d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/phev/",
+      "file": "es/news/tag/phev/index.html",
+      "sha256": "541ef2c9ebfd3f76f03a5536cc0c9bfa97520eb20bfd03a6ac2a3284e8d98f00",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/phev/",
+      "file": "fr/news/tag/phev/index.html",
+      "sha256": "bec522373b7cb5b343e838ce623ef9a62f37c6b6eac1772bacff397d0284f70f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/phev/",
+      "file": "id/news/tag/phev/index.html",
+      "sha256": "3bc40102121a16d9ce8ffd52f53d155c30decc5f8f6c0171f94dfccc12d44d4a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/phev/",
+      "file": "ja/news/tag/phev/index.html",
+      "sha256": "658a49effb2172d1e118b1bfb37b19c4a0f58c4106a0077e0b5ad58b7b0cff6c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/phev/",
+      "file": "ko/news/tag/phev/index.html",
+      "sha256": "924cfdf4cb8fd92e084f607ff3c98622f90ef7c6d84cf9572a7810a9ed85a4d0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/phev/",
+      "file": "news/tag/phev/index.html",
+      "sha256": "85abdcbb38e459a653a530bc694c522908abc4ecba6a29df20f02ce0548ac991",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/phev/",
+      "file": "pt-br/news/tag/phev/index.html",
+      "sha256": "d9cde0995a5ea72de0f6ddb75ee9ec4a105a1c96ec3b5b611e26be78dfb2712b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/phev/",
+      "file": "th/news/tag/phev/index.html",
+      "sha256": "bf286dd7a4e12c15c08fdf53d32f48b00be69479332be319008d7b4236dc14c8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/phev/",
+      "file": "vi/news/tag/phev/index.html",
+      "sha256": "59e1236a254777fd19c114b21503764fa35699140ef02086e5fc5bea6179a23c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/phev/",
+      "file": "zh/news/tag/phev/index.html",
+      "sha256": "2cee329457625f14a83e1638589dab439b1dec6c4b9e80cd3eadd1331983fdaa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/range/",
+      "file": "ar/news/tag/range/index.html",
+      "sha256": "e000ba8ccd502227b4ad5a67e4bbd8f46c7adccee538a72e3e4fa21844cd59e3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/range/",
+      "file": "de/news/tag/range/index.html",
+      "sha256": "cf372541f6039ba35ef6672e705270ba5768cfa58a5b7e7ead7d54e93f5fb342",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/range/",
+      "file": "es/news/tag/range/index.html",
+      "sha256": "fb0d759a41b40a1b556a3babbf200a116c9f11dc8be9a50ddf91900a1f0ed38e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/range/",
+      "file": "fr/news/tag/range/index.html",
+      "sha256": "c4440a4105247369240dbae50542e6fb59b64fb143f3ba2d4eee372f687c9f48",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/range/",
+      "file": "id/news/tag/range/index.html",
+      "sha256": "5f90148209dabbde6852418b3fda8da66d6a3563646f8dd77616158b9ed6f881",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/range/",
+      "file": "ja/news/tag/range/index.html",
+      "sha256": "5a109370642a314c7b0c313bfb5d52d80815e53a0adbf690da345a6946cbcd99",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/range/",
+      "file": "ko/news/tag/range/index.html",
+      "sha256": "8b7f31efd086df4b07b455ba860a6bc1e5f3de790eadb13a8dd0b78c5ed36ddd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/range/",
+      "file": "news/tag/range/index.html",
+      "sha256": "a4d1edbebab4af0ba22246dbf5653e9711a3c3c6b7fcb81c896a566018611fde",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/range/",
+      "file": "pt-br/news/tag/range/index.html",
+      "sha256": "7f07ce41c865889a3392c695d63481677ac8eb764c621f25895379086159eff5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/range/",
+      "file": "th/news/tag/range/index.html",
+      "sha256": "a44cca2982ebc4a6df3849f57a49041c888e00621e1c4cb6bd7dcf398d8711b5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/range/",
+      "file": "vi/news/tag/range/index.html",
+      "sha256": "5f6732418684524c3bfa1a0fa86c92da555056201b7e6e50ad8cc5e9f7dabab6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/range/",
+      "file": "zh/news/tag/range/index.html",
+      "sha256": "4268a985ddb7e0cff96b78316c3f9e8c00ff679231cdef29ef7e2077513df19d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/test-cycle/",
+      "file": "ar/news/tag/test-cycle/index.html",
+      "sha256": "147c1a9d075c61dfd521bd6740369847ad90edb60cc61baf9ca7f99461c6ceb7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/test-cycle/",
+      "file": "de/news/tag/test-cycle/index.html",
+      "sha256": "02370946e1ee6df6ebf40331ff303e604ec4c26395f128f0ab9644130d768d0f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/test-cycle/",
+      "file": "es/news/tag/test-cycle/index.html",
+      "sha256": "361f4714c6d0f7bfa0ea5a322c8f1400f12bcde90dd866b6b055f3f8f4da38fe",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/test-cycle/",
+      "file": "fr/news/tag/test-cycle/index.html",
+      "sha256": "0a8c4b1e5828beffadbd47c4c7c24069585ba05ce7ef13b601f17e2a5a76560b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/test-cycle/",
+      "file": "id/news/tag/test-cycle/index.html",
+      "sha256": "3cd6fa9028a7721ba4006c013d6465625031ad0f8388d2dc9c7ccf6d7a83a459",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/test-cycle/",
+      "file": "ja/news/tag/test-cycle/index.html",
+      "sha256": "513728c8a62b3ea555c3a864f0729192b27812fbc02194a8eb5321faac6049fc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/test-cycle/",
+      "file": "ko/news/tag/test-cycle/index.html",
+      "sha256": "435240d3ae6080899a9ef0665608f0d0193e2bd9bd8fcd868431eb839c0338f3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/test-cycle/",
+      "file": "news/tag/test-cycle/index.html",
+      "sha256": "843fd1eef4632499f7ac61077bdee6918f756ed7addca83d4bf2672471356c84",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/test-cycle/",
+      "file": "pt-br/news/tag/test-cycle/index.html",
+      "sha256": "02f0ef67006017dadc7a17f7f5f70a0cd3c151c4a493e8190c6e90032a0964ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/test-cycle/",
+      "file": "th/news/tag/test-cycle/index.html",
+      "sha256": "10a03b57eb9f5f6fdacfa19c5bab86e824f20779b1fe5b8d379c4d6d316c405a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/test-cycle/",
+      "file": "vi/news/tag/test-cycle/index.html",
+      "sha256": "04a7f17a094430601fd831b1365a6925912857ad169aa831755362dec4941afa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/test-cycle/",
+      "file": "zh/news/tag/test-cycle/index.html",
+      "sha256": "41bdb0479b942a783d97ceb6367c366d501befb0acb06e7c334642072953850a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/tiggo-8-pro/",
+      "file": "ar/news/tag/tiggo-8-pro/index.html",
+      "sha256": "927bcc97d2e0654d3f58043fdb93764dee8fc9d7738acecf77f537faea4a5be0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/tiggo-8-pro/",
+      "file": "de/news/tag/tiggo-8-pro/index.html",
+      "sha256": "4ad37193944b4feb3408be4d10c9f65acf2c7850fbe5f7339d01390bcf5126d4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/tiggo-8-pro/",
+      "file": "es/news/tag/tiggo-8-pro/index.html",
+      "sha256": "07d923d7c004ee4b30e0217c0cb22ebc7082fc3395a3bdd763e364f685204055",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/tiggo-8-pro/",
+      "file": "fr/news/tag/tiggo-8-pro/index.html",
+      "sha256": "cef93a65cd99414c14ab05b46f0fb419a6a91dd279fc9ca09c00e77f3671b8a3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/tiggo-8-pro/",
+      "file": "id/news/tag/tiggo-8-pro/index.html",
+      "sha256": "3435ce13b064f32e52efac1653df7d127782721746c4dedcf97bcf949f740f5f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/tiggo-8-pro/",
+      "file": "ja/news/tag/tiggo-8-pro/index.html",
+      "sha256": "366264f38f8b41508f81d0c69300a487bb1a3d45f9baf66b1ff5f79091aa9bbc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/tiggo-8-pro/",
+      "file": "ko/news/tag/tiggo-8-pro/index.html",
+      "sha256": "f5b1ce88a0e775572bc9a1a230a07677905b17e2b6379d0f9be24609a2cc1f5d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/tiggo-8-pro/",
+      "file": "news/tag/tiggo-8-pro/index.html",
+      "sha256": "010bac29f1c889364aeae902f1743a1a96fa2c3170210a58178011c906a140db",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/tiggo-8-pro/",
+      "file": "pt-br/news/tag/tiggo-8-pro/index.html",
+      "sha256": "5801dc97600d0cb8cad65ec90c46789fb9e87a3ade56c2d3d2cb86bcfacd4b9a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/tiggo-8-pro/",
+      "file": "th/news/tag/tiggo-8-pro/index.html",
+      "sha256": "b3390c6658f5f272624d7231862a8fdf4f29a41afcba2e717cccd5d2a27e4f89",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/tiggo-8-pro/",
+      "file": "vi/news/tag/tiggo-8-pro/index.html",
+      "sha256": "0d1deb653624ab4f38c2bf5ae7e009718a64648977cf075e5e6b7f0e86e31a63",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/tiggo-8-pro/",
+      "file": "zh/news/tag/tiggo-8-pro/index.html",
+      "sha256": "20f9bccc77149c1d909adf6b4fe329b16fa8310d5a6359a2dbb22991c4f9ae07",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/uk/",
+      "file": "ar/news/tag/uk/index.html",
+      "sha256": "4da6817706459c5659456edd99e18bba7642c59ead40c1f2b3a789c8624cf4e4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/uk/",
+      "file": "de/news/tag/uk/index.html",
+      "sha256": "100ec191cf495d2abecd4dd3db33fc3ce9a56bdc58d4e772e1ef307645e629aa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/uk/",
+      "file": "es/news/tag/uk/index.html",
+      "sha256": "009f2beed848e6aeb92fa955f20a7f3c952d3e98c43e14d85719b1be72de1393",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/uk/",
+      "file": "fr/news/tag/uk/index.html",
+      "sha256": "b523b55dc2fc00067be92d60dec47515f69c639abc9120fc32e69c95766a48ad",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/uk/",
+      "file": "id/news/tag/uk/index.html",
+      "sha256": "2ed165ca76eba726ea4642c8c69670ae538b8b517519a283ee965281f4312ec2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/uk/",
+      "file": "ja/news/tag/uk/index.html",
+      "sha256": "304bef9c8bc1c27cb01cdd1f18862fdc555196a15c76e24a7b9e7bc3e59fd410",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/uk/",
+      "file": "ko/news/tag/uk/index.html",
+      "sha256": "4dd16abd3c6a6db5243c5995cf5b0e508bc3c3820caab6c15e0189af4be374ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/uk/",
+      "file": "news/tag/uk/index.html",
+      "sha256": "0b88f179573a11b456855fede0d05d98a128b95bd0f6ffa537a79c3f74ef05b8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/uk/",
+      "file": "pt-br/news/tag/uk/index.html",
+      "sha256": "ca9ed4bc7dda112ca39f5a5adbfb717f96d90e066d8838fa72f8ed99a729fcc9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/uk/",
+      "file": "th/news/tag/uk/index.html",
+      "sha256": "af98df2853cb804f3c41222c2e07b68ea995c6f4e4b5e2dd1d7c6369f5f6df93",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/uk/",
+      "file": "vi/news/tag/uk/index.html",
+      "sha256": "5e804cde14d998b231e0062d6baa9bfaa1c53cc8caa919984c7f3ff3106f1834",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/uk/",
+      "file": "zh/news/tag/uk/index.html",
+      "sha256": "33f45270696ab51c277cf2eabe14fd8d24cd963e4a49139b135c6e77d029a0af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/us/",
+      "file": "ar/news/tag/us/index.html",
+      "sha256": "28873bbd4c860a1240613bf365b2ff74468edc09e3a2a8350ee054b84aae6156",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/us/",
+      "file": "de/news/tag/us/index.html",
+      "sha256": "c373db8fa9569d514dbe13df9c0dccdf1b7f815bce175dc0de937f839e904a26",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/us/",
+      "file": "es/news/tag/us/index.html",
+      "sha256": "ba8f00a75e11bba902cd78f07f05f4135cb2d857018c8f85e496367cadaff65f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/us/",
+      "file": "fr/news/tag/us/index.html",
+      "sha256": "93c22061bdebb94baec7e183b1495057c387d5303363e88e4e51de9820f1cb46",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/us/",
+      "file": "id/news/tag/us/index.html",
+      "sha256": "d12b27dcfb243aa906e88aba5a806be38dbad0eac52de97a5c252a921f57cb71",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/us/",
+      "file": "ja/news/tag/us/index.html",
+      "sha256": "78659dd7213fd2b7a67ee39e04239545d20e56ad82d1ed08ff5d8079394b85d6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/us/",
+      "file": "ko/news/tag/us/index.html",
+      "sha256": "1074a4b24c81c60b8da0e13b4268a669e2dc5bade0175283d3bdfff6975ac125",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/us/",
+      "file": "news/tag/us/index.html",
+      "sha256": "dc30a6570e1a462fa4cdaa707da980fec76d9920709ecdcbf7c954d8b1c74341",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/us/",
+      "file": "pt-br/news/tag/us/index.html",
+      "sha256": "a5d20ddf9a0ac26dc45a67ffba2cbf7b33c93a3737cc2f45103728ab34de61cf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/us/",
+      "file": "th/news/tag/us/index.html",
+      "sha256": "839ccd2b260915d42bd9ce8b845cef1dd97d3e518fa283ea865f4df6cad56c92",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/us/",
+      "file": "vi/news/tag/us/index.html",
+      "sha256": "a833e502979c7cab4389be3bfb71b2c3c95e251ba7adcad8854a7e44d5757096",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/us/",
+      "file": "zh/news/tag/us/index.html",
+      "sha256": "851e30a9734e27171259a44f52137bbe3274fdf253ef812e06ae2308e5cae934",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/wltp/",
+      "file": "ar/news/tag/wltp/index.html",
+      "sha256": "d30e91ef326eb80b9f9c25a8b5fbe407a5f9cae4b3833f288d81f5d375d7ea08",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/wltp/",
+      "file": "de/news/tag/wltp/index.html",
+      "sha256": "2940d10dd4404209d23d22bf9d032bb35e4f49009f504bd9a98e10db267262c2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/wltp/",
+      "file": "es/news/tag/wltp/index.html",
+      "sha256": "7f11e36ef3dadc59681ab57c7e0aefeb40f6227ccccfc8834ebc822239f89e71",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/wltp/",
+      "file": "fr/news/tag/wltp/index.html",
+      "sha256": "83d88568bea6f9c034cceffc4745832f2c3cab39d4b00b210c211a54113e20d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/wltp/",
+      "file": "id/news/tag/wltp/index.html",
+      "sha256": "8503e329e7f014c5653fa25359ef243fab1f76398dc230fa2c052dad1862c23a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/wltp/",
+      "file": "ja/news/tag/wltp/index.html",
+      "sha256": "2d09f5b86af2c3dab4fb7a9c01b60847525d9bf5e493fd44c82ffb9afedc7d59",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/wltp/",
+      "file": "ko/news/tag/wltp/index.html",
+      "sha256": "cdacf9e3076994daf148251a9be95cb3db8bbbb8987137a906d1a7cb2489297c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/wltp/",
+      "file": "news/tag/wltp/index.html",
+      "sha256": "49d5fc5226c17eeafdab9eafec6a0b8839c060301583e31a21d78128a376acd3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/wltp/",
+      "file": "pt-br/news/tag/wltp/index.html",
+      "sha256": "e96d177bbcabcf2da1c0e44e352bcbed320e26c2ac5b6c12dfae71698b71e7e3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/wltp/",
+      "file": "th/news/tag/wltp/index.html",
+      "sha256": "4b18f05bcc025782a8458fbb82d59eb6a9e5a21be40d7b76558a3d12f18ad22f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/wltp/",
+      "file": "vi/news/tag/wltp/index.html",
+      "sha256": "b30a0937545552cb888e1969b2e7c8534df1d1e4a6ca84063eae1dc73b14077b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/wltp/",
+      "file": "zh/news/tag/wltp/index.html",
+      "sha256": "a98c70ae22b76e185de07fc541f8598572a6fa5233e5aad06522311a63f030ba",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin/",
+      "file": "ar/vehicles/byd-dolphin/index.html",
+      "sha256": "64a21cfeccfaaa12bba3f41f04f18ef89680801bcb1ab75339cf83498ba02aa5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin/",
+      "file": "de/vehicles/byd-dolphin/index.html",
+      "sha256": "c86c35c1e74bd6681c20c6aebe3156d480b1a83d716add55d53019c9fcf3f161",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin/",
+      "file": "es/vehicles/byd-dolphin/index.html",
+      "sha256": "0ea0e9e9a2322a446bb62e77dae4576e8f99fc902f87335c005d57f11e82742b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin/",
+      "file": "fr/vehicles/byd-dolphin/index.html",
+      "sha256": "4c984857037db3e0db44ee6d79f5e1edc4eae74624d355c6f35733a62de6cb28",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin/",
+      "file": "id/vehicles/byd-dolphin/index.html",
+      "sha256": "1d8a2fe1150972940ccb72065e280d35a08d62365fd299973ab1cbfe594a1bd4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin/",
+      "file": "ja/vehicles/byd-dolphin/index.html",
+      "sha256": "4141176aac2d4334167b01024c623fafccff3f12d9598829c82854b5fd985d5c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin/",
+      "file": "ko/vehicles/byd-dolphin/index.html",
+      "sha256": "cf4dba816a624babbfdddf3345ff4337075d50cd45e4089b40696642faae1a39",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin/",
+      "file": "pt-br/vehicles/byd-dolphin/index.html",
+      "sha256": "139143d5e9a09ac7c3baa4f733464017d5609ffcc746137b1ba7bd4df23417d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin/",
+      "file": "th/vehicles/byd-dolphin/index.html",
+      "sha256": "b2bce1e7008a83859283a876024980a804e6e491bc5181ea0abbe3622f252e43",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin/",
+      "file": "vehicles/byd-dolphin/index.html",
+      "sha256": "85cdf9e04727240b09a3bb7c009ad2dedc1e068ce5d3f10f9a3877c5588cba9e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin/",
+      "file": "vi/vehicles/byd-dolphin/index.html",
+      "sha256": "bc3eb615391f6927e759a6ee48dcbc32de0cb37066d617c751d36af45f1269f3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin/",
+      "file": "zh/vehicles/byd-dolphin/index.html",
+      "sha256": "1b59d2bb626f3c9e8364a9ef3270408527058cea02c2e0e0c6906fd3ce5817cb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "7101b291dfea0b3be9af261c871efcbe4d712e33b4f79b4bb2b8a4e31f5d0c9c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "78cdbd3ff71a2797914a7b13e002cbb7519fe65a5b2cfa4ae4d2dced077d671a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "995630439e796a817cd7139342f86c9b411b04a80760084eb32cb7b4139cb996",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "858b78bab2d8af772bb5ac63f781556ea7b389e88f11b78d1c2f4aba7fb2e428",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "ec75408366e8466fda10ffa779fcf56e7dbb93cb2813dbb1aab57bc319551265",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "60a58d84d1604e213b0aeb0765ce42321dd120c1b3d67892954c467fc85b64d2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "cebb84a870ec1e1c54056f31c2aaab8430b924f0bc49e34892d9f4613bb8ea38",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "659953d08183c0e403cae27c7e60fdd7856508855c6608f44895d739491035ef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "e04d56f8a2e8f499707c2e2bd1edbc35519aea761f2eb15afa3cc38dc24835c0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "00882b16c3fb34bf6779104f0cc928f6fc6495264bd3f2ab67e13a5dca7fff3e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "f58a787603f4c9422924d919c09328b6705b335d870aa697121a58b27c9dc34a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "7c54ac2cca6df2abc083448eb1b0dfb437d7cb3688cd62e66e5307f3d2b718a8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "ar/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "7e72a84c034c2b3534b50b6eeb66bf061199116d7c8c588728cf87bbbb2761d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "de/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "89bb5cdee6d5c430f5e796efd634bc84451b0da3f3a85d568b0bfd554d5bb189",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "es/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "6ba97d33e2eb331523e8989299967f58842cad10f28fb3746775c9505cb687ef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "fr/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "bc82e7849970ba670b0135c26c99aca2148727bae8ad81e450b11c7adf4b9535",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "id/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "ecd4a974f7cd1065217912ab3abef91c61a2cb64b59e173cb7a2ed355544d983",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "ja/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "920fe57aac6f403e9810857d11d51dc781e4ff8e0d423dd7860976df5e0f2eca",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "ko/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "f47034878b3089c525658559481abb4cb3032a574d6500f38728f5b9e2385f92",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "pt-br/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "b9e35ebfca49a95da45171120f78275820caba5b72805c917b210ed707122a6f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "th/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "1c9d62efd5d6ce85ab942e214f5859d523ee9cc6d12f8fa1426ccbd924049bb1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "cb73f3373a86e6720b429fd70950df725aa14fcb100f07bbf64a2c7f1fb1e71d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "vi/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "a1877496817428e38b66caec3690dbbb4f5e0b3c437ea082e5ae675de9eecc2e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "zh/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "17eabcd80cb1ebacdf62762334c839ad1cab928b1a9d4ae36b78aabdbd0f33be",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/mg4-ev/",
+      "file": "ar/vehicles/mg4-ev/index.html",
+      "sha256": "fedd8d0da2b8e0e608a1cddd2b38b9395d7adb2a4c48f5b020353d8ee9c9a030",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/mg4-ev/",
+      "file": "de/vehicles/mg4-ev/index.html",
+      "sha256": "b8ae10b4c0c044022552bad340ad5b09b2d645b2bccf3fdaa8c8527595d8f8bf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/mg4-ev/",
+      "file": "es/vehicles/mg4-ev/index.html",
+      "sha256": "3c4f7f3cc94b3dcc5dfea54517e06a13870623bcc6c3f8c929b2e1c766c93924",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/mg4-ev/",
+      "file": "fr/vehicles/mg4-ev/index.html",
+      "sha256": "2cf5897a57e65b5088d33892bcc5c15779a31c443b36822b864efa252b74942a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/mg4-ev/",
+      "file": "id/vehicles/mg4-ev/index.html",
+      "sha256": "a5b1c20ab07fe24c4d517829281e3265014fdc68a5e7c50a391c069d2e8f2edc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/mg4-ev/",
+      "file": "ja/vehicles/mg4-ev/index.html",
+      "sha256": "dcfd18128497a16bc4dd5e191f6fa19b6b2813e1c66c5abc970de2c3a5bc7230",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/mg4-ev/",
+      "file": "ko/vehicles/mg4-ev/index.html",
+      "sha256": "a0489c9a1ebdbce6b8005eb45cdb40591af428984177c43c866f55428dfa4648",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/",
+      "file": "pt-br/vehicles/mg4-ev/index.html",
+      "sha256": "8f861cd527862ffe99eabe8a47556648ae3e988a8ca077734afe0171b4ad1110",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/mg4-ev/",
+      "file": "th/vehicles/mg4-ev/index.html",
+      "sha256": "035b1aad10be703b37bb613cbb18ae8c5f1855ea6134bf4408a9cd1204b427e4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/mg4-ev/",
+      "file": "vehicles/mg4-ev/index.html",
+      "sha256": "bb7212079b8b8c5a93612097855a1d59853a01ac18569d974121c051fb096886",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/mg4-ev/",
+      "file": "vi/vehicles/mg4-ev/index.html",
+      "sha256": "7125559ee96adca909bff9c4a30b1af0427fcbd04aec1dedd4363afefd8d8dd0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/mg4-ev/",
+      "file": "zh/vehicles/mg4-ev/index.html",
+      "sha256": "e97ce43455faae567a79cf153594f813348aa0748807bea3fd5b6d5f212e2c8a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/search.html",
+      "file": "search.html",
+      "sha256": "b22199895e789088018c9ca99adbf10daad51fadf25d7b32814a60fce7ab478c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh-cn/",
+      "file": "zh-cn/index.html",
+      "sha256": "f5d990bbb8a419633b82209ce024ba131448889adf31c24657ba7216c0e39407",
+      "status": "alias"
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh-cn/contact/",
+      "file": "zh-cn/contact/index.html",
+      "sha256": "f77c938cf961c77e7be1eda903349141164b9cc866af29aba4924d382d3b14a6",
+      "status": "alias"
+    },
+    {
+      "url": "https://www.autobridgeexport.com/wordpress-preview.html",
+      "file": "wordpress-preview.html",
+      "sha256": "d4550f578bb5f6e67ca03751f779a8060e9ee3dfcae92e5868b785f4aa8fbd48",
+      "status": "notice"
+    }
+  ],
+  "candidate_commit": "3091193648e6a82edbec73b83efd2fa8afc3a451",
+  "candidate_release": "https://github.com/xysjou/autobridge-drive-ops/releases/tag/r20-wp-candidate-20261210c",
+  "candidate_zip_size": 42296905,
+  "frozen_candidate_b_sha256": "eb5e31fec55a85e36b16e66ff73effceb09bdc72255e54bdafe26f4cd6ba8d9f",
+  "reference_repo": "xysjou/xysjou.github.io",
+  "preview_repo": "xysjou/autobridge-wp-r20-preview",
+  "status": "REVIEW_CANDIDATE_STATIC_SNAPSHOT",
+  "production": "PRODUCTION_HOLD"
 }
