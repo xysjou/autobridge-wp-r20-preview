@@ -1,8 +1,8 @@
 {
   "preview": "AutoBridge R20 clean WordPress static snapshot",
   "candidate": "20261210g",
-  "candidate_zip_sha256": "29f4f2644f3f80b1c1dbed51e377f0364d7decb7ca9553955a828bb4c110ab1d",
-  "candidate_commit": "c770563575d188c010d6c4207362c3b6f48a6e1f",
+  "candidate_zip_sha256": "c6a4345653417c71c62e307729251657788fb166e4f158c62df45805012f8292",
+  "candidate_commit": "65ec0ff3b4e595ea74e4dc5957301afffe2a904b",
   "page_manifest": "page-manifest.csv",
   "page_manifest_sha256": "cf8a5a8bc90153df134cb6045efde9e53bbd1008c50885ede78bbb6b4e795efe",
   "baseline_sha256": "8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337",
@@ -104,7 +104,7 @@
     {
       "url": "https://www.autobridgeexport.com/ar/",
       "file": "ar/index.html",
-      "sha256": "e5a6582c1b11f2cc55615b91d2384ee987c16f774086aab9fa31349f4dd53eb9",
+      "sha256": "9778eec835b8573b3e95aca9db40f6b24875b40caca2f7e1271513d0f829a6c1",
       "status": 200
     },
     {
@@ -344,7 +344,7 @@
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/mg4-ev/",
       "file": "ar/vehicles/mg4-ev/index.html",
-      "sha256": "e92b1cbb497d4ab813e94b3e044091ff9709ff6dbb65b04dd18838b9694640d6",
+      "sha256": "abd82b5c4d0ffde65e492380a1e601e313002d898dd04e9d308b8eed7a030689",
       "status": 200
     },
     {
@@ -470,7 +470,7 @@
     {
       "url": "https://www.autobridgeexport.com/de/",
       "file": "de/index.html",
-      "sha256": "0bd36192d27d7109b5e563cfbebe7be4bbaf3f7209bde340eab51f20614566f5",
+      "sha256": "1c9f4cb73fa8b20b9c15b28a0241371b7106fa8ec14f1dbc76987c9468b9e0df",
       "status": 200
     },
     {
@@ -710,7 +710,7 @@
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/mg4-ev/",
       "file": "de/vehicles/mg4-ev/index.html",
-      "sha256": "5ff6e34588b7be56bbf2d7e5f6296f39964fa7a68b1c0f91c1860b1fb4a2f6f6",
+      "sha256": "fa02a3ee9d674fa323c2f82fb97caa003186e0deeb6462f2d158278f17211caf",
       "status": 200
     },
     {
@@ -794,7 +794,7 @@
     {
       "url": "https://www.autobridgeexport.com/es/",
       "file": "es/index.html",
-      "sha256": "ab864eedccbda93f80a7f960a186d3d221e956dec545b71eb24b25fa4d280e29",
+      "sha256": "3fc6e3337c0eb650e3fb4b2da65f9da90ccf801a092a07a942488c6deed846b0",
       "status": 200
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/mg4-ev/",
       "file": "es/vehicles/mg4-ev/index.html",
-      "sha256": "4527d9290c5195ba5e925b46456c1a3a7509b58b6b907d26c655e3fd93a95bc4",
+      "sha256": "39f5e437fadbf46af9a3288cc016175ec1732bcfb410dbcd676a6efc8d70e9d9",
       "status": 200
     },
     {
@@ -1112,7 +1112,7 @@
     {
       "url": "https://www.autobridgeexport.com/fr/",
       "file": "fr/index.html",
-      "sha256": "3e63c34a6f5ec716251feb252c3f79b4dae32ed1960d75a30cbe5d9a9cdac30d",
+      "sha256": "c3e0184ee2aeee18340e4bab0fed4eac0be201d1b9894dafabd7b7177652d8e9",
       "status": 200
     },
     {
@@ -1352,7 +1352,7 @@
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/mg4-ev/",
       "file": "fr/vehicles/mg4-ev/index.html",
-      "sha256": "8287d4e3a26062e6db6e9e60681505434bd3ff7afecacc0e5fe1551fa44c26a7",
+      "sha256": "24cf9d1f2d3740e4e83099c31c6c7f7cf7868401a0fae3ffd6591b114286a2ef",
       "status": 200
     },
     {
@@ -1430,7 +1430,7 @@
     {
       "url": "https://www.autobridgeexport.com/id/",
       "file": "id/index.html",
-      "sha256": "3bb11b9db145cfc02615243fdf30b0474750947d1d9a2cc80a3706efa294b79d",
+      "sha256": "8a3fdee8695c80ec8464d68e9f7d7a7cfbbd18d18aac5ac3de68287c5cd94164",
       "status": 200
     },
     {
@@ -1670,7 +1670,7 @@
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/mg4-ev/",
       "file": "id/vehicles/mg4-ev/index.html",
-      "sha256": "a5e333acbe3e308c8108d9d2fff32bfb049bb420f0ba2fea2a023e25a616c7df",
+      "sha256": "72790c99645e404773d0da811a36d2cf3e5c0e43b0629976610c1e29d78a1716",
       "status": 200
     },
     {
@@ -1682,7 +1682,7 @@
     {
       "url": "https://www.autobridgeexport.com/",
       "file": "index.html",
-      "sha256": "af3c0161cb66b7efa2544433583d48c691ee367d1d902d46ad6cbaf074ef2990",
+      "sha256": "e38cdcd7c77bb121e69224e96c5f12e83683dcce20adaef05257de69d999ce8d",
       "status": 200
     },
     {
@@ -1760,7 +1760,7 @@
     {
       "url": "https://www.autobridgeexport.com/ja/",
       "file": "ja/index.html",
-      "sha256": "e493bf090a02609a12bea39afb7c8f5afcde1900315039c103c8149fcdfccb1c",
+      "sha256": "10d6d13084ccb4c7fe54465631566a86780210b3a52bd7a7a5a66b45603a0a41",
       "status": 200
     },
     {
@@ -2000,7 +2000,7 @@
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/mg4-ev/",
       "file": "ja/vehicles/mg4-ev/index.html",
-      "sha256": "87a5889c9844aa65a6b9985a5da434ad56d027f2118f3dd249c851cf0962694c",
+      "sha256": "532954df90483a8d9bed791150dc47dd4d689d21d4d784500dffca2fc6260a9c",
       "status": 200
     },
     {
@@ -2078,7 +2078,7 @@
     {
       "url": "https://www.autobridgeexport.com/ko/",
       "file": "ko/index.html",
-      "sha256": "b9662319ef0a085450bebc47813c5bfc291c30376d44ff6a28b08ff33b8ce227",
+      "sha256": "739287ed8abf2e5cc138c76b37d94d642a2c63c9ce6783a92678fe2a88642bad",
       "status": 200
     },
     {
@@ -2318,7 +2318,7 @@
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/mg4-ev/",
       "file": "ko/vehicles/mg4-ev/index.html",
-      "sha256": "04c7ed9d51a8aac0545f1698f610497f90d6197bcbdaa2d2d9808e4ce9eb1d96",
+      "sha256": "77129aa35ac2a9b321e20aca2d532ab23b5e1b8a18848d36eba90482e3e393e6",
       "status": 200
     },
     {
@@ -2594,7 +2594,7 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/",
       "file": "pt-br/index.html",
-      "sha256": "e372fdce5eaa2d58d993661f9a18bed9a9f1ab4ef8462c38a0c4ce79464aec7c",
+      "sha256": "1eeccc2b277d8e68a891ef5852192adb5b4d0929d0acf9c1ce8424c45392572a",
       "status": 200
     },
     {
@@ -2834,7 +2834,7 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/",
       "file": "pt-br/vehicles/mg4-ev/index.html",
-      "sha256": "ff77c8670a0d2d366e742df6cdc0ab062b9c5d43931a51300bd20266c7825b9a",
+      "sha256": "565dfee4a6644246a8f106ecb0fb27b1db6fb3140e0a6ab502b8de92c8f379ba",
       "status": 200
     },
     {
@@ -2924,7 +2924,7 @@
     {
       "url": "https://www.autobridgeexport.com/th/",
       "file": "th/index.html",
-      "sha256": "92ced16e5a5b8516acdd6848328d34a45bde7b2b351697d73c9de0716e7283fd",
+      "sha256": "8ac659794de2ba5019f39d958fd13b954409de16b2b92120e147d6b88fd3d9b5",
       "status": 200
     },
     {
@@ -3164,7 +3164,7 @@
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/mg4-ev/",
       "file": "th/vehicles/mg4-ev/index.html",
-      "sha256": "9a195eea39070e34526bdb2d3bee7aa4e4f45ffbc31cb187ff057d4c45b2f6b2",
+      "sha256": "f22964e09a660bc58df75e24a8cfb89483fb5b43728567f1148c93f90f215b3d",
       "status": 200
     },
     {
@@ -3194,7 +3194,7 @@
     {
       "url": "https://www.autobridgeexport.com/vehicles/mg4-ev/",
       "file": "vehicles/mg4-ev/index.html",
-      "sha256": "543887673334e020230ef1951386192df55b64597aa71c51540db62328b1e652",
+      "sha256": "fecccebe3a44f2e9cc58cd2c330b8d6efc91919cabbca0aa049fd9d4e9142e69",
       "status": 200
     },
     {
@@ -3272,7 +3272,7 @@
     {
       "url": "https://www.autobridgeexport.com/vi/",
       "file": "vi/index.html",
-      "sha256": "fcc674d5f1d65948fe0cff8fb3b8eb11fcaff56bc705c35c2b2e9f5ec908e4a2",
+      "sha256": "ebfa1b2c25a9f4234358eefcd4c569f5251cc77be391cb7e60c1c37fc61252d8",
       "status": 200
     },
     {
@@ -3512,7 +3512,7 @@
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/mg4-ev/",
       "file": "vi/vehicles/mg4-ev/index.html",
-      "sha256": "d4d0325a0cb0357e6e208997d9b25d0252d11d816eb8a9e2f667291992607703",
+      "sha256": "5f0310c10bbecc183694026aa9a3e37f05117a6dff62ee71e2c7831742e73b8e",
       "status": 200
     },
     {
@@ -3590,7 +3590,7 @@
     {
       "url": "https://www.autobridgeexport.com/zh/",
       "file": "zh/index.html",
-      "sha256": "1c2dfe94b5c4aae94848544dc5ef16fabc80863c47ae004b50e97816fe52fc9f",
+      "sha256": "d9db84321351fd5010655861a1effd9c88c8d307be426b49523f69081653f1bc",
       "status": 200
     },
     {
@@ -3830,7 +3830,7 @@
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/mg4-ev/",
       "file": "zh/vehicles/mg4-ev/index.html",
-      "sha256": "ee00cf551caf297311f5d5d094e17bbe71049a5ccf54a1cfbf443eab6a850429",
+      "sha256": "bdc36466428fda38e4641007ca7619832c4017baf1887f2322f09cba87edf73f",
       "status": 200
     },
     {
@@ -3860,7 +3860,7 @@
     {
       "url": "https://www.autobridgeexport.com/wordpress-preview.html",
       "file": "wordpress-preview.html",
-      "sha256": "daef55e679fbd2c3f65618827a8cfdb642526607905a90990e5aeef483a191a4",
+      "sha256": "c23cc9628e3a12b3f739feedac70b4f0c1b70dd6f4fee195bd9e3fefa5b0cea8",
       "status": "notice"
     }
   ]
