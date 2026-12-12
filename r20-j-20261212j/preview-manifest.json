@@ -1,8 +1,8 @@
 {
  "preview": "AutoBridge R20 clean WordPress static snapshot",
  "candidate": "R20 J — A5 corrective candidate",
- "candidate_zip_sha256": "a1a50af6b71b7bb459f71c7c0c31bcc968b73c0c362ad65438cbfb310b607412",
- "candidate_commit": "dd3982e25a0064bef92699da374fd0b040e13339",
+ "candidate_zip_sha256": "7c4e789bca44794c3c5ad58d4d18c602ede4a67c1ad509ac14b0feaeee37468c",
+ "candidate_commit": "87433d28a9a258d7676e42d8fe4aba9b7244265d",
  "page_manifest": "formal-release-manifest-i.csv",
  "page_manifest_sha256": "7a1f65cbf4d2ee4c79d04f0aa4a97b5fd997887ee1aa0784a647113530c11b8a",
  "baseline_sha256": "8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337",
@@ -15,252 +15,252 @@
   {
    "url": "https://www.autobridgeexport.com/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "f3dc2caee2f619e66d68729608dfc6620dac97e1d2efbf9785eec541b1d64333",
+   "sha256": "78a816f793c2714be718443aa5d35db3c33c87fa6ea6990ed455cad8390acd4d",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin-global-search-2026.html",
    "file": "vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "bf7791fbf6f0e390bb4b1393d3970f87a010d60089628e2108b1c6e97c1189ec",
+   "sha256": "fe32cb35479cd2cf35abb1453b9a18f94eddad7532e9d1e189482baca5d57e67",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin-global-search-2026.html",
    "file": "fr/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "5341363d50e018926ae5ca9bf46794db9eb4e5af41b629ba94f0c31e66cf37e4",
+   "sha256": "c2283f542da5f46268eaf0f35caca1eed62b96e2c57018024cd8a6ba7808c661",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin-global-search-2026.html",
    "file": "de/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "c5696c45ff29c3e500ca5b69cdc728c74447b9167ce19a59b9a25ef44d80f225",
+   "sha256": "815aa96e4a18d6d5bcfeb3486f4ff4e78938faf79c91876306523ee65bf7400c",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin-global-search-2026.html",
    "file": "es/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "15d9fa794499004482ebe058f408b367a016ecc3b6a92712cbc5f9088769ae1d",
+   "sha256": "e4e5f22aa1a23e4e2d2bdeaf53ca8f4c40f9c5db26c04ab5fbcb3e7140292eb3",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin-global-search-2026.html",
    "file": "pt-br/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "7f5a0c036d3e01330ee73b39e7abf8fc4bd5d2ec9b7645f6d002475438ea77f1",
+   "sha256": "47e42fbdd289ff76ba49494a7eef5f51d2ec2fb11d5558be9f79788e1faf7586",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin-global-search-2026.html",
    "file": "ja/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "50690596505e6c4b7160373c13dc9d8247f081845fc62f34206038f98079ed92",
+   "sha256": "0ade93ba36b3f71301b17ec1471ce4c8d8180f02e17a6a25bb8c6ba0c8fa14e8",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin-global-search-2026.html",
    "file": "ko/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "96e20b480b3b7ea408f87c5f58a47c3e600dff997248f2fdce3d2a6a8775a5c7",
+   "sha256": "f20199563fa4b0371e148098dcd2b8cb0ecc81273a2988379fdc15c55896d8c2",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin-global-search-2026.html",
    "file": "vi/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "515d0d8d9663385884cd977db61f23cb63f3d187429cc491d8435dddf6b1dbbd",
+   "sha256": "6f773510ffdf90c657d2d4059661a1a8ed363b3f5a1ce3b9dabac63532a4dfd5",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin-global-search-2026.html",
    "file": "th/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "2f08953f94b5cabc3f5fcdb5272f8bdc61378e635328af10cbc586dd8f901bdd",
+   "sha256": "e353ba2acb87efdcbccb10a8c23ea9e888ed3a27af80cdf7ab9da58bc31681b2",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin-global-search-2026.html",
    "file": "id/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "431880f95c10d9d95ff39d4907c93a3b47156a5d81f5fa491fd8fff4b2552dc4",
+   "sha256": "dff36abb6c14c78a501bc846ae9dddb6e6ca70bf05c8c278e694ee7ca9ff14dc",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin-global-search-2026.html",
    "file": "ar/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "48d94acf4487583646011ebdd36aa81eead52161d322959cc98ceaef81078ff0",
+   "sha256": "10c950a70ca8adf2d9e9784b211a04aa6df1e791947db6e05785b3cd78926d2a",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin-global-search-2026.html",
    "file": "zh/vehicles/byd-dolphin-global-search-2026.html",
-   "sha256": "70a99ba71393f709ffa72e88e816f63ed3ffed4f0a2ad4628c45d8924c3716e7",
+   "sha256": "a1065f87fd85d0b3749e97a7ee241e6d756e0a6e68ec2d33a277aa3901d961a7",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "f47f1ae10360d44de069f11172e802e1917abd4966324777b09ffbbccbc51e6b",
+   "sha256": "f3e01e1db18ede43b0043c04d155bb7ce7d57d6ba3ed33e34e4eacb47f17136f",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "fr/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "4f596a6d2693113da456ef2d35b7ef5a4bec5c8cbdba240f9e336be1bf38850c",
+   "sha256": "b8072ded54ee5bc28479330091a0c13669892f25d01da87f3ce7b391f9b566f8",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "de/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "2355cb9d9e6fa3f832a7baa296092d0f02d69242bd722a42d1c3555b5d4db8b6",
+   "sha256": "216e998e96787d4a73dbed4b3cc6b062b9081535eeed66827e5b952c6fb3e23f",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "es/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "357d27d36680ed67befc4b31c87af0fa3bfbd5fcd846eb0612e5708172bf3f00",
+   "sha256": "429c4c83d85062a7e32dfbdf856f67990a7e2e668dc1dc9bfeeae5fe913a4564",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "pt-br/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "0a917c4cebccb49562c2c21cc62f1fc707a38a02bfb521ff8f33c9f8b23ef532",
+   "sha256": "f0e4cb7d1161235c2c1972ef8d69127b0ee1223c64806f9b514e78730d773192",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "ja/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "18d3de44f6502305d5fbb36ac1f3d0bda60add073e23bbd3688d95a3bebb02bb",
+   "sha256": "7ca70744186931317a4c9f040f3bf3f6fb06a14dcd6caf9507ee90ae940ee53c",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "ko/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "e2eac9b0cb44ef740f4367e1d991ffa60d0fde278ef3f4511fe93e9732f0ad50",
+   "sha256": "a83b2c24394380e64c3e387a1f2ff03c47705bf5f6f9c904f010b2db5f4b5335",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "vi/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "ea771f4a4d0b21772a0fc284f8572f73b517213fea9c508d2b07cf4752618598",
+   "sha256": "45b5627f628ae65136cbcbacbe16606458f862f077f723a82db96090324df713",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "th/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "8a4a9b74aaa5eaf0937d0f943c5b34ee6f91719f568ecac6d1b72ba81b54c71c",
+   "sha256": "b163ad58f0d3cf9181a1829ff90515422546d0375f57fa73e449405e4913290c",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "id/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "6bddeb86b597239238b2f78a704de11c4e82a63c78694eb568d521b65a8f9c3c",
+   "sha256": "bc2528a00b6d14135ba4784a5b3b630ea881375b8e5a936b9fd347d8357b4f75",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "ar/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "7a7b333d4146ccb6e8dce5e68eac86b91d9e8ab2377add3b917c96b016661316",
+   "sha256": "30f565bbeb7066fe7db0a6fc840f4b4b33724621f0fe27e004d1bd93f8e97e2d",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
    "file": "zh/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-   "sha256": "aeb9f39c721f24b52fa916f84a2b7b6259bcf835f1796a0ad8c634eaabeb810f",
+   "sha256": "9e87305ebe7e721de1e82b15c8b1c7c4ef387b13f28e2a8a2a8f135800de82b0",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "ar/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "db1bbf917631b8608bd262824e51ca7817fc53f1d52b434614cd59127febd758",
+   "sha256": "538c4bde751faac78d33498581a49387691a20fc34c317bb321d815b0bc121d5",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "de/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "e4c6313380abb1ee1277f80ecb203d5c9e20e275bd96367ee31555f4b525d20f",
+   "sha256": "41f9b30a7314fcde7e86f36e982a89a12bb2a2b72d5e269ee3366d58221582ec",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "es/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "03d55400faa2c384bd4579f82d460ef389629cfc179091fd5c95dfbe0243cd06",
+   "sha256": "d9e98f1f060986b638782663b2ad01a494c22347bb821ca512003fae712dd625",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "pt-br/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "39654d0e4cc5b9c60abc5e7329b73f194e067e567123cb30bfa6d882ec633fce",
+   "sha256": "fb41efbe6c7615ceb8651676ea025f62aab9e3d776a5c06a926ed02ec0b20b14",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "th/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "031fc51fceb3a96a4ea0715c76ec614e579e0448189277954caf0c1ce893b7c9",
+   "sha256": "be18666069ff546b1bf5ba1f543c5cfcc69518643b5150779ffcdc0aa2b25d2d",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "vi/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "9b4410cbf602860a80137e0d3f10e9b67f9e6fd0bcc5e62858fc1640bd7acdaf",
+   "sha256": "5cd1b9a530c76a15fc73f6bfb29345ffd9eeb339ebe45f4f96622b6a3e413768",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "zh/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "dff18c602c70f0007f12326c424034d2804bb8052c815118ce0d7636fc45e1bf",
+   "sha256": "c176d71e4cf084c27000c60e74ff4cb4075c13b8af02d157344983eaa23e961d",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "fr/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "6ecea65a320b2795b62323702f3ff6b37e490b7cbb613992b0b6e6f3b5d95f8d",
+   "sha256": "e2ea4055ccd935bb445ad84e8a466e7d156dc97b116594e6cb38adfe9b4c18a5",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "ja/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "5fc4874349389be8bf549c0b592c73561abb7602349ddcd4d7892ac8b167cf69",
+   "sha256": "f448b5c98897f3849129d0abcbbcc11aa249990a62d7943e8d5ad204a0907c10",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "ko/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "54e827c54bb9d4fb549c72b6238e4e833bf4a0cd3348307469e4ede08e4aedbb",
+   "sha256": "4a646f8de695dc377d1d9774d86acd30893b2ae2aa001968cce80038a938dab3",
    "status": 200,
    "source": "legacy_html_alias"
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/mg-mg4-ev-global-search-2026.html",
    "file": "id/vehicles/mg-mg4-ev-global-search-2026.html",
-   "sha256": "8c0d1c8818fc096cfd957fe9794d8d01f41cb26e5c9f3560d0b099dd0263c182",
+   "sha256": "81c1b8fda1cb2f8a9d58cf38eb025f34ec3e82712da9592d2f50112e6870cf97",
    "status": 200,
    "source": "legacy_html_alias"
   }
@@ -271,78 +271,78 @@
  },
  "indexable": false,
  "sitemap_urls": 0,
- "note": "Review-only static snapshot. Canonical and JSON-LD stay on the formal domain; hreflang is absent because no page is index-eligible; the preview sitemap is empty and robots.txt disallows crawling. Preview HTML was generated from the same J WordPress content; audit-script-only rebuild re-bound its candidate ZIP hash.",
+ "note": "Review-only static snapshot. Canonical and JSON-LD stay on the formal domain; hreflang is absent because no page is index-eligible; the preview sitemap is empty and robots.txt disallows crawling.",
  "pages": [
   {
    "url": "https://www.autobridgeexport.com/",
    "file": "index.html",
-   "sha256": "88602d80eae1f1f3264d83f7adaaa7d85c3f56829008d51eaa9ebd09aa78c421",
+   "sha256": "3adcbb3734f2e63ddc793de7161c0e34415724350dffbeebbf1fc2b9cbe4b335",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ar/",
    "file": "ar/index.html",
-   "sha256": "0e531d554b5992613d95bdd4e7c5468da535c4e8912a1cb26616dc77f15bc206",
+   "sha256": "5262798a6e62834239e8a5bfc6fb92fdd629dded8ebf2c2f100eecb1f7cfca0e",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/",
    "file": "de/index.html",
-   "sha256": "fcc820d3e888b19c39e1d8ee9fae5a4574b530f75b421f8e6a0b34464c11f8a8",
+   "sha256": "8f10841bee5db7a87626dd80de52af4ffff8add9eedb84470c5f9319eef46028",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/",
    "file": "es/index.html",
-   "sha256": "4e38fcabd2092721e87626d5ab1efa433d09c004f111dfb5d29064fc1170de7e",
+   "sha256": "faa136e3b2e458beb7f7f1d57f7bf2a47d86f35952c282d477e1d7b63c498cfe",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/",
    "file": "fr/index.html",
-   "sha256": "952f0898703afaf8f156531760c2d5dca094e1ce9d0e7c9e7581d0ddeec6fc63",
+   "sha256": "01d36f30b275c481029385189c6524057b5420ccfc4bf7435179bc4e34fedfd3",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/",
    "file": "id/index.html",
-   "sha256": "ebe796e32c305f45fc6acb461acdc47cdd2223531a6f924172c2a03996a74d72",
+   "sha256": "784558b9898b778f9db0a815343baa7008ab822a2469ff2052e7228daf71e658",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/",
    "file": "ja/index.html",
-   "sha256": "955fc0f69f885efec1182948352a777746c6c5cf914213f1288fbaac849bc027",
+   "sha256": "3e6d9d7576967c9cd34caedcb0460bdacf23774b4e3e9aa312a82e4d4c5bfb60",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/",
    "file": "ko/index.html",
-   "sha256": "760f0608dbafe68aa8cf2f1197eb746716769188c9016d0b1148451a70fb2f11",
+   "sha256": "a207d0ab4e23fdb05cd530578ba3dc295334e90d559de469a17a3b1919cb872c",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/",
    "file": "pt-br/index.html",
-   "sha256": "e1cd8fa7fdae2d3ba733c3e5d2cf4a5e3387219df69d9cd91ab48d85f0fff8d4",
+   "sha256": "8ad561024707bf592f0bce42d2b641ee5d7bd16ae9d40da3f26f25464600d004",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/",
    "file": "th/index.html",
-   "sha256": "1a205d27b313267609d271e7d8ce65295603d6d75ca14e3475d4ae994942c6b0",
+   "sha256": "73a41c1385e9771a50d9fb6786b9af2e63dc9c84007959bb162be5783976eb6f",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/",
    "file": "vi/index.html",
-   "sha256": "9376fabe63144fa17681c7f720cba97fce57aae4a15d311165a5738a2ec3ebbc",
+   "sha256": "546f19adc74c398a8eac23059b19cd65f7c63d5026f21d8038002748c537bd5b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/",
    "file": "zh/index.html",
-   "sha256": "c2f9c1bf344350f485fbcb351c3ce3e41154576b900ab401babb95c5dffdb925",
+   "sha256": "3f6bf89b76f324e8c580ea839c3aee3d558d319fabc1608f8f2bddff9cd16e37",
    "status": 200
   },
   {
@@ -1140,73 +1140,73 @@
   {
    "url": "https://www.autobridgeexport.com/vehicles/",
    "file": "vehicles/index.html",
-   "sha256": "9bdb7dc18860e28ef98f7f1ee3770a75f477ef473b33dd13d61a50aabec77ba4",
+   "sha256": "21f37b0fac90025a348a03c08c8ad77a8549bb2974aba2357008c06d8a523592",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/",
    "file": "ar/vehicles/index.html",
-   "sha256": "6fe5a50a2f1b49b47b0aad98baf6e0afa637f6255469c0e5df7d0c2df73b3d79",
+   "sha256": "b850c047cabc851b3cf186fcbc1c07a93a1d8982e58d767e56eb6aa4e1dc2100",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/",
    "file": "de/vehicles/index.html",
-   "sha256": "8fc148ec93126ed94f5dc57e0d25f6372a1447afc201f62b42d180e38ccf895a",
+   "sha256": "6bfbd32349e7033fc3c17b04f62ad333abca2abf39ebd6c1b3210b2074a1e83d",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/",
    "file": "es/vehicles/index.html",
-   "sha256": "2e859ad0fb721aca564de83dc8d7a047f3cd6b9afbe22692a86854fbb292a0b6",
+   "sha256": "3d604ab60defe4757d521a374bb8a876b8aeaaad4e0e49e730050760f532fea2",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/",
    "file": "fr/vehicles/index.html",
-   "sha256": "0652777cf786a882a4d99b06b6d984cf732b60b4eebe6391ac8dc97699915786",
+   "sha256": "837bd2ef338e3898bf89269df0b9dd2f3c54c62e76455f4bfeb73b7d93174aff",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/",
    "file": "id/vehicles/index.html",
-   "sha256": "3584eeb008584983e40e215b6c2750244d6ebefda7453a3dafd27a3a7cc6378f",
+   "sha256": "25504886f221eab4981cf7da976be833f54309bd453340d227360fba1bf87d87",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/",
    "file": "ja/vehicles/index.html",
-   "sha256": "79038e4cceab50057b4cf9b014f30b8125c48f0ff4509fe20335d74321e37361",
+   "sha256": "12bd57b76aec891f5f50e5e8a78af4640d44cec74fd0e3bae91a0cc165ac5b0b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/",
    "file": "ko/vehicles/index.html",
-   "sha256": "2de1ecc4bad16148748c3db06390724ba189c743060146b4778f60e7aec0003d",
+   "sha256": "6c9e7c350d7ef07ebc434969a4e83ef6227daab881d46e7896596133b81faefe",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/",
    "file": "pt-br/vehicles/index.html",
-   "sha256": "df56c3f61937755ef6691dbd2ef78c41709a0d1cba64b76932b764d685f5fa6b",
+   "sha256": "4a7321282236ac3ce98607f85940fe06e10505b13ab9b895dd558f9c9b947ce7",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/",
    "file": "th/vehicles/index.html",
-   "sha256": "751c1723191eff6c677c48efda054e94b71406c6e349d8e5c0e5be33fd9c0615",
+   "sha256": "928e0cc908962be0e4bf97e1fa5e986fa6ab35bae05b9d52b317b9064c059aca",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/",
    "file": "vi/vehicles/index.html",
-   "sha256": "a281b9238ddb3e997644d440f3442616b43226b2e49074f0ac10e86124f7faa5",
+   "sha256": "9c86809070c3398dc0d3e371b43113db1a86045708e7c78fcf7ca7a6621dcfde",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/",
    "file": "zh/vehicles/index.html",
-   "sha256": "778b9f651c4d06dd6efc1c8da2d07ec52df3e63898dac27f2438f114b4895e7d",
+   "sha256": "e4ba30eefa8be4fd1b564e4100510caa980695fd274d94923b53a262458f7b41",
    "status": 200
   },
   {
@@ -1932,145 +1932,145 @@
   {
    "url": "https://www.autobridgeexport.com/ar/news/category/vehicles/electric-vehicles/",
    "file": "ar/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "0c0ca6159d41bda5795c46b11b639734acb14d7641625742afec1c626dd4f352",
+   "sha256": "f3fc6897db0116114c043dfabac99280c520e026485bd37f2422c9bf307db542",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/news/category/vehicles/electric-vehicles/",
    "file": "de/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "1b9775f08d86eef3463ef088cdbfdd4761ec337ff645015494f53b1cffa3a3fc",
+   "sha256": "c38967cb2f86c776a426aa5a01c69bd3351c03a3d2127d76fb3aaac94615c403",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/news/category/vehicles/electric-vehicles/",
    "file": "es/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "dd82e55c4f88d4377b5a807ca02ac26780d08571ef72693de282de69ca71c39d",
+   "sha256": "f2dbf49c814d63219f2c801337cf2e706c7d8b8332c8e2de2d15a77c6db1f600",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/news/category/vehicles/electric-vehicles/",
    "file": "fr/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "ac61a9d6090db15fb550eeb73575bdb5283ce59798c88b83ab8262e38795c8dc",
+   "sha256": "180f372ad3dc35ec443bd8aeb82b62ac5710ba18f1715fb6c135d31ee7e15ab8",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/news/category/vehicles/electric-vehicles/",
    "file": "id/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "1433770336a36bed81b37d5e1fa690cc1b9e82b0d39e3514d5d49b24eacab739",
+   "sha256": "531ad1cc9afdd1314dbdc7d0c0d011556d0d2518ac16baa880b02fd96b10a40d",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/news/category/vehicles/electric-vehicles/",
    "file": "ja/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "300a54e16d186b7728bbbc1c1059f358a4db23bd038b27342fa26fbaa6734680",
+   "sha256": "c11071e78e45efd82fb5d284902a033852b38ac4d27d2408ea18f0c0acceb0cc",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/news/category/vehicles/electric-vehicles/",
    "file": "ko/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "5098003a4963e41fa009f9b7bc6d89f371d3936b71798f1a0d5abeb28370c611",
+   "sha256": "33b679f8c988d86598e5194fcc52b4e810a5f8ab266908209eef3ee958b1c902",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/news/category/vehicles/electric-vehicles/",
    "file": "news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "6affd1bda479b2a15aea147cefbf2d250949304a0f9216cef56a82dc17d86da2",
+   "sha256": "d5ae381b3c21236d50c82964d064cc2116ee47d1c79971a0b6f6cd9f56f5c74b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/news/category/vehicles/electric-vehicles/",
    "file": "pt-br/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "38e0b77932e2e5a390e9c679ac90f878600c5e22fca239c27699a5b8b3ebf659",
+   "sha256": "6637d749d8b4fe6cceb96bb42be0fd95d6b2358357369cdd1801530547f1d069",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/news/category/vehicles/electric-vehicles/",
    "file": "th/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "a0d83c8847840214c0d1768f42ccaa2b08a4f01237dd17c8e2b5c431a8257e5e",
+   "sha256": "d901c41f5013afbeb27129efe744c6c66e1f2e3769e60a92e86f2ce875900085",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/news/category/vehicles/electric-vehicles/",
    "file": "vi/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "fdb3c801c06ff7ccbb46bd6e2a30f92dda1274326eb372868176d2f4022eeb59",
+   "sha256": "07ac902a31c4f4b1c2a1bc022acda1a96d09381b456e78843070f3747068906d",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/news/category/vehicles/electric-vehicles/",
    "file": "zh/news/category/vehicles/electric-vehicles/index.html",
-   "sha256": "8432539c4dca1a8655821304720e051658bf9f39f2ad783af0deeeaccf300f6b",
+   "sha256": "024a0c5347d2903edf2ee7adb0726eb65eb838e58fd3779e4f3e151996b45224",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ar/news/category/vehicles/hybrid-phev/",
    "file": "ar/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "ce8b23e248128cf0863482db0bbbeadc599e20339846377f82a4c55043d95796",
+   "sha256": "330ecae520b37acb10fe5b3248fdcd65563bbf1551fefd161409a85a0f15e573",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/news/category/vehicles/hybrid-phev/",
    "file": "de/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "9bb6554eb1bdee3f1547b4e3f6e98c6cf78c6febe706cf8ead607678fdf06aa9",
+   "sha256": "c97be60972a4fc2dd5a80b853094c88d766e824534c9cde46618a4a37959d350",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/news/category/vehicles/hybrid-phev/",
    "file": "es/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "546913bff8dd580d410b8e1f69d5f8f56ffa73f08e4c858ec43137bd3514b2ca",
+   "sha256": "0d82294676b12d03b077ecc14fbf4c7b326a0fe750685a9fe1b5157cee9c8922",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/news/category/vehicles/hybrid-phev/",
    "file": "fr/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "ccea31e04bcc01e27b3c651351d9f3c9b9cd8bf012fd2be4267ee7e369aa15f0",
+   "sha256": "bdb3493c6cd5dcb47227ac71af05bd8a6f78adc3d5cbf74a44d30a0f83ef860a",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/news/category/vehicles/hybrid-phev/",
    "file": "id/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "e8202c50f7732dd10aa450d00ec164971521bdb9335630040802cd0a167b6e16",
+   "sha256": "6b2d1af50af949e68a40da31ddf58c1a3a4178fce5db9982b6ccc9781938b97b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/news/category/vehicles/hybrid-phev/",
    "file": "ja/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "56b9c5430427da3577d46004cbc3715fe6cef84bf7cdd5f939e6a0b67cdec38e",
+   "sha256": "81ed70d2a21440bd2f85780ebe0eea62debfb21183cea4c5f1b4dafaccb0f277",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/news/category/vehicles/hybrid-phev/",
    "file": "ko/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "77ce73c82ad995c018cf50b58e14907d6f67b44b22db62c3c821262b19aa7529",
+   "sha256": "778278a859f737f3e158c63d94c77b20835416ce35a75c17e1230ece588395ec",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/news/category/vehicles/hybrid-phev/",
    "file": "news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "c90cdfd3c9b67ac9252616a2e3b7af0647cae1da71c3a7ba5280f23aa39933b6",
+   "sha256": "a1ebfa48a59d0f31e68fbada40ebd33c3615517179583cb5b91e87408cbfba7b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/news/category/vehicles/hybrid-phev/",
    "file": "pt-br/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "e6cb8e38928fb62142cdaf7e552e90866fe276501dac05d8eab992bb0a0fa66e",
+   "sha256": "cb8ea627c87cab567f88ccfc4a591567744d90a85ba17a7f31c7a34cf1d80529",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/news/category/vehicles/hybrid-phev/",
    "file": "th/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "997fc3109b9535f4504b3e6d5c2e71c478dd9693461ff3f48a288464822b7289",
+   "sha256": "97f75d84dc20b090534942e92cb5ee22117eacfeff85176a7c5910fe44fdb4b8",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/news/category/vehicles/hybrid-phev/",
    "file": "vi/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "ccad9fe7f2a6d023f5006a0bc34f8f7868c42e53f3d78be0e20d29526b4f7fb9",
+   "sha256": "78b1402f573912635c5807dba3d6c09ded29d4e6ed13f8cebc172d9818b2fc95",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/news/category/vehicles/hybrid-phev/",
    "file": "zh/news/category/vehicles/hybrid-phev/index.html",
-   "sha256": "b54985f65f3a7d7251761dc9c074bd282c05a8f049d2dcab1b3c831c6e9bb13b",
+   "sha256": "c688ed0f12c8a48197598c608bd14f27d6e19bd282c4136d3a76064094f4a777",
    "status": 200
   },
   {
@@ -3804,289 +3804,289 @@
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin/",
    "file": "ar/vehicles/byd-dolphin/index.html",
-   "sha256": "90f3a90bb49c266a756e9828e67522521e9d006e25168de1bf7bb0e522be9bc4",
+   "sha256": "138305782ea6b112444a6614fa8afab8477d0a1285dc2ca5ffc4aad7da55663c",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin/",
    "file": "de/vehicles/byd-dolphin/index.html",
-   "sha256": "a5c77f09e979bffac763ac0f5ff1e9ec0dbbe98af3b9b850f33df55f538dd24d",
+   "sha256": "235edc07b5d9b9d8052b0253c22b332cdeb48d31df6ecb961d5a772ddc05df75",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin/",
    "file": "es/vehicles/byd-dolphin/index.html",
-   "sha256": "b769891c9a5b7181cfbf4d224e698fbe1dc1e7d6c7431baf0a9e468d62dcfb12",
+   "sha256": "5f06be5de1b5a15a18dc5d84b39f4506cf7fdeb70fe58b6321b204403b37b354",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin/",
    "file": "fr/vehicles/byd-dolphin/index.html",
-   "sha256": "a5cca7c88449d1198874c6a9197ffa5bb3bd8130e53b4bc6e175a44a4e7429d9",
+   "sha256": "d78eb3b20c14c3e3512ea1d72fa8986170fc9c26d5b58a905cdc7fb1c60f4fb2",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin/",
    "file": "id/vehicles/byd-dolphin/index.html",
-   "sha256": "66dbd475204c5c8bb28fe17cc9c82450ac9eab0816c67b7c8dccb9436d0144e4",
+   "sha256": "ab565d7102da0c4424a58a70f43eeb11d10a0f65ef456f0be862e190da7f7ef3",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin/",
    "file": "ja/vehicles/byd-dolphin/index.html",
-   "sha256": "2ceb14df4a74644cebf373e013bc7d1dc7692754c3ffc534ec403c8f06f4a9de",
+   "sha256": "e2b3c51fc4f322c6be13d843bacff9e0cdaa93f282d538c5f58aef6ce795ff28",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin/",
    "file": "ko/vehicles/byd-dolphin/index.html",
-   "sha256": "ace1fde8566a5629b6d2094649a95946996e0ec23b2b3739b9d8b7e12d0ff06d",
+   "sha256": "0476c9e822975015f07d95060b35f4d2601fb5c7b358e23a9a462236034d277c",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin/",
    "file": "pt-br/vehicles/byd-dolphin/index.html",
-   "sha256": "4b09976a27202548da05ed4bc4c2fb11c423a5388e712468621bd53b2327451e",
+   "sha256": "d6902dcd24c901de422112a20d93ecf50b8afe942bfb682561fea765406afbde",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin/",
    "file": "th/vehicles/byd-dolphin/index.html",
-   "sha256": "dbab495f307e295a8f69df449109b9d164ca50f5880cc03cca635b452761361f",
+   "sha256": "d2c5d878a8a5556d1e3423b8f5ce4e7889e022c67cb90d82bd0b75b3e1088e15",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin/",
    "file": "vehicles/byd-dolphin/index.html",
-   "sha256": "f313210c846de19bf5436bd7e9640fc59f08921ff8be6ad977a543b9d5dd772a",
+   "sha256": "b37f49ca320001f5e81ce2f4d6fec1e8313e476135566d0dfebb0eba3a0a5e51",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin/",
    "file": "vi/vehicles/byd-dolphin/index.html",
-   "sha256": "be5be41c8f80602c464a4292e959cf02baf6fe8cbe62c61875c60ab18665214d",
+   "sha256": "c430c91f77396ab5afdcd794f2bc09587c590612d0cb586a49451ce84aa2c44d",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin/",
    "file": "zh/vehicles/byd-dolphin/index.html",
-   "sha256": "70c943b0ac535f56bf3358cf81af4a968e4f49f2076f522cc51f6e107852fc56",
+   "sha256": "5f563ad5df746e0b830f86a90e53464aed443aa69ae7f82abccee268e04c5b1d",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "a7b5d98e63b0b0ae45437fd942acee615d217b2d2d263c1265b6722d2764d675",
+   "sha256": "1325ceb81c7dc878a55eb2a619c7322eb79ee2a112ef075c51f8a2160c8f4140",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "8d80c20fb897f80c2a9418e38195fb0a7eaeba8148836f55340220b89606e719",
+   "sha256": "c583847217a788a8d591c6864fd0184e925496eef55562a5aa4e20d922e905f6",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "a0c6a8363a7330afbc6a38e5043325fff4af9dc9521fd07cf7d1154622b06a3e",
+   "sha256": "2abcd694df5477255842703a096e5973806ce7f7aeb6f680446b0330020f6655",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "86816d8054829284da76d0719ca284bb3b8a0135d5ca3aee1a57a1d8449d9dfe",
+   "sha256": "fb9ac391b1c765d0fd217f35a22bcebc8db8089d98997ff21e5f1153e8b12eb1",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "c5a132785f6fa2c02a358ea59fe00a73a3111961fd03a37d1bb3b7a6980a7110",
+   "sha256": "1b345d570bf484453e197809b56651a1d890dcccfc4142299c68cd283e5276fa",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "fcfff2f87e40e9c7f97ab809b511dc36fee59fd85db1b5e85c1db42c56014caf",
+   "sha256": "245c31a98774c2f30530efe94895c6f42c96278976559e074f4e8ab4f1697666",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "f26e672ba43ab49d41a0741f703109fc582d95d3d575198f8eab19224577afbe",
+   "sha256": "91c30a3b169c7765117858057aebd8163dead23997d24e5f68acfb33fc59efdc",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "2a5849258bdf03ce8569cd49a16fc854520d45941b2863e41a5afbae699341a8",
+   "sha256": "85cb805cf6b1bb20ec48ce8042613abaddf7f7caece3b919d0654479e735353e",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "86ba136c05b7bedf53625d3cba4ab1386c6337dd53e6fc0c341ade01dd79381e",
+   "sha256": "0c0784f20aa7ae7b52e2c2ab1d6d191bb98ecee0ce1389fbc6056ab0a04d25ff",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "d408a8915ff16068348c0f0d22ac6ac9139b7fed42ccf4f68f7de3dd499d1bf7",
+   "sha256": "d1f3a9571823b41556d52f98b811c0f9042c05dccfa1d549ad8a93593ebb92c7",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "9e0e64caa8e39f4a95fd57c655de0d15f98f2856b15f7bd3d238f11a95ae8280",
+   "sha256": "7e0082dd47a59f75d82664caff51d7084b1211015e3ddebeb9a3ad28905aa82f",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
    "file": "zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-   "sha256": "37259b4216fa0edaa0385a1843576aa8cdd9ee5214fc55416d1bddd63eb8f37f",
+   "sha256": "22c3665f202bb7339ee71a7a286586a18b5706714fd29f11d3023b66ac0c0f40",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/chery-tiggo-8-pro-phev/",
    "file": "ar/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "c5574cf94606112760dcb6e31bd9b75ca28784a94fb84cce0ca0dec3b36ea138",
+   "sha256": "d9045cb680b7bf7c46ac919d7f66a14a2ad918c4a4c1c7d26227539208bb7dbb",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/chery-tiggo-8-pro-phev/",
    "file": "de/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "94cbe4b740f180b2cd98e6c8508794aa1f398545951b4c4f2b278fb0fac69d99",
+   "sha256": "086f5930cdcbf00ee64a1e5929df502f7e31aa6e7ddb7a1cfab45fedafb8b2c6",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/chery-tiggo-8-pro-phev/",
    "file": "es/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "2605192ddbd72948e43d061a325d3957e34fa505fcece9d0f04e707e0b90bf38",
+   "sha256": "917a6c879267777fd13278fd023a460430cb15fdee2f266f3743f2aab73309ec",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/chery-tiggo-8-pro-phev/",
    "file": "fr/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "9ac36403bdba88c862f68f50d707ca8ccfee76414b19cf3eb44736848658ffde",
+   "sha256": "ef4e15f1db8e7467dd984fdcfb81c01a648f5eff94b2a3492b528c32bf379544",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/chery-tiggo-8-pro-phev/",
    "file": "id/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "3f9a6bc7fe1595c686c8ca1762c81d1859d885bab033cfe000c07b669b92829a",
+   "sha256": "ae20e2fd3a266bee93e649e907f3443cb2a87f025aed3632d9b206d769c835cf",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/chery-tiggo-8-pro-phev/",
    "file": "ja/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "590454951cd915ce3c2f95a56587d45ceee3fcdfada466e692613022ebb63a9c",
+   "sha256": "2a7da91080e6dea7d9b1e48e94d958d0c22fab62889412336e6f9e434b11d87b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/chery-tiggo-8-pro-phev/",
    "file": "ko/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "f558ade65dc5c9ac021b3e990a24a0e7de6bb50d98bf3a8b739c433cb4ea62a3",
+   "sha256": "805088af0ed6c4e7dc35894ba8a90bae24746fc69c1410757510409ec99c0852",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/chery-tiggo-8-pro-phev/",
    "file": "pt-br/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "feba8f3c200fd12d209dc4f7d35735c9256ec32ac05c8715869d1071d2972fe8",
+   "sha256": "e3ebc59372c0b1548807715452a6332d1e40c2026e6c4d741e1de0a61d2db599",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/chery-tiggo-8-pro-phev/",
    "file": "th/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "9ea8fecef4fa9b14ef1810e1166b33529d43bd61b046a52279268bc0c369c337",
+   "sha256": "013e7c37fafad71627982959324076e038c14219233fb6a998dbb19136c57fab",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vehicles/chery-tiggo-8-pro-phev/",
    "file": "vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "01d2d4483016aade6dae291f967e161746dc33a0126cd5d1534444847c303139",
+   "sha256": "92a563d0b7f846b3a0cb6a83366bc5b17e8867c5b45512da69a854771b0f5c41",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/chery-tiggo-8-pro-phev/",
    "file": "vi/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "8a2f320663cafc3684ca362d19cf6ed847b3f76450e2d3e9158117757ca3f79b",
+   "sha256": "423427a4632051ec3a50e1012282a302d381d323e92914aecde0e768a68ae210",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/chery-tiggo-8-pro-phev/",
    "file": "zh/vehicles/chery-tiggo-8-pro-phev/index.html",
-   "sha256": "a9bdd5fade3644bbbd288a267ee017a6a12c218233b79822473e4cbecd755ec1",
+   "sha256": "4468dc478edbd8eadb30ba3d01a17bc42946e96fca25ad5719673cb15cd153a7",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ar/vehicles/mg4-ev/",
    "file": "ar/vehicles/mg4-ev/index.html",
-   "sha256": "b89e8c3d0a3af656ddc9fca4bb06baf268034388a6f902bfdb5d14ef692dee79",
+   "sha256": "c44105be653ad23a44e68dc249b38c5d4ca3bb4cecf0b43a9f51276f7ec80fff",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/de/vehicles/mg4-ev/",
    "file": "de/vehicles/mg4-ev/index.html",
-   "sha256": "45a07a2cf8694834525bd0ee5c3972d709659653f29591c640b3d0cddc19454d",
+   "sha256": "8f2fbaa69c33eea1efb12c748889bec771970313e651c7ef521aee1fb0eb4590",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/es/vehicles/mg4-ev/",
    "file": "es/vehicles/mg4-ev/index.html",
-   "sha256": "0f04a4398934794168b59bac96c15f1a07bf45725b84a4a1ddb62f246f7bf896",
+   "sha256": "f751cfe3b08f9722d442d9a3dad3ff324af053dd7d9b3b01301cd7620c8b470a",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/fr/vehicles/mg4-ev/",
    "file": "fr/vehicles/mg4-ev/index.html",
-   "sha256": "393b91ce1e5647d8e51bbeae0f9c77aad2a8995df8c089bea1af40cb7428fdf3",
+   "sha256": "10963e6ab9416db31ad0e99b9b5fbada49ed600daa214aff24f69ba9d918afa6",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/id/vehicles/mg4-ev/",
    "file": "id/vehicles/mg4-ev/index.html",
-   "sha256": "0bcd2f56c1082f97d42ac8721c8c569a59a7b8c4afa1c1a8bec3f451deaf949f",
+   "sha256": "4dfa0527f963909850893272d01f15b97eadf97512eaa82fdc9e41ce0adebe54",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ja/vehicles/mg4-ev/",
    "file": "ja/vehicles/mg4-ev/index.html",
-   "sha256": "1778e4bddcd3288ec12966df28777d0e689fbed09fdf39a4a140818decd3491b",
+   "sha256": "ba3814d52a6bac11f772cd44dd785ff1e39ced1bddd02c1da97c7ffa73cd4a2b",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/ko/vehicles/mg4-ev/",
    "file": "ko/vehicles/mg4-ev/index.html",
-   "sha256": "ad68cfa81e139503b111eb282c92d9aacfca6cc054e1015cb6c323d4d89ba75d",
+   "sha256": "76db5ac9261e16a7636873425044c475d8b0855ce2a15d130da25e6a2e0aa02f",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/",
    "file": "pt-br/vehicles/mg4-ev/index.html",
-   "sha256": "a0440946d2a1b25d0a6ca9922cc49dd8cc5baaab881f8ff21de796f87609f27c",
+   "sha256": "6c0b1722b19dc3453c9ef7eb82c46ee2abb6e8891b44ac2e0fe2faac65600c34",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/th/vehicles/mg4-ev/",
    "file": "th/vehicles/mg4-ev/index.html",
-   "sha256": "32e6a6f9531236362902e67f22fed17f17b22314c7ca5117ec830dc9dc619964",
+   "sha256": "e9734f2b027548bc2e49ebf53950b379d3ebfddd43759f10b75fea28becd6886",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vehicles/mg4-ev/",
    "file": "vehicles/mg4-ev/index.html",
-   "sha256": "3ef3a9265ac464d0f1cc8c77e387ccfb4e284963b4b00c46f257b6b04bee160b",
+   "sha256": "a33404be8e827ebfe6bd6000b002fbbb8ca96b5cd37216c21414a6ae0c861ba7",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/vi/vehicles/mg4-ev/",
    "file": "vi/vehicles/mg4-ev/index.html",
-   "sha256": "625c74dfc7c1e323abecab955e1d45f835584a52bc50a8c448458c2b1b937db5",
+   "sha256": "029341675f60d86582a0fbd41b6a3d330e8c7d7141335f50c338c07020e59b4d",
    "status": 200
   },
   {
    "url": "https://www.autobridgeexport.com/zh/vehicles/mg4-ev/",
    "file": "zh/vehicles/mg4-ev/index.html",
-   "sha256": "98f888406fda6a5f12fc757690014dd6817771545765740ccd9c0c07bcafe21e",
+   "sha256": "c1ce4900c7ce8fc5309f33c86fd5c5ea904513c49278147be5ea0fcb40e8810d",
    "status": 200
   },
   {
@@ -4116,7 +4116,7 @@
   {
    "url": "https://www.autobridgeexport.com/wordpress-preview.html",
    "file": "wordpress-preview.html",
-   "sha256": "d44cf42399be5862ce640d9f12d4911eae00ad75decb4b3d55d3668728802fec",
+   "sha256": "8d778282fd23dcebf8ce254866d702657cb22628b0c6257dc93f08bf3479dfbd",
    "status": "notice"
   }
  ],
