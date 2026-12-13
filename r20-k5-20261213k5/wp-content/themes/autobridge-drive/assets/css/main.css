@@ -797,6 +797,18 @@ html[dir="rtl"] .screen-reader-text {
 	margin-bottom: 18px;
 }
 
+.card-credit {
+	font-size: 11px;
+	line-height: 1.55;
+	color: #7a8494;
+	margin: 0 0 12px;
+}
+
+.card-credit a {
+	color: #7a8494;
+	text-decoration: underline;
+}
+
 .card-meta {
 	display: flex;
 	flex-wrap: wrap;
