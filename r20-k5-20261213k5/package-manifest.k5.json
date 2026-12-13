@@ -1,7 +1,7 @@
 {
   "manifest_kind": "r20-k5-preview-package-manifest",
   "candidate": "r20-k5-20261213k5",
-  "generated_at_utc": "2026-12-13T10:11:42+00:00",
+  "generated_at_utc": "2026-12-13T10:45:53+00:00",
   "source_install": {
     "install": "install3",
     "database": "abd_wp3",
@@ -4366,6 +4366,11 @@
       "id": "OPEN-I18N-VEHICLE-DESC",
       "summary": "非 en 车型页 description 与 K3 旧译文摘要不一致；旧串在 K3/K4 私有 i18n JSON 中均已不存在，需人工核对哪版为准。",
       "fix_layer": "i18n 内容数据层。"
+    },
+    {
+      "id": "OPEN-ZH-VEHICLE-HREFLANG",
+      "summary": "zh byd-dolphin 车型页 hreflang 计数安装版为 1、K3 为 0，需独立复核是否为预期输出。",
+      "fix_layer": "配置 / 数据层。"
     }
   ],
   "differences_vs_k4_internal_manifest": {
