@@ -12,19 +12,27 @@
    "asset_id": "872534449"
   },
   "tree_digest_k": "4ef5c0abbbb68043ffc7ee11f32d70a51a6d828e665f4d5d4a9210c728ef932e",
-  "tree_digest_k3": "f03f7f525eff3e5c639fdaf3af6ab040d8cd763aafed4e98756d7f24d7a71da5",
-  "tree_files_k3": 1147,
+  "tree_digest_k3": "71f0cfc07bef4a89d41cae4ba6ca203d2d2ce61ec9026212eafa6ee367a4564f",
+  "tree_files_k3": 1146,
   "wp_candidate_zip": {
+   "name": "AutoBridge-R20-clean-wordpress-20261213k3-candidate.zip",
+   "bytes": 44749775,
+   "sha256": "cbee474e0fe1c491c0960d2ac23f9540991174dbf919c7e2df1c11a6fed9d73e",
+   "members": 5061,
+   "release": "r20-wp-candidate-20261213k3",
+   "asset_id": "872875140"
+  },
+  "wp_predecessor_zip": {
    "name": "AutoBridge-R20-clean-wordpress-20261213k2-candidate.zip",
    "bytes": 44500106,
    "sha256": "fb1afb97ea460953118e20bedb4ae811597174494a8ba32b1fbb19c25836b0aa",
    "release": "r20-wp-candidate-20261213k2"
   },
-  "digest_algorithm": "tree_digest = sha256 over, for each file path in byte-wise sorted order: path.encode('utf-8') + file bytes; no separators, no permissions, no mtimes. page_sha256 = sha256 of the exact published HTML bytes."
+  "digest_algorithm": "tree_digest = sha256 over, for each file path in byte-wise sorted order: path.encode('utf-8') + file bytes; no separators, no permissions, no mtimes; preview-manifest.json is excluded from the digest because it records the digest itself. page_sha256 = sha256 of the exact published HTML bytes."
  },
  "counts": {
   "pages": 700,
-  "files": 1147,
+  "files": 1146,
   "sitemap_urls": 0,
   "hreflang_pairs": 0,
   "pages_inert_form": 157
