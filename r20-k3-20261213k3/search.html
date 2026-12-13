@@ -190,7 +190,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				var li = document.createElement('li');
 				li.className = 'search-result';
 				var a = document.createElement('a');
-				a.href = hit.entry.url;
+				a.href = hit.entry.url || 'index.html';
 				a.textContent = hit.entry.title;
 				var p = document.createElement('p');
 				p.textContent = hit.entry.description || 'AutoBridge Drive page';
