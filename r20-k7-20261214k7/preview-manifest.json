@@ -4528,5 +4528,9 @@
       "sha256": "d03a90420d6ee1fab1614a58d29f65968e5a8bf0f3148b9ac1b5fe2907096aed",
       "status": "notice"
     }
-  ]
+  ],
+  "member_count": 5077,
+  "preview_commit": "72162106",
+  "preview_commit_note": "First snapshot commit; this manifest backfill is a second allowlisted commit.",
+  "candidate_commit_note": "No authoritative source-repo commit bound; evidence commit not used to infer source."
 }
