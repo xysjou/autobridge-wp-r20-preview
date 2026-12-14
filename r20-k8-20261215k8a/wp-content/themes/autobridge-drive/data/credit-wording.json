@@ -1,0 +1,314 @@
+{
+  "ar": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "الصورة: {author}، عبر ويكيميديا كومنز."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "تم القص وإعادة التحجيم من الأصل؛ {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "المصدر والترخيص غير موثّقين في السجل المعتمد. لا يُعرض أي سطر إسناد أو ترخيص؛ تظل الصورة عنصرًا نائبًا HOLD_SOURCE حتى يتم التحقق من المصدر والتصريح."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "الترخيص: {license_label} ({license_deed_url})"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "الملف المصدر: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "رابط الملف المصدر غير مرفق بعد؛ لا تضف رابط Commons حتى تتم إعادة التحقق من صفحة الملف."
+    }
+  },
+  "de": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Foto: {author}, via Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Vom Original beschnitten und verkleinert; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "Quelle und Lizenz sind im freigegebenen Nachweis nicht dokumentiert. Es wird keine Urheber- oder Lizenzzeile angezeigt; das Bild bleibt ein HOLD_SOURCE-Platzhalter, bis Quelle und Genehmigung nachgewiesen sind."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Lizenz: {license_label} ({license_deed_url})"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Quelldatei: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "Der Link zur Quelldatei ist noch nicht hinterlegt; fügen Sie keinen Commons-Link hinzu, bevor die Dateiseite erneut geprüft wurde."
+    }
+  },
+  "en": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Photo: {author}, via Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Cropped and resized from the original; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "Source and licence are not documented in the approved record. No attribution or licence line is shown; the image remains a HOLD_SOURCE placeholder until the source and permit are verified."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Licensed under {license_label}: {license_deed_url}"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Source file: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "Source file link not yet attached; do not add a Commons URL until the file page is re-verified."
+    }
+  },
+  "es": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Fotografía: {author}, vía Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Recortada y redimensionada desde el original; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "La fuente y la licencia no están documentadas en el registro aprobado. No se muestra ninguna línea de atribución o licencia; la imagen permanece como marcador HOLD_SOURCE hasta verificar la fuente y el permiso."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Licencia {license_label}: {license_deed_url}"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Archivo fuente: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "El enlace al archivo fuente aún no está adjunto; no añada una URL de Commons hasta volver a verificar la página del archivo."
+    }
+  },
+  "fr": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Photo : {author}, via Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Rognée et redimensionnée à partir de l’original ; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "La source et la licence ne sont pas documentées dans le dossier validé. Aucune mention d’attribution ou de licence n’est affichée ; l’image reste un espace réservé HOLD_SOURCE tant que la source et le permis ne sont pas vérifiés."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Sous licence {license_label} : {license_deed_url}"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Fichier source : {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "Le lien vers le fichier source n’est pas encore rattaché ; n’ajoutez pas d’URL Commons tant que la page du fichier n’a pas été revérifiée."
+    }
+  },
+  "id": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Foto: {author}, melalui Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Dipotong dan diubah ukurannya dari berkas asli; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "Sumber dan lisensi tidak terdokumentasi dalam rekaman yang disetujui. Tidak ada baris atribusi atau lisensi yang ditampilkan; gambar tetap sebagai placeholder HOLD_SOURCE hingga sumber dan izin terverifikasi."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Lisensi {license_label}: {license_deed_url}"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Berkas sumber: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "Tautan berkas sumber belum dilampirkan; jangan menambahkan URL Commons sampai halaman berkas diverifikasi ulang."
+    }
+  },
+  "ja": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "写真：{author}、Wikimedia Commons 経由。"
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "原図をトリミング・リサイズしています。{crop_note}。"
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "出典とライセンスは承認記録に記載されていません。帰属・ライセンス行は表示せず、出典と許諾が確認されるまで画像は HOLD_SOURCE のプレースホルダーのままです。"
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "ライセンス: {license_label} ({license_deed_url})"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "ソースファイル: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "ソースファイルへのリンクは未添付です。ファイルページが再確認されるまで、Commons の URL を追加しないでください。"
+    }
+  },
+  "ko": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "사진: {author}, Wikimedia Commons 제공."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "원본을 크롭하고 크기를 조정했습니다. {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "출처와 라이선스는 승인 기록에 문서화되어 있지 않습니다. 저작자 표시나 라이선스 문구를 표시하지 않으며, 출처와 사용 허가가 확인될 때까지 이미지는 HOLD_SOURCE 자리 표시자로 유지됩니다."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "라이선스: {license_label} ({license_deed_url})"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "출처 파일: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "출처 파일 링크가 아직 연결되지 않았습니다. 파일 페이지가 재검증되기 전에는 Commons URL을 추가하지 마세요."
+    }
+  },
+  "pt-br": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Foto: {author}, via Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Recortada e redimensionada do original; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "Fonte e licença não estão documentadas no registro aprovado. Nenhuma linha de atribuição ou licença é exibida; a imagem permanece como espaço reservado HOLD_SOURCE até que a fonte e a permissão sejam verificadas."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Licença {license_label}: {license_deed_url}"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Arquivo-fonte: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "O link do arquivo-fonte ainda não foi anexado; não adicione uma URL do Commons até a página do arquivo ser re-verificada."
+    }
+  },
+  "th": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "ภาพ: {author}, ผ่าน Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "ตัดภาพและปรับขนาดจากต้นฉบับ; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "แหล่งที่มาและสัญญาอนุญาตไม่ได้บันทึกไว้ในเอกสารที่อนุมัติ จะไม่แสดงข้อความระบุแหล่งที่มาหรือสัญญาอนุญาต ภาพยังคงเป็นตัวยึดตำแหน่ง HOLD_SOURCE จนกว่าจะตรวจสอบแหล่งที่มาและสิทธิ์ใช้งาน"
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "สัญญาอนุญาต: {license_label} ({license_deed_url})"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "ไฟล์ต้นฉบับ: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "ยังไม่ได้แนบลิงก์ไฟล์ต้นฉบับ ห้ามเพิ่ม URL Commons จนกว่าจะตรวจสอบหน้าไฟล์ซ้ำ"
+    }
+  },
+  "vi": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Ảnh: {author}, qua Wikimedia Commons."
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Đã cắt và đổi kích thước từ bản gốc; {crop_note}."
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "Nguồn và giấy phép chưa được ghi nhận trong hồ sơ đã duyệt. Không hiển thị dòng ghi nguồn hay giấy phép; ảnh giữ nguyên trạng thái chỗ giữ chỗ HOLD_SOURCE cho đến khi nguồn và giấy phép được xác minh."
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Giấy phép {license_label}: {license_deed_url}"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "Tệp nguồn: {work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "Liên kết tệp nguồn chưa được đính kèm; không thêm URL Commons cho đến khi trang tệp được kiểm chứng lại."
+    }
+  },
+  "zh-cn": {
+    "author": {
+      "condition": "PROVENANCE_FULL",
+      "template": "图片：{author}，来自 Wikimedia Commons。"
+    },
+    "crop": {
+      "condition": "PROVENANCE_FULL",
+      "template": "由原图裁剪并缩放；{crop_note}。"
+    },
+    "hold_source_placeholder": {
+      "condition": "HOLD_SOURCE",
+      "template": "已核准记录中未登记来源与许可。不展示署名行或许可行；在来源与授权核验通过前，图片保持 HOLD_SOURCE 占位状态。"
+    },
+    "license": {
+      "condition": "PROVENANCE_FULL",
+      "template": "许可协议：{license_label}（{license_deed_url}）"
+    },
+    "work_page": {
+      "condition": "PROVENANCE_FULL",
+      "template": "作品页：{work_page_url}"
+    },
+    "work_page_missing_anchor": {
+      "condition": "PROVENANCE_NO_ANCHOR",
+      "template": "作品页链接尚未挂载；在文件页重新核验之前，不得补写 Commons 链接。"
+    }
+  }
+}
