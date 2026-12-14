@@ -1,7 +1,7 @@
 {
   "preview": "AutoBridge R20 clean WordPress static snapshot",
   "candidate": "R20-K8-MASTER-001 v9 merged review snapshot",
-  "candidate_zip_sha256": "204c27413e32e7fd852df26539014121b7c2110c484554b7d7110e65d243dc27",
+  "candidate_zip_sha256": "24902cf4085431f859f1431b4ffae3fd61fcd82cf571cc0bb9d8773358db3942",
   "candidate_commit": "UNBOUND_AWAITING_OWNER_REPO",
   "page_manifest": "review-manifest.csv",
   "page_manifest_sha256": "32183caa8d7fb90899a66f6577370b39b6d58abd86e8ffa635f6d9ad18825d04",
@@ -4530,5 +4530,9 @@
     }
   ],
   "snapshot_dir": "r20-k8-20261215k8b",
-  "publish_prefix": "/autobridge-wp-r20-preview/r20-k8-20261215k8b"
+  "publish_prefix": "/autobridge-wp-r20-preview/r20-k8-20261215k8b",
+  "candidate_zip_bytes": 44619731,
+  "member_count": 5077,
+  "snapshot_commit": "62c8703bbbe675fe8e721c7ffad7a8e261275043",
+  "candidate_zip": "AutoBridge-R20-k8-final-20261215.zip"
 }
