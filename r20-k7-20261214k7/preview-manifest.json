@@ -1,0 +1,4534 @@
+{
+  "preview": "AutoBridge R20 clean WordPress static snapshot",
+  "candidate": "AutoBridge-R20-k7-final-20261214.zip",
+  "candidate_zip_sha256": "177678bb1eab1bf318a9a152b0972ffcc927319c1bc9fa7f960e4260c7cc0925",
+  "candidate_commit": "UNBOUND_AWAITING_OWNER_REPO",
+  "page_manifest": "page-list.csv",
+  "page_manifest_sha256": "32183caa8d7fb90899a66f6577370b39b6d58abd86e8ffa635f6d9ad18825d04",
+  "baseline_sha256": "8e0a25a7a1e5d5bd09a88402d41833bf409e27ecca01f73a0f5f6cc1d01e7337",
+  "reference_commit": "305452589f036950c5b961ff33784c3a275479d7",
+  "agents_commit": "766d258ad3701652137b2f4b6db8c1653370c42a",
+  "formal_urls": 685,
+  "generated_pages": 689,
+  "generated_files": 701,
+  "legacy_html_aliases": [
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "6afd52a23ca28b782e9f492d020696a5b05686edb056d35291da87691acb6c2e",
+      "status": "ALIAS_STUB_TO_vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: market-matched range, charging and safety-rating applicability",
+        "body_lang": "en",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/vehicles/mg4-ev/",
+        "file": "vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "ar/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "dcb6a476817bc893f84ad8e4e7170705adf652d424f8c865906d9c94fe157dcf",
+      "status": "ALIAS_STUB_TO_ar/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: المدى والشحن ونطاق انطباق تقييم السلامة حسب السوق",
+        "body_lang": "ar",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/ar/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/ar/vehicles/mg4-ev/",
+        "file": "ar/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/ar/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/ar/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "de/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "669fcc8775ba2242d2a15aeb6e8fe911093b3e670a7b18c168dc92dd5bb958f1",
+      "status": "ALIAS_STUB_TO_de/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: Reichweite, Laden und Sicherheitswertung je Markt",
+        "body_lang": "de",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/de/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/de/vehicles/mg4-ev/",
+        "file": "de/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/de/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/de/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "es/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "6017089e380b6fec853df7745d5efd123aab13cc95167d25fddad7c7b32204e3",
+      "status": "ALIAS_STUB_TO_es/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: autonomía, recarga y aplicabilidad del rating por mercado",
+        "body_lang": "es",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/es/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/es/vehicles/mg4-ev/",
+        "file": "es/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/es/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/es/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "pt-br/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "8cf6297764d04789095da9c0b1305fc9e0c683af9c83e694e55ab262414403f9",
+      "status": "ALIAS_STUB_TO_pt-br/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: autonomia, recarga e aplicabilidade da classificação",
+        "body_lang": "pt-br",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/pt-br/vehicles/mg4-ev/",
+        "file": "pt-br/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "th/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "3084d31af85744ab85efdd749ed6a954c8755fdad194b1134466a2b1b36edabe",
+      "status": "ALIAS_STUB_TO_th/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: ระยะทาง การชาร์จ และขอบเขตการใช้ผลทดสอบความปลอดภัยแยกตามตลาด",
+        "body_lang": "th",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/th/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/th/vehicles/mg4-ev/",
+        "file": "th/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/th/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/th/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "vi/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "4d5be6660cdbd61abdb3fc7ea44912b84066d33889bac00d3ff38131228f2776",
+      "status": "ALIAS_STUB_TO_vi/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: phạm vi, sạc và mức áp dụng xếp hạng an toàn",
+        "body_lang": "vi",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/vi/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/vi/vehicles/mg4-ev/",
+        "file": "vi/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/vi/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/vi/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "zh/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "e5946c106ec0d0f93e23a5bd26272a6636836ceb917a0d14f4590548120d5061",
+      "status": "ALIAS_STUB_TO_zh/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV：分市场核对续航、充电与安全评级的适用范围",
+        "body_lang": "zh-cn",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/zh/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/zh/vehicles/mg4-ev/",
+        "file": "zh/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/zh/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/zh/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "fr/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "e1bfcdbabaa87a85b2c90f2dcfb54ad914cda2f635eb6082d8e9e8ef94a4e549",
+      "status": "ALIAS_STUB_TO_fr/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV : autonomie, recharge et applicabilité du classement",
+        "body_lang": "fr",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/fr/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/fr/vehicles/mg4-ev/",
+        "file": "fr/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/fr/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/fr/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "id/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "a062cfc251c3c5f72b9ac7310da056c40f3ceec0302cae3e8154df914ef7c479",
+      "status": "ALIAS_STUB_TO_id/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: jarak tempuh, pengisian, dan rating keselamatan per pasar",
+        "body_lang": "id",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/id/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/id/vehicles/mg4-ev/",
+        "file": "id/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/id/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/id/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "ja/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "80cf9f5817fc682285d3fd98f6bbd2b263718e77b122b87bd269cb041b878294",
+      "status": "ALIAS_STUB_TO_ja/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV：市場別に見る航続距離・充電・安全評価の適用範囲",
+        "body_lang": "ja",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/ja/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/ja/vehicles/mg4-ev/",
+        "file": "ja/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/ja/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/ja/vehicles/mg4-ev/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/mg-mg4-ev-global-search-2026.html",
+      "file": "ko/vehicles/mg-mg4-ev-global-search-2026.html",
+      "sha256": "8d82e4833240a0b2fa95cf74467e2c3fa77cea2e91f86aff58a5d407e8dc1e7f",
+      "status": "ALIAS_STUB_TO_ko/vehicles/mg4-ev/index.html",
+      "source": "legacy_html_alias_stub",
+      "binding": {
+        "bound_post_ids": [
+          "20"
+        ],
+        "h1": "MG4 EV: 시장별 주행거리·충전·안전 평가 적용 범위",
+        "body_lang": "ko",
+        "hops": [
+          {
+            "status": 301,
+            "location": "http://www.autobridgeexport.com/ko/vehicles/mg4-ev/"
+          }
+        ]
+      },
+      "final_target": {
+        "path": "/ko/vehicles/mg4-ev/",
+        "file": "ko/vehicles/mg4-ev/index.html",
+        "formal_url": "https://www.autobridgeexport.com/ko/vehicles/mg4-ev/"
+      },
+      "hops": [
+        {
+          "status": 301,
+          "location": "http://www.autobridgeexport.com/ko/vehicles/mg4-ev/"
+        }
+      ]
+    }
+  ],
+  "external_send_blocked": {
+    "form": 169,
+    "outbound-link": 0,
+    "restored_search_forms": 687
+  },
+  "indexable": false,
+  "sitemap_urls": 0,
+  "note": "Review-only static snapshot. Canonical and JSON-LD stay on the formal domain; hreflang is absent because no page is index-eligible; the preview sitemap is empty and robots.txt disallows crawling.",
+  "pages": [
+    {
+      "url": "https://www.autobridgeexport.com/about-us/",
+      "file": "about-us/index.html",
+      "sha256": "01d415f77aa3fe14a13f1626ff46f326abe5d65f93cb747518902425284565d7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ai-content-policy/",
+      "file": "ai-content-policy/index.html",
+      "sha256": "ad6c4e77a4272212532efc7a981cd5b95035355a37919af0bfcc2afe71fa89d3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/about-us/",
+      "file": "ar/about-us/index.html",
+      "sha256": "6634f26b55a16f7de1793a78948a0fc71c1c7981e8d6f8164e6ad7ffc099cfaa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/ai-content-policy/",
+      "file": "ar/ai-content-policy/index.html",
+      "sha256": "d06ee26eac98de1f5e2138fd52650f2fed4f3e02cbf025bc58e23eeeb3f4e4d2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/author/autobridge_admin/",
+      "file": "ar/author/autobridge_admin/index.html",
+      "sha256": "c9c6c7d8dbdb3df81ce7610f370f43adad7e853d226a1f3b1c32df610ef929a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/export-spec-trap/",
+      "file": "ar/buyer-guides/export-spec-trap/index.html",
+      "sha256": "bb63e4f6b418a3c1b11aed1ad492291cd9f5b3933da208fff62244148620ee22",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/import-documents-checklist/",
+      "file": "ar/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "bffff7cd8426a466ffb1fb254d87c7570f297bbb8a7323c0cf71334228fad680",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/",
+      "file": "ar/buyer-guides/index.html",
+      "sha256": "253be33afcfd7a93725bd35cba69c3080c0b231eb76011705a592f248960fb1e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "ar/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "cfa809a4b67f129acb1a6ad7e976c48a257e97194aa349211260c1c5875dbe13",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/buyer-guides/wltp-vs-cltc/",
+      "file": "ar/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "40d37f74d2dc74cdf8c430ef615d704f83071d90e12f923fb7636d2c0d670200",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/contact/",
+      "file": "ar/contact/index.html",
+      "sha256": "9d1ba27a6eddd353d14c3f4c79d78d3dc21904d9572928eeff141a98ef8fbf7a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/corrections-policy/",
+      "file": "ar/corrections-policy/index.html",
+      "sha256": "deb52769a1466e51cb8430f393559628c39393d72c7f490d543d3e0766021383",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/editorial-policy/",
+      "file": "ar/editorial-policy/index.html",
+      "sha256": "690e5f240d5de7cb39a23be54e55f1311d281342ba909c03b0d671c5cefb9fef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "ar/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "59fec106392b70190ed9528c76997f0657a7520ef58749b91f6cd0ad77bb80bb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "ar/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "38acc53aeded5ffb4200dd52e5cb158d3bd805b37ca4936d24c717566ec1e15c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/image-credits/",
+      "file": "ar/image-credits/index.html",
+      "sha256": "17b93b5f6fcf9bc5d5c422258d89d367156583e7777adda92d94ff8950f429ec",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/",
+      "file": "ar/index.html",
+      "sha256": "54eccafd1fcf2f532d7e9909cd48cbd2e783b868e09f12d5e5d99fd4a7b4d91a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/buyer-guides/buying-guides/",
+      "file": "ar/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "3560728d6e14402d84f9715e4ae12aa1ae5380c876c3421ac495971f102c9d0e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/buyer-guides/ev-guides/",
+      "file": "ar/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "b4b13d82f3efd30619dab66d5ce4d054d29c95e35e266ada4cf90620b2449a53",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/buyer-guides/import-export-guides/",
+      "file": "ar/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "902de4599c72006efed34b6d86ef45b698c34befa1070eed686244df06797e16",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/news/",
+      "file": "ar/news/category/news/index.html",
+      "sha256": "4d57c2617ea2269ad2f8fd9db65524c04438c97a33245923d85f0fc7075f0c0d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/vehicles/electric-vehicles/",
+      "file": "ar/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "9044a9c91bbec0bef807125ab961a19bab6fb92e05040d9b3c299df10fa0f5af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/category/vehicles/hybrid-phev/",
+      "file": "ar/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "529af3f6ab8e4378bcafd24599a71ea144466992dc8aaee5486e82b4e365c327",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "ar/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "109a05c2b53ac615d6c8e65a88fe927fe94d77f1747343c717235b37cd03bf49",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/",
+      "file": "ar/news/index.html",
+      "sha256": "e10f9c01313cfe92b07a27ae2896d2bf0ea43628ac265f154e3847b6cb369468",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/byd/",
+      "file": "ar/news/tag/byd/index.html",
+      "sha256": "88521c9626001e1705381faffbd1ca9cb06571774ad7bc759e8405a1c44bc7f4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/chery/",
+      "file": "ar/news/tag/chery/index.html",
+      "sha256": "db633ee2878ea10eac1e5f7a652cab269dc7bea2fd5f165c85775c6244e42a38",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/cltc/",
+      "file": "ar/news/tag/cltc/index.html",
+      "sha256": "d28103cf8ae2c839e61d263f3926e5354a604e1681c17ba5925ae1feb5240637",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/customs/",
+      "file": "ar/news/tag/customs/index.html",
+      "sha256": "1119523ef78f4177e56ed73ae1a83fe2efc3da7b8f8ca1eef72db00e3d37deea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/dolphin/",
+      "file": "ar/news/tag/dolphin/index.html",
+      "sha256": "b8893f1f90dd049a5f0c52ccd8300cd28de2a08b2656456443c35d68daf72ac8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/electric-vehicle/",
+      "file": "ar/news/tag/electric-vehicle/index.html",
+      "sha256": "724ddf62ad104db3e1e5f77e5bf8bd1a6ec85dd79da0e6052e5db2be768d7c89",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/europe/",
+      "file": "ar/news/tag/europe/index.html",
+      "sha256": "066193128ea4678d27ce19f92919fba58facd2eb3033c24c664fedeaaf6f757b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/ev-buying/",
+      "file": "ar/news/tag/ev-buying/index.html",
+      "sha256": "ae2f759ba85c36d6484f2bc82c9fac058e65b56548ecfcf93bd7dfdc067c4210",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/export-spec/",
+      "file": "ar/news/tag/export-spec/index.html",
+      "sha256": "3ec284ad2e1d1be0cd13337ad9b1224d5b679c9636605065543cab3d2620a750",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/family-suv/",
+      "file": "ar/news/tag/family-suv/index.html",
+      "sha256": "09babebc5133cf7bfa1f8b2a1225f499635a2e63134d1d35177ae2d895f3ea6e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/global-market/",
+      "file": "ar/news/tag/global-market/index.html",
+      "sha256": "8800eebaa5b059e2fdb7f413d245883c1e17bac0ecb938cb36c556f40b4a4060",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/homologation/",
+      "file": "ar/news/tag/homologation/index.html",
+      "sha256": "cb9aa1550b274c22c35ef7ae155d8751f1b981490480ec116701f30a53cfaa8e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/import/",
+      "file": "ar/news/tag/import/index.html",
+      "sha256": "071761dae7db41e79c0666510aa0e7791856c67d58356ad3abf4c633234ad889",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/market-scope/",
+      "file": "ar/news/tag/market-scope/index.html",
+      "sha256": "86227648aef9465a6fba2aea83161bda5e23f7fdc0ad68117a805aea86a06484",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/market-specific/",
+      "file": "ar/news/tag/market-specific/index.html",
+      "sha256": "5c250221f76729a41a3ed68d609dae299ad10e80add19b21c3c8bcdddd116b7a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/mg/",
+      "file": "ar/news/tag/mg/index.html",
+      "sha256": "4a200742f61807e87bf719d2ba52a99b4d5eab44a6875f025534133b1cc6a401",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/mg4/",
+      "file": "ar/news/tag/mg4/index.html",
+      "sha256": "50afbb3da9b40e67dd461d458bce2bd771c09b35b945d83b210bcbf6386abaa9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/phev/",
+      "file": "ar/news/tag/phev/index.html",
+      "sha256": "4a44f7793ceb67b40605851ba36a8604273e400c603e32073bf3ad8e4e9d92d6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/range/",
+      "file": "ar/news/tag/range/index.html",
+      "sha256": "f9636122422bf2cf3eff1931fe003b7c6bf6e8cf4431b530d3c170af21ad5d37",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/test-cycle/",
+      "file": "ar/news/tag/test-cycle/index.html",
+      "sha256": "9a48f2f7ba9969faf5eda596af3a1e9b57ee6efdd9bf8388a698ca3d382ed5f1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/tiggo-8-pro/",
+      "file": "ar/news/tag/tiggo-8-pro/index.html",
+      "sha256": "b54f1e41291c4fc7e09ee265f724690127db3c33f87e3408f7bc8f4e4dd296e6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/uk/",
+      "file": "ar/news/tag/uk/index.html",
+      "sha256": "5bcc1ace78364f745faaa9c04bf0dab6f187c8aac5af390b8805b2b1f2e62f51",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/us/",
+      "file": "ar/news/tag/us/index.html",
+      "sha256": "4bf2860e6b5ad55a398a36a2f2a93f54726b8f513e1556e70c985729b0982593",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/news/tag/wltp/",
+      "file": "ar/news/tag/wltp/index.html",
+      "sha256": "387542d4337c042c7e454b501f32bbaf448000058071d442e8930db59df7dd5b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/privacy-policy/",
+      "file": "ar/privacy-policy/index.html",
+      "sha256": "fe7108508ae307ae8bea71582cc41e9e4d55abc3e53c61db9cdfe5df9b08f77f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/sources-methodology/",
+      "file": "ar/sources-methodology/index.html",
+      "sha256": "f9859d4c4930d2714800787ae1570e2a2b7069d388624a98252d47be8b0f24d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/terms-of-use/",
+      "file": "ar/terms-of-use/index.html",
+      "sha256": "0380294668231970ad129873cdc45f1e08db6f57c4e92fcec149de2f2faa0109",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin/",
+      "file": "ar/vehicles/byd-dolphin/index.html",
+      "sha256": "a8d832c974b83a4b1fa3fb5499777f628446ccf13c7155b6cd70e064d55d9fe2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "ar/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "c1916e49df203886559236ecce29c83e340b2bcd9a7bc34b10e187d3ead946d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "9545f3b7bb7c1df592fb0061bee6830e78c8cdf641f2ffc23f8221f25080fec1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "ar/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "2595e6156b0904a8ead7cf201021a5a0c7f952e72c533f8bb64c8bf682e779da",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/",
+      "file": "ar/vehicles/index.html",
+      "sha256": "98de0839cc463da52528b73262d75399ff81d76dd038d7583b10954103018b36",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/mg4-ev/",
+      "file": "ar/vehicles/mg4-ev/index.html",
+      "sha256": "6c84833ae30555bfc3fc02fc45cc8511539e8cdf7147ae122051410548a2423e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ar/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "ar/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "6e341769c8b39abf041599a4a303a2d7876a9ef64c0610fa85735f181d56c8ea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/author/autobridge_admin/",
+      "file": "author/autobridge_admin/index.html",
+      "sha256": "42521bf90f0a1eff6186228ee2ba51fe17ab39f9899c68536a18f54161ad7500",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/export-spec-trap/",
+      "file": "buyer-guides/export-spec-trap/index.html",
+      "sha256": "d8f25879c3aa97020f3f4d4a801bb5bf5acbd09c8d6a4b095c3fa5417899885b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/import-documents-checklist/",
+      "file": "buyer-guides/import-documents-checklist/index.html",
+      "sha256": "5c475ed522ed374e5d1ec85e6209dda19a248194b63a2fc74d87d6ee99b0d4e0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/",
+      "file": "buyer-guides/index.html",
+      "sha256": "6689b932350745873c573f8b504044249b3c69094355cc51cc98d46f1449beff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "54387d0df68abceddc0cf35eba0511eed130592617358ff2765ef4c0294308e6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/buyer-guides/wltp-vs-cltc/",
+      "file": "buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "fd0346934e97f1315fcfd12da448b3e751772c9ece174ff8e530215dfda295d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/contact/",
+      "file": "contact/index.html",
+      "sha256": "36b1a29e0248cdad8791a704824b3ac53277d43ba27ee5e194fa525ebd5b663c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/corrections-policy/",
+      "file": "corrections-policy/index.html",
+      "sha256": "ee97e9fe4c9823d3691ece27e4de7b2cb189fb98541d1515b2a8c1952f5aa1da",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/about-us/",
+      "file": "de/about-us/index.html",
+      "sha256": "682f61b7845e538f97aa892cd481dbd2570302f97daa5fbb89d7c216e6b4650f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/ai-content-policy/",
+      "file": "de/ai-content-policy/index.html",
+      "sha256": "dd99296b1945c98e33a906f9bc14f0d5d8ff50fa3b1a7a937d5add76741dc9ad",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/author/autobridge_admin/",
+      "file": "de/author/autobridge_admin/index.html",
+      "sha256": "d52960e1fcda04751b375400a7f700069d62e214eee1b03cc36861504b896e4f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/export-spec-trap/",
+      "file": "de/buyer-guides/export-spec-trap/index.html",
+      "sha256": "007e8eb5438c9f374a99b1200a55769156ca654c1cc162db87bf13362d930530",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/import-documents-checklist/",
+      "file": "de/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "83fac6c0850005dcb017ac05ef2fdbbf74078545dbea55589e96f3b0007579f0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/",
+      "file": "de/buyer-guides/index.html",
+      "sha256": "aef997e33526e155f99bc8b2cbd3e7956b5d25cd386eddd74e39300767259a71",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "de/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "79868b332201461daf9aa385f6db114dd791a4c981fa5814488597a240f53738",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/buyer-guides/wltp-vs-cltc/",
+      "file": "de/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "25da64b82e3c98a3429df510b6ba05becb6205cc712ba4400eb33eda0292c63a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/contact/",
+      "file": "de/contact/index.html",
+      "sha256": "f96936665b1a86246265b9380e4ce11fa27b451ae64a53e3d8d50eeb79935e95",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/corrections-policy/",
+      "file": "de/corrections-policy/index.html",
+      "sha256": "d2c5f7eaf0a395ae5972eba4b58eb65c849b9480566f969c5ffdfb99043173f2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/editorial-policy/",
+      "file": "de/editorial-policy/index.html",
+      "sha256": "f20ac08ec56285becbb543e2deed4dbeddaea6b8860c589768f4b5ebd08501b9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "de/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "815ff90dd1bfc47b9c5d36ec8a38e038ca013e3b5a32a4ba185ee9546024ae80",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "de/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "c0c909d78cb38fe53e62030a19a4fc4048513d16d5e58c9416c7ee8a3ecde6d6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/image-credits/",
+      "file": "de/image-credits/index.html",
+      "sha256": "2a4893f0446b4105986d019d9187cbf1a54eb7fddc77736af970233b800442d2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/",
+      "file": "de/index.html",
+      "sha256": "88f67efe29eaeb50ae135e31426955bd37b6e04be011a5332c7057916d2afdba",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/buyer-guides/buying-guides/",
+      "file": "de/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "1f02870d5f26a1dd276dea5c67e32ab94ef5ebb312ec490c51ef6063c456e203",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/buyer-guides/ev-guides/",
+      "file": "de/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "2984c5ed71aaeaf11fea7cd6fbadda0f044b4eb1e93ddc0ce9a379da528310ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/buyer-guides/import-export-guides/",
+      "file": "de/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "2a06283a890fdf7a93734668811b1a3b7081c8724754ca43283f97aadd67e586",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/news/",
+      "file": "de/news/category/news/index.html",
+      "sha256": "cd9380e033d78d2882108c1f739fd359f3c54a7396013efd56d075d7277c06e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/vehicles/electric-vehicles/",
+      "file": "de/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "16ea9dc4d8dda757c4d39e0698f2202030190d50d0e6ba11c91709497b2a3c8a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/category/vehicles/hybrid-phev/",
+      "file": "de/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "758f709860ae5e7c2d916fa2185103a5f442ede3d8e3f041ca2532cef8b7e787",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "de/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "4f081649059a714adbbb45f20b719069820a8807f4c3c091f6f4168e404fa5ae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/",
+      "file": "de/news/index.html",
+      "sha256": "b9ca04c6f34425b0432c90049ca8127ffc9284ac0ea6175d12bc9f834d3844c5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/byd/",
+      "file": "de/news/tag/byd/index.html",
+      "sha256": "dda9cdd055ca29d977be9631657ac777c504a45d661a79c88f1d6f72c940269f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/chery/",
+      "file": "de/news/tag/chery/index.html",
+      "sha256": "b353b1222dbb9d1d659fdd2e2fa97582db65ae7cfa1fa28f9af45e0f023d95c7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/cltc/",
+      "file": "de/news/tag/cltc/index.html",
+      "sha256": "4f61b0176fe6896dbe9546c4a48b6bd92a301fc1ec6e22f409ee0cae72f65f08",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/customs/",
+      "file": "de/news/tag/customs/index.html",
+      "sha256": "0e4a326bda59ce7a6bbf9514e3493463ba56b5eef3a940b4db00682347851330",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/dolphin/",
+      "file": "de/news/tag/dolphin/index.html",
+      "sha256": "7776c1b6ad736f5b43ed897aa7aa4a25296b524253c33c1ead0e4b439b8c0abb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/electric-vehicle/",
+      "file": "de/news/tag/electric-vehicle/index.html",
+      "sha256": "1ded0959974f45147575b365e4d7862515da9ec4eb35e8c08ff8bbf25cd0da7c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/europe/",
+      "file": "de/news/tag/europe/index.html",
+      "sha256": "5e8707e6cf94abc055d60c09c16d201e321db99fa0ec8f87363fab5b7dec6ff4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/ev-buying/",
+      "file": "de/news/tag/ev-buying/index.html",
+      "sha256": "dcfeaa5e6b7aa77f71955a9e39180ca427dff90db20a57c34557abfb39837d3b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/export-spec/",
+      "file": "de/news/tag/export-spec/index.html",
+      "sha256": "ccfc9dcb5a2d5ca49340ffdc577928d2f465d3b8a3214ac9a22d3c73e24c9f3c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/family-suv/",
+      "file": "de/news/tag/family-suv/index.html",
+      "sha256": "60b24cdf596fbe62618d290fb22c7fada81be90bfb6ca0272571d4f39f1f1762",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/global-market/",
+      "file": "de/news/tag/global-market/index.html",
+      "sha256": "42dfb38c04d0d320a255fe867e4bc3e93dfaccd1897691a034196a29fe83c19d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/homologation/",
+      "file": "de/news/tag/homologation/index.html",
+      "sha256": "45442913db0d44d1e739ee19833abcd588f45f97cecaae1cdea53eecfe083db7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/import/",
+      "file": "de/news/tag/import/index.html",
+      "sha256": "3ff4a6154ff08fa3868afe3c5fb94748abac350d5e4ba58220c30d625d45f071",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/market-scope/",
+      "file": "de/news/tag/market-scope/index.html",
+      "sha256": "81443cc2b8baee7b279207dee91697f49dff17a7ba5abd261e42dcb602d4b3cf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/market-specific/",
+      "file": "de/news/tag/market-specific/index.html",
+      "sha256": "1a3dbed55bf913fb8c5bfd4b0992eb43bd7afbc05a8900fc4ce0e959342fa7ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/mg/",
+      "file": "de/news/tag/mg/index.html",
+      "sha256": "7cd9a57905e1fdc7826ed0457554407acaa9db6c9796376823d82a91eecfc766",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/mg4/",
+      "file": "de/news/tag/mg4/index.html",
+      "sha256": "13f0f5056acdf22bedf8bd21579034d7da8b4c162377c0e74206893130d463d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/phev/",
+      "file": "de/news/tag/phev/index.html",
+      "sha256": "a78d3b6c6fd5d8201a84a04ecfc6632c6e8ef00adaa5688f2f9c0d5232ffb411",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/range/",
+      "file": "de/news/tag/range/index.html",
+      "sha256": "33b349a7854555a6777c08bc476a0b9a0d69ecb93b71805cd5007f5e8a399c54",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/test-cycle/",
+      "file": "de/news/tag/test-cycle/index.html",
+      "sha256": "427536e6b9db2a317b6317c7320049ac2470f50acacc455eed8b541cf9370cd9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/tiggo-8-pro/",
+      "file": "de/news/tag/tiggo-8-pro/index.html",
+      "sha256": "b42280e6fca3976daafc09bd6163d9a6c5eed56225071d8107030c5835d053db",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/uk/",
+      "file": "de/news/tag/uk/index.html",
+      "sha256": "e743b55ce46975c0e155eb7c1185e5aeebda00099f446fb1e856475842162b38",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/us/",
+      "file": "de/news/tag/us/index.html",
+      "sha256": "e63c985d962e57b8b984177f2cee30b4cabb024f7359f48359d5c80e2243902e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/news/tag/wltp/",
+      "file": "de/news/tag/wltp/index.html",
+      "sha256": "7e8ca15422b716aecd26bfce9270d323d1d45a9d452cfaaa2b4cddcd41dd57d8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/privacy-policy/",
+      "file": "de/privacy-policy/index.html",
+      "sha256": "a8a6f2538a1fb460043fff1715071c703af7afa537949e7d68a0fede83d3bf9d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/sources-methodology/",
+      "file": "de/sources-methodology/index.html",
+      "sha256": "73baf9178299d4dfba62dfd5f0854a0e9b6a4aa46494519a4821a424f48255a1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/terms-of-use/",
+      "file": "de/terms-of-use/index.html",
+      "sha256": "6c2e1297e7eb56eb8cd40cfbd0ed6424eb6e4916e52e61cafb28e6dcfb2de1a7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin/",
+      "file": "de/vehicles/byd-dolphin/index.html",
+      "sha256": "9d6baa6ea45ab8853c48a573d4bab14f49b38dabfaff16d09a17d4863949486b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "de/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "d10edb451c74c368984b924dd6742e53631e47527be7465d96a7d32f67d13da4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "93da3ee579f9589fdc20b68490f7583b756576dc1664d58af8968c2c077d65f1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "de/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "5012aaf0353b81a70ab97adf657e94cc9677239b46234ae1ef3168829863b8f5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/",
+      "file": "de/vehicles/index.html",
+      "sha256": "709a3af3cd34eccca47e5886e09a8b22a5ee0c82cba35d0bda0938e1e018f81f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/mg4-ev/",
+      "file": "de/vehicles/mg4-ev/index.html",
+      "sha256": "d5e671fc1ea69a0ca77a53c5ff224f34e711073cbece2b075edc3ca8094fadeb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/de/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "de/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "10e9a6f081873dbd65a40486070dc73684d0a4ccf431fa1deef7ec450958ac68",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/editorial-policy/",
+      "file": "editorial-policy/index.html",
+      "sha256": "067104d25d6387500f6fc6ce958817b0f7850cc0b7b74d5eb5ebaae384cb4fc2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/about-us/",
+      "file": "es/about-us/index.html",
+      "sha256": "92043c0068716f83e425a1b307637d42f8421386334d24cfc2eaf827a5d9b29f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/ai-content-policy/",
+      "file": "es/ai-content-policy/index.html",
+      "sha256": "8c96a5cce56122d3c7369d90500496017aaec133e6da8e83718e4a6055c04c76",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/author/autobridge_admin/",
+      "file": "es/author/autobridge_admin/index.html",
+      "sha256": "2670e5af10b106146dfdb087190a9a28bf66eb8ce9fdf863ab0c036a116066e4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/export-spec-trap/",
+      "file": "es/buyer-guides/export-spec-trap/index.html",
+      "sha256": "0b2fd8b184a01f4819425179a9ccc3ec5ce6913c08f50d90cbedf4a28bf093cb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/import-documents-checklist/",
+      "file": "es/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "8fcefbc1d40888b5f9cf1f07f6a256e6a3754b16411a21cc844a0e07871e6166",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/",
+      "file": "es/buyer-guides/index.html",
+      "sha256": "bf777818b10e256c6d99750626121d6cd5e7ae0f17f0f368a67672718550253a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "es/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "d5ec3d81e69fdebb8112fce0408e5e5083b9268d29ffd2b5326841f0d2f808f4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/buyer-guides/wltp-vs-cltc/",
+      "file": "es/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "6616fdf3b3e5ff356d0416d6e830654bba36ae6daef657424df94e5afc616f13",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/contact/",
+      "file": "es/contact/index.html",
+      "sha256": "c9820aa0bd3240a1bac11a7fedae0339349092c0b84c896efc91fd10dfd7e5bc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/corrections-policy/",
+      "file": "es/corrections-policy/index.html",
+      "sha256": "4a3c52a396661b59891e557e0c3e8a0b4114d0207f5eb3dc3d70340294087b15",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/editorial-policy/",
+      "file": "es/editorial-policy/index.html",
+      "sha256": "45c075efa449e3e215a9a204e14098f6e09358bf7de6318b2b5a01a02b9d169c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "es/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "e37c6817d191b7f7440cfe16b981dd89f2d0b0a03f45ecd48d1ca77988e97119",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "es/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "ad0c6050b90230459b18460ab436457f9889de145214427359d539c8d02fe4ae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/image-credits/",
+      "file": "es/image-credits/index.html",
+      "sha256": "cf723272c6987994569c96db3cfe95539e191f4d0d58fa5c1ffcb7a0cab77343",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/",
+      "file": "es/index.html",
+      "sha256": "d9df471f63a607de788cda01b97aca26dd08b5a33541c90470bb131b88dc360e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/buyer-guides/buying-guides/",
+      "file": "es/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "df3a7cc56f443a481242b87e101736c1ef95fbe12851f847c3697489b5342a0a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/buyer-guides/ev-guides/",
+      "file": "es/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "fd91c91410e4ed01c4b6982b3f4ef71979bb35186cf4a535ac5797c1619064a1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/buyer-guides/import-export-guides/",
+      "file": "es/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "b0a1e0215fb51d91a01ae4d075970c8ce70ba24d9d4fa8ab79eca9c35aa0fa96",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/news/",
+      "file": "es/news/category/news/index.html",
+      "sha256": "a8edf3ba88ed287f6cca9cc98b707bb0447bc2b909cd5627f4e9cdfeb842c2e7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/vehicles/electric-vehicles/",
+      "file": "es/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "b8ebe7a3bfc587553b3abdabbd505266223157c1002972208b9a0f1dc0a477b7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/category/vehicles/hybrid-phev/",
+      "file": "es/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "36f322101a85e32ef67c569a383e60732021b560273abdd44b13a60e5da9d4ce",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "es/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "35a979552ba40a757af2e57963545d0c53cc3f4a0f673ab9cc39092395546977",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/",
+      "file": "es/news/index.html",
+      "sha256": "6cb081869e5e9a37e547ee4b16eceebd619da1125dc0a78a6f0846975e2fac42",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/byd/",
+      "file": "es/news/tag/byd/index.html",
+      "sha256": "1fa7105d419f223408f64c17079e02b04c2f7e915de224b5ed243efa837b255c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/chery/",
+      "file": "es/news/tag/chery/index.html",
+      "sha256": "de993594297a2581af6de7c160736f64c8295fc01cf190aaf7c55d3dac30f14f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/cltc/",
+      "file": "es/news/tag/cltc/index.html",
+      "sha256": "16cd955c08792463b34bc0dd485f374cd90dc9e47aa189576c1aa8dc0fdbc295",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/customs/",
+      "file": "es/news/tag/customs/index.html",
+      "sha256": "d7377d0d62ec8915422d17d422407c048cad61dcc50bbbba42eb6f09f063cabd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/dolphin/",
+      "file": "es/news/tag/dolphin/index.html",
+      "sha256": "c3d1fed3e2e5b3810569beaa396b8f4bed147a69aa7682fd819e51377880e64c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/electric-vehicle/",
+      "file": "es/news/tag/electric-vehicle/index.html",
+      "sha256": "4effba694f03e22c6cbd37bfeda017350faa141e32ebc20bd3d356e0f49f7dde",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/europe/",
+      "file": "es/news/tag/europe/index.html",
+      "sha256": "a5e937d53315b733b906d1469d2d672f9725bd6f3939c9afa4c73b5603928709",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/ev-buying/",
+      "file": "es/news/tag/ev-buying/index.html",
+      "sha256": "80ece5404e16d07f57e6b15e761d8ffad4e2e369eec05acc5f54a8bbe0943d0c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/export-spec/",
+      "file": "es/news/tag/export-spec/index.html",
+      "sha256": "2e8f43b6bc17320e2e7cb3dfcfaea0bdd46e135c25ce2ba7431ca803e36c80a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/family-suv/",
+      "file": "es/news/tag/family-suv/index.html",
+      "sha256": "3cd7d764956a602465aa9a2cdb4af5b4c258f812b432a11c82a3327027cfc143",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/global-market/",
+      "file": "es/news/tag/global-market/index.html",
+      "sha256": "955c1c47bb26712dd61eaad6bab804e0bdc8d4d8d58c2d87236c81d8b9c86b08",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/homologation/",
+      "file": "es/news/tag/homologation/index.html",
+      "sha256": "23c7fabfef2180c424280bcccbcefde4e2621a15e6a894bc9f524661af5dd1e8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/import/",
+      "file": "es/news/tag/import/index.html",
+      "sha256": "c58174c96d17788da09c3f88799d22120c8d3144538ce4443b0154a85030f205",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/market-scope/",
+      "file": "es/news/tag/market-scope/index.html",
+      "sha256": "5d9953c60bac18c3818eed56ccf3e05edd1b37f21ec266c6c51337e697eb00d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/market-specific/",
+      "file": "es/news/tag/market-specific/index.html",
+      "sha256": "8ece706047e357fb8ac5961ca04f5fa3d1ca2a60b840acd10bf701529f1f9f95",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/mg/",
+      "file": "es/news/tag/mg/index.html",
+      "sha256": "e6958cf151eda3f55f715be04a6635ceba181ad9ad3c1251c8f3259b141024b6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/mg4/",
+      "file": "es/news/tag/mg4/index.html",
+      "sha256": "bf6d6b9c8de43e24e76696004dce9f94d6dc63bf64f6a353dfbb8634615501ea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/phev/",
+      "file": "es/news/tag/phev/index.html",
+      "sha256": "19eb3d19637a5a418060d2d5806a8ed2ce015972db84d72aa2b5c59cb383fb0f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/range/",
+      "file": "es/news/tag/range/index.html",
+      "sha256": "59d43e7765c70ca8641b09c0f5ea376fd658a0e4778798f87ed3576e681e953c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/test-cycle/",
+      "file": "es/news/tag/test-cycle/index.html",
+      "sha256": "a9e356e7e7644c5e6b99e61d5d43765efc3a92200073dadf51b6567e2735bdb5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/tiggo-8-pro/",
+      "file": "es/news/tag/tiggo-8-pro/index.html",
+      "sha256": "ec0a3b3336e48ce71be9fb50b1b7f5414f660584415a9aab6285d3a4110ea9d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/uk/",
+      "file": "es/news/tag/uk/index.html",
+      "sha256": "7f026a593bb0dd8610ee16ea1f98f3076445b8f08a51fd094584bab69b846964",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/us/",
+      "file": "es/news/tag/us/index.html",
+      "sha256": "df5f90b8772e08039438dab083ce4ec15306b8fa5b537ae7050e0205b2fd29a5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/news/tag/wltp/",
+      "file": "es/news/tag/wltp/index.html",
+      "sha256": "3b9cbe92f57224a84eecaf7ac088bd2cbce0affe337c3b50a317518ae1a0945f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/privacy-policy/",
+      "file": "es/privacy-policy/index.html",
+      "sha256": "e529b32819d54fe8af26d7331430aa194a21e79c9f40caffd41d99cacd665f79",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/sources-methodology/",
+      "file": "es/sources-methodology/index.html",
+      "sha256": "1a8a744c89ef15681d17619aff8be24047208df5932cb7fc73f5c0a00cc75442",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/terms-of-use/",
+      "file": "es/terms-of-use/index.html",
+      "sha256": "8e0aa646793f45665f81f58cb64cd4f4bbb59ca793a604e72f340eaaa41149d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin/",
+      "file": "es/vehicles/byd-dolphin/index.html",
+      "sha256": "454d6dc89b9c82ca1022140bdd6632c535e6b07e576f98568d4a1dfa2a63d806",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "es/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "1acf19b43cc9d04f4abfc3a5645917f574a4838d8184cf4ebbe1fa1e3d1619f0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "8fe1ef17195664c001a9b0f2c9d4d79bd9bd08570e103998aa339570b785d09a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "es/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "349b68673c412faace619256a979020b400d224448826d852ca44a6519d09a15",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/",
+      "file": "es/vehicles/index.html",
+      "sha256": "8510a01253b6b52d5af079d1ff14427e6457239ec7093683c0c762246e54f836",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/mg4-ev/",
+      "file": "es/vehicles/mg4-ev/index.html",
+      "sha256": "fb7bc684ad9dbb0106fe470b5c431f9711a574de0d6c83e1cb03dfc0ae9bfd10",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/es/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "es/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "e1a7a6cf7122994fcd3b310edcac19e0e5b43c8ee8d9d86774eca351d987e1c5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/about-us/",
+      "file": "fr/about-us/index.html",
+      "sha256": "801939337975e3099a676a6005cce5aafe9492088968d67de16625f6a412fdba",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/ai-content-policy/",
+      "file": "fr/ai-content-policy/index.html",
+      "sha256": "ea6e91c04ff99de55635172abf171e4092c2db59640cde0393def4a777a9134f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/author/autobridge_admin/",
+      "file": "fr/author/autobridge_admin/index.html",
+      "sha256": "b33a50bb1c6bdc4e5eb640dfa516011e5d5a920e5606e85824b61e9b922092cf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/export-spec-trap/",
+      "file": "fr/buyer-guides/export-spec-trap/index.html",
+      "sha256": "b1ae19159a7e80e93f7b6a3273cab85507440fd2b272d6a3959b31724868d0d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/import-documents-checklist/",
+      "file": "fr/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "52701b041d132170e382b26514d1227974df173947a1380937b8a96f46e1fc3a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/",
+      "file": "fr/buyer-guides/index.html",
+      "sha256": "a94adbb0bd437e4722b3f989c5ead3844cf997f4068ffdea7c539ed33c5f8d0f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "fr/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "5f008b719ae2dd0ff9b908f907fd9c7eb2e7c8e45f2bede5060e02671630f926",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/buyer-guides/wltp-vs-cltc/",
+      "file": "fr/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "2c51b8d0c40d394add0a89fcfad9f5747d7b49742225bddc726a8a6d4c56f4f1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/contact/",
+      "file": "fr/contact/index.html",
+      "sha256": "695c5fbe2f4a7d745d0be30c085874028ba42e891f276cf60d9a3d52f262d26f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/corrections-policy/",
+      "file": "fr/corrections-policy/index.html",
+      "sha256": "a942b4f2d48209cca8875eb063b25f42b0b79755df8de125a1cbf42241c9b83d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/editorial-policy/",
+      "file": "fr/editorial-policy/index.html",
+      "sha256": "89243344d8777723562756a857691ca8cf158ba912a2d1063e91852a264425e6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "fr/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "4d8f867f4418293878be6e73adaf1e5e258ba1181591e4623d42e7c69c789cc2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "fr/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "f2c6213285c97cc0b25c5019594906e720bc43269728eec5a398ce50a94c4df1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/image-credits/",
+      "file": "fr/image-credits/index.html",
+      "sha256": "33c1b051e1a1be8a6e9d9ed40625f7c3ffcb7defe0eaba23a765a5b5f15bde4a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/",
+      "file": "fr/index.html",
+      "sha256": "ae879d37380b9e466ca132a7270650b46094d13d904e0f5f42153449a0518710",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/buyer-guides/buying-guides/",
+      "file": "fr/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "0f322af8b54d266785104cc823f2549573460b000b542c20b6c845f723aee93c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/buyer-guides/ev-guides/",
+      "file": "fr/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "79374933bc3f9d75c3f0bb4c5b8b59fd3e1a26b0f3f0e9d39cb4fb35ddd1f3e8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/buyer-guides/import-export-guides/",
+      "file": "fr/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "25cf716f1d95d8370f1accd4725902818e38ef4315e550fecb20a290e209a624",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/news/",
+      "file": "fr/news/category/news/index.html",
+      "sha256": "fd976b8dcb957ef039962703c5dd107a4d0bb86dd2c7b5bf3bef9ed8bcd37535",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/vehicles/electric-vehicles/",
+      "file": "fr/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "234400698fd75e4d769fe1714dc0fa124bc8e266b57aa44669ef47a8e1d95b63",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/category/vehicles/hybrid-phev/",
+      "file": "fr/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "89d98e0e1131f905db65177f7ec42a926bcc40ccd09d3ba13bf8f5d183360558",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "fr/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "8c91a6455ac60120711b4e83e7044e3593d22782b61eff8a7c5b823fbefd8f1f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/",
+      "file": "fr/news/index.html",
+      "sha256": "3e510cd3ab3b6a3b40a2bf7436388c3d338d2ad85ea7dfc1b44b7fe32bc202f0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/byd/",
+      "file": "fr/news/tag/byd/index.html",
+      "sha256": "72bd0ca539f6abc7b4d1c9bbc38b122b41fec8b64d72c8b4a07443f682e62a6e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/chery/",
+      "file": "fr/news/tag/chery/index.html",
+      "sha256": "04b863901e80cf07ceb789f80d0ce8f828b4c3350180637295188056e959554c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/cltc/",
+      "file": "fr/news/tag/cltc/index.html",
+      "sha256": "0fab022a416f80b19c93d67fcfb94aeddd91611293d3eb46e70c27f45b85ac70",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/customs/",
+      "file": "fr/news/tag/customs/index.html",
+      "sha256": "8ea94bcfd0ce659c6d469e19865fd1788a481ffd4374de1bf518647f6f202fc3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/dolphin/",
+      "file": "fr/news/tag/dolphin/index.html",
+      "sha256": "85985d5a2bf1d88075a56b11c2866643b44ad9ccc2cdde21823e2107f65a5fcf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/electric-vehicle/",
+      "file": "fr/news/tag/electric-vehicle/index.html",
+      "sha256": "2da9f80c9f5fe68e99179b1b29227bf9f67fc0a1e58ba0fc5993d6132ae347a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/europe/",
+      "file": "fr/news/tag/europe/index.html",
+      "sha256": "bae3a627aadfcd140bb6c40f67ea1c40daac1ab471c7e2107b32910c9f03ab30",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/ev-buying/",
+      "file": "fr/news/tag/ev-buying/index.html",
+      "sha256": "bb28a8080d1af81509ecc00615540aa3a54739309a530c361a1f15aabd39836d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/export-spec/",
+      "file": "fr/news/tag/export-spec/index.html",
+      "sha256": "494ef777bcc1cce4e7de5806077a95a7e840036dc2c960cac889ad8628f8908e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/family-suv/",
+      "file": "fr/news/tag/family-suv/index.html",
+      "sha256": "1a53f156c52ee75e297a23924e504640c82f7ad4513ee0d994fed6e89d7a176e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/global-market/",
+      "file": "fr/news/tag/global-market/index.html",
+      "sha256": "19c4b934202b41906a794b9507e950116eb026567369d5ae094db43a75f1f619",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/homologation/",
+      "file": "fr/news/tag/homologation/index.html",
+      "sha256": "30759f6c445f4416d25e0dc23ed53cd515bc298d92e5f507d9a9c5593c24e01c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/import/",
+      "file": "fr/news/tag/import/index.html",
+      "sha256": "adb8e8e7ff3d149713e843412f35b6268a720963279cf587ef54aa7c98381f45",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/market-scope/",
+      "file": "fr/news/tag/market-scope/index.html",
+      "sha256": "f6863be946ac7b6e7a32388ad2a23db4cd3d4f3a6dda2af68cd4215a9a026bd7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/market-specific/",
+      "file": "fr/news/tag/market-specific/index.html",
+      "sha256": "736a590e777c21bbbe78e7f3b167ffddbf5da64ca3bb45234a9963b6584f5596",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/mg/",
+      "file": "fr/news/tag/mg/index.html",
+      "sha256": "1244585f3819877ad79e4864cbfba7d027ec5265e9d54e38e879798141d2610d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/mg4/",
+      "file": "fr/news/tag/mg4/index.html",
+      "sha256": "7aa7e95304ba656629f01c84a0d84056d7fe9756943c9d1f3b1a24ebfb0f3d9e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/phev/",
+      "file": "fr/news/tag/phev/index.html",
+      "sha256": "ab9571ddcd3f2f811fb2abcc9e58b95d04f5f60147552c9374649bd02af18f36",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/range/",
+      "file": "fr/news/tag/range/index.html",
+      "sha256": "7a7661e157af9d09e5e89bd46eb620831aa79c5680ae17e898de3287df98327f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/test-cycle/",
+      "file": "fr/news/tag/test-cycle/index.html",
+      "sha256": "88227e49a1e7ef5c2113e78ac61ac052d34377a582b975b73f2b54eca59a0ae5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/tiggo-8-pro/",
+      "file": "fr/news/tag/tiggo-8-pro/index.html",
+      "sha256": "212e7aea1d0319495430101a349ac5c958bdb2a96aa690dc94b302880e5634a1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/uk/",
+      "file": "fr/news/tag/uk/index.html",
+      "sha256": "5201f8449ec6c48bcf0f0b1645d1571b3395ad1d6e6a64f0e61ffc23b05b559c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/us/",
+      "file": "fr/news/tag/us/index.html",
+      "sha256": "2489f5d038f1a26f6cc211c6241debf84d561e0db7d705fa658fc49e7fb5e533",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/news/tag/wltp/",
+      "file": "fr/news/tag/wltp/index.html",
+      "sha256": "560808b0a434a466a4ed993b5cbf879c71fb6adc06810de788560ff21ae843c4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/privacy-policy/",
+      "file": "fr/privacy-policy/index.html",
+      "sha256": "16e6ab899229461ae4107261e7d4a5b35d86ee75d209135389b7691cbbf40305",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/sources-methodology/",
+      "file": "fr/sources-methodology/index.html",
+      "sha256": "7f57646f1e12823a0381d99383f6d002f50826c5d8ccad8fbccd0cf433b6b2c9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/terms-of-use/",
+      "file": "fr/terms-of-use/index.html",
+      "sha256": "d1a70dbb4a317df8bc3c80ef9f879b189c305eba60ec23b9f1a00736bcbe43a7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin/",
+      "file": "fr/vehicles/byd-dolphin/index.html",
+      "sha256": "8a056e19590f14b70c7eda2713bc6b4dd92f026c92780f81ee6e4fd2da11497f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "fr/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "4cf9ee9ac7947bf111167b9651df7ec2f36501a610b4b94a970938de724b61ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "24e6d0a336999a9dfe50c8780611a7269474c152e661a05fecc8b319735eb08e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "fr/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "5a64f7a46719c546aac0ec0942b954fab5a8710c904f598678d8ec42f8d08d8f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/",
+      "file": "fr/vehicles/index.html",
+      "sha256": "e12fefd4275f875b9e81edb79e61b3d390e176c5eb09df9bc756c14a123899da",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/mg4-ev/",
+      "file": "fr/vehicles/mg4-ev/index.html",
+      "sha256": "ed90e3a333c50962235c6f75da00e6f88b500918fd04b6964f1384d6bdd7cf0b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/fr/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "fr/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "ce96e9aecdbf0cf525de2c0518faac0e5aa469b9b4fc7e6e7909f4e97b990349",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "a1c968b01a1894d6a506c0267e0eba55cdccc78189b299df8c431cb96d491c7b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "67009a13310000f5c163de68368d5519c04f629a1db3d09af7af4af4e9f295a1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/about-us/",
+      "file": "id/about-us/index.html",
+      "sha256": "714d522cd0f841f389e4759a4abf83628f72a6a1f8bd8f1a33a257267110810d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/ai-content-policy/",
+      "file": "id/ai-content-policy/index.html",
+      "sha256": "1dc376c578b5c66a2a1e4e95971b24f81442215057847245fff1c272ea2cb0ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/author/autobridge_admin/",
+      "file": "id/author/autobridge_admin/index.html",
+      "sha256": "18605edf77cd509e3ba5d1f8e0f3d14e11ecfee225593e1c49c2d223c70811ca",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/export-spec-trap/",
+      "file": "id/buyer-guides/export-spec-trap/index.html",
+      "sha256": "9dfd0d415d48af0941dac2624c4f7272690a3a7a0f312add78dad3e092ea5c6a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/import-documents-checklist/",
+      "file": "id/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "eeaf9d6e3982dcc59fb3b0050194602694df933eec464163f0d6f86f2d8a9691",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/",
+      "file": "id/buyer-guides/index.html",
+      "sha256": "2e60b054ed2e50b7bdd97eb916f7ac7e769dc1862c50912b0689564f77853c3a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "id/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "97d1ee2a575852581bfc3c4d2103ee9ab917c241e2c35b93c6ef17a67b6a2c29",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/buyer-guides/wltp-vs-cltc/",
+      "file": "id/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "0f7369a380f6e09228201a64eea1305918df152643f6638913e32936fd49d1bf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/contact/",
+      "file": "id/contact/index.html",
+      "sha256": "f1eac3fd3667cd5eacd3ba6cf276b50cf8ca3d9df9ce1cb4b039acdacda80a95",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/corrections-policy/",
+      "file": "id/corrections-policy/index.html",
+      "sha256": "acd3a1462384c368371c644e65baac5a0bd543538f9b51d14fccca9a6f71c49e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/editorial-policy/",
+      "file": "id/editorial-policy/index.html",
+      "sha256": "b2268c3d29f5bbf5a10a1c6a1e98f4a11aeed9e7ed4494608b0505acb1f64ea2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "id/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "d99639a80297c981a3890a38484e37a66c5ce05393f6f30535eda05491178cdb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "id/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "7b12bde745cb44e6d4cca05564ba6ee1426a85bcd59088a077d41d9737a0a6a0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/image-credits/",
+      "file": "id/image-credits/index.html",
+      "sha256": "d00993ea589e7660a33d282857ee005a7293ad2d3ccc12890fadf88c0515dfac",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/",
+      "file": "id/index.html",
+      "sha256": "a64de3728114ad0e2ac89d31d8bc6f98d042e54f57d292932a796f1a2bd713d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/buyer-guides/buying-guides/",
+      "file": "id/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "04ab9a6c51e76a5b28a526bb9e299dc939bde0dcd4f54bc946fec28534d8a3d4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/buyer-guides/ev-guides/",
+      "file": "id/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "b3de4a37f5946c36fe53d85806a23f1d60dda23c573fe705d7ecfc89f2bedf99",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/buyer-guides/import-export-guides/",
+      "file": "id/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "d83bed4fd4d8ff2364a5244c34373b39c27f51c4e02989914824884e95d04387",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/news/",
+      "file": "id/news/category/news/index.html",
+      "sha256": "6a95ba86674a9c68ca0e28f142de5d5f84c07bcb4e345ec2b266b9a08a5aa9bf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/vehicles/electric-vehicles/",
+      "file": "id/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "0d354a0e679616fd9e2b909a98bcb5b846a64071319e5035eaf781fdb7b09a0e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/category/vehicles/hybrid-phev/",
+      "file": "id/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "23f652a4e30cea9f817f159f0a57c7133bb0fe935c62de40e8d32427f94552bf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "id/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "009eb03fb7ba9b27a6850e319210ac0959b7c1bf103bf16235d0c37e725dd20a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/",
+      "file": "id/news/index.html",
+      "sha256": "92ad00c9766cb6156af3a58703d128cd0b11f5ca1084142c201cf66eabd9c571",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/byd/",
+      "file": "id/news/tag/byd/index.html",
+      "sha256": "d05ff77283183c37da4a9b57a7b62b339113c4c4517f6f2df1abaf5ff064f3b4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/chery/",
+      "file": "id/news/tag/chery/index.html",
+      "sha256": "323fc9345ffd80aa12432cdcd2b6e5ee44019cdc91890d33ced7b043a67e673f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/cltc/",
+      "file": "id/news/tag/cltc/index.html",
+      "sha256": "876418eac4008aaedff6db1b8288499c82f988d4375d5cd8cdde7d9dbe084796",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/customs/",
+      "file": "id/news/tag/customs/index.html",
+      "sha256": "9bfaa4b1ff469df4be0e5b4c6be9526798b0d6aa4f74465a3892ec319185d295",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/dolphin/",
+      "file": "id/news/tag/dolphin/index.html",
+      "sha256": "647c8c92749b6218decd3beedcbbfd36759f4109c1498d5f37ca7cd64b9dbf2e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/electric-vehicle/",
+      "file": "id/news/tag/electric-vehicle/index.html",
+      "sha256": "9d4c5df2a40729fe86d72d67d6ff4a9116aa40f21272cab70c8b00fb6238f885",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/europe/",
+      "file": "id/news/tag/europe/index.html",
+      "sha256": "5e716ffd97fb89943fb1505af5dc27c850b81dcb09094d32b46150055bf71f5c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/ev-buying/",
+      "file": "id/news/tag/ev-buying/index.html",
+      "sha256": "3e65de36552547d42fa416b1469891847381081de38c73ebad237c20f404cf29",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/export-spec/",
+      "file": "id/news/tag/export-spec/index.html",
+      "sha256": "ef1a5fa956466d07989a7deb2c59e4dfe35f743d674de10ad1ad49e8a4ca2006",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/family-suv/",
+      "file": "id/news/tag/family-suv/index.html",
+      "sha256": "650eb87cf6d85715f60f27530d36d986f8801db30ce6b0d4f31727b8fbfd3b97",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/global-market/",
+      "file": "id/news/tag/global-market/index.html",
+      "sha256": "1f2fd9b444993950b8fc60bd87dd67694464560b8910ccc7bb4266d8899476c9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/homologation/",
+      "file": "id/news/tag/homologation/index.html",
+      "sha256": "c377614e2f9e8b474b1addf9ab2357e4214fd18190e22019fe741efa2dabcc78",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/import/",
+      "file": "id/news/tag/import/index.html",
+      "sha256": "758777821439e9c69350fb475c7de7f58d4685ddd9ce5bf55472484f6c737128",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/market-scope/",
+      "file": "id/news/tag/market-scope/index.html",
+      "sha256": "2bb51c29a353a93ab2c5b6e5800e8e4b8ce020ddd5edfeabde097fba71b62a63",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/market-specific/",
+      "file": "id/news/tag/market-specific/index.html",
+      "sha256": "1751fc35078b30d62c52b0d81e6f120bff2ebbb3411c946fa51f96e779863809",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/mg/",
+      "file": "id/news/tag/mg/index.html",
+      "sha256": "648c705abc13a974d088bb2acd508e9ae324582e8c39da2b0eb8018fcf1a1196",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/mg4/",
+      "file": "id/news/tag/mg4/index.html",
+      "sha256": "f244db51b6d77eeb8aa35fbdd7aa3f7a3dd6aad341d9339b9e6705ebd28c9ab0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/phev/",
+      "file": "id/news/tag/phev/index.html",
+      "sha256": "2df092ae3f40902bb6a5ddc92be42a3444d48e07d0e47180cc47bea20f4fe763",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/range/",
+      "file": "id/news/tag/range/index.html",
+      "sha256": "50b0d84dd818967b0697b723a6de6830dffb3d4f0fded9ae29506eb9db03b560",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/test-cycle/",
+      "file": "id/news/tag/test-cycle/index.html",
+      "sha256": "3198cd61fa68b3377e5ae3a98e95a216642c2a95706003f024f8e03ec5026e71",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/tiggo-8-pro/",
+      "file": "id/news/tag/tiggo-8-pro/index.html",
+      "sha256": "05c07d03f2a8883e2f6cb2331f061e98b9802635ffd201527af7addb9b2cca3d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/uk/",
+      "file": "id/news/tag/uk/index.html",
+      "sha256": "00b7f4126bfadf3da50e926f9f3f935ba0b2f7f0150a0d5b0a00010357c0ac6a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/us/",
+      "file": "id/news/tag/us/index.html",
+      "sha256": "51fce02b5948fc7f90ed05fcde2fdefcf1ee97ca61ad0668756b56b2e8e7b513",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/news/tag/wltp/",
+      "file": "id/news/tag/wltp/index.html",
+      "sha256": "757745f1c2daedb61bf63297e0e4275eb48a7e7c30a73e7d5e9833f78bb65fe9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/privacy-policy/",
+      "file": "id/privacy-policy/index.html",
+      "sha256": "91a6987da1d7cebf1392abae76a5a3cdf340878da0eee7cd3bcff7e74134f093",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/sources-methodology/",
+      "file": "id/sources-methodology/index.html",
+      "sha256": "eef61088c1578c48fc87757243d522789021d4f3a9ed23ad0680d9b2fa7b04c8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/terms-of-use/",
+      "file": "id/terms-of-use/index.html",
+      "sha256": "60495a3ca5bb8fe1c0752c0eeaa3e67f5521d2d1df1b40169c079010556e99f9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin/",
+      "file": "id/vehicles/byd-dolphin/index.html",
+      "sha256": "37f7d246fb7413106da923950a27c1ca8c361406d67600861b3ce76975eac078",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "id/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "788bef179bee74404241c34ca3b05c8a2e8eca560d6f3d1ab0219fe5fb21b873",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "e96f6976566391a27353e3560a35e3be795d074707ef05014ba40379651b7baa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "id/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "f172e368be71605788a367dc2f298d0546c8dfa179c4f400101fa387848677cb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/",
+      "file": "id/vehicles/index.html",
+      "sha256": "209e822e6a32361d647eea2004c673899c858adf106ddc0bb13a8e85ac23702e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/mg4-ev/",
+      "file": "id/vehicles/mg4-ev/index.html",
+      "sha256": "04782539c00761c323b757a36fd62bee6c99d179c32d7dd8f45f53f09f2b7062",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/id/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "id/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "31c966ecce094077ea72efb561d0abe6fe01ded4c167b465ae31f8b14004968e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/image-credits/",
+      "file": "image-credits/index.html",
+      "sha256": "32b5b87544af7791ae03c4f394a5afb8e9a3b716833590fa62adbc86e5b9c56f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/",
+      "file": "index.html",
+      "sha256": "f643c9cef2395adbdc745ccdd425403d9d3593221928ca8d9cc3edb37fb49944",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/about-us/",
+      "file": "ja/about-us/index.html",
+      "sha256": "bccaa03621c10423ba8c6c79237643276f6d26fd054ef3a037c3290674c31a01",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/ai-content-policy/",
+      "file": "ja/ai-content-policy/index.html",
+      "sha256": "113b7743668673d6235d9572cd6957cec578b002471a331f325fadf44cd22c36",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/author/autobridge_admin/",
+      "file": "ja/author/autobridge_admin/index.html",
+      "sha256": "bc183f94c2a53ceb7a457b2879143f6ae9056c8d787c8a30c050c40163b23330",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/export-spec-trap/",
+      "file": "ja/buyer-guides/export-spec-trap/index.html",
+      "sha256": "bdc6948a0d7acf41760ba40bb46a19c82923d9b36be238d1d33031f4d33a5746",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/import-documents-checklist/",
+      "file": "ja/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "d2760b4d88b35f13db797bdc9938f76626ea2ac099a96326f893467b79e86342",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/",
+      "file": "ja/buyer-guides/index.html",
+      "sha256": "2facc452a09c230eb1b68aedd0cafbe7ae75e01740863afb47eddbf3091962af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "ja/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "1512dd9eded0638e0a930d733322258f9b35cb1494fbf0d3e2ef464087ade803",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/buyer-guides/wltp-vs-cltc/",
+      "file": "ja/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "a47556919e5150d987e10e8e02ec2029d50e3a05cd8ad7967b346e05e1705a23",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/contact/",
+      "file": "ja/contact/index.html",
+      "sha256": "d797812aa58988031093b076debf9eab5cc10177483bd3dc998927d20ae7673d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/corrections-policy/",
+      "file": "ja/corrections-policy/index.html",
+      "sha256": "28ae47853167582cbc923e49ec86ee1eadfe176ea4b111c75f429cd19ab4aeda",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/editorial-policy/",
+      "file": "ja/editorial-policy/index.html",
+      "sha256": "fd1f8e768479cda97fb233d0db05df0f23b10031f938ba45f9ae386e067cd7ec",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "ja/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "9b079700cdec754f49749ea47e4a368cfeb9e33d9c0e9e4d8b020733c709a0a4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "ja/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "20787f38063d2dd3b780d8043b05d9eb46b7e31812f5b2c9e31a16121013956e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/image-credits/",
+      "file": "ja/image-credits/index.html",
+      "sha256": "a34157025059c15e61d4cacaf4aa9944d6e0146c23d898e5245ba9261ca6b05a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/",
+      "file": "ja/index.html",
+      "sha256": "4c08699883117317ce4e2263ca7927d0657ca7b0976bb3fd5de0e859be9ccaba",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/buyer-guides/buying-guides/",
+      "file": "ja/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "8ace8036fef9a9b2351d4311807b7c1c5b514cd73546513dc94865983115f787",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/buyer-guides/ev-guides/",
+      "file": "ja/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "cdc1b734d5fdbbf6c03add3e1a30599a7c1e598c914bbcc9164d010dde016f42",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/buyer-guides/import-export-guides/",
+      "file": "ja/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "fbf4bc3955fc45d1d7a27f21e2bf47d74a930b7c2a6a1574dac39640895baeef",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/news/",
+      "file": "ja/news/category/news/index.html",
+      "sha256": "a7e0383012121c394b52fa5219006a7ed3c8306b828bde1d6ecab93c3740a97e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/vehicles/electric-vehicles/",
+      "file": "ja/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "8238b84af8b319726c56482f741e8beff471163bf5ca1784917fd1fdd0af853f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/category/vehicles/hybrid-phev/",
+      "file": "ja/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "b9082c8ee41288ac50551d56f7a9884748421d85298c438e28c9bfab57f30374",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "ja/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "ce54f4d61467cc0a0037076878f84f533c298f14932076df5de8b69ee73fe336",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/",
+      "file": "ja/news/index.html",
+      "sha256": "e085a87d511aa2ed8b6ef0548185dbc84407d6e6ca7fc4cd5bfbc65eb078e801",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/byd/",
+      "file": "ja/news/tag/byd/index.html",
+      "sha256": "41600441a6216e3e06366dd80ef713f762b984a09ef2de00724016ea3c368620",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/chery/",
+      "file": "ja/news/tag/chery/index.html",
+      "sha256": "089a9cd3e4779491e1705fb9b087c0609d9dd7e2b967e5d44d6a90d8e75d98f5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/cltc/",
+      "file": "ja/news/tag/cltc/index.html",
+      "sha256": "1c7e69f269cd49bef34266e0061cee8b426fb121bada4fcea3cc2b261a0701d0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/customs/",
+      "file": "ja/news/tag/customs/index.html",
+      "sha256": "22df7e7e772377a30f29a013bb2af3d0aa7d673e42fd11a063beb3ca41dc17b5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/dolphin/",
+      "file": "ja/news/tag/dolphin/index.html",
+      "sha256": "ceacf03d2f27575939a2a1033e62df6601940da25a8c3c9084b4744150095bf4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/electric-vehicle/",
+      "file": "ja/news/tag/electric-vehicle/index.html",
+      "sha256": "bda0962fda30829bfff83563d51d6b64cc8d90b1e5e067cd1ced25879613cf35",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/europe/",
+      "file": "ja/news/tag/europe/index.html",
+      "sha256": "1c2f9f72893baf334a45e40d20e70993863fb66e5b741e55dc1cfc83448c6207",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/ev-buying/",
+      "file": "ja/news/tag/ev-buying/index.html",
+      "sha256": "d48ff638f9665930cc408bd2fd5346b24947afd00755269ab27aab4452de1c82",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/export-spec/",
+      "file": "ja/news/tag/export-spec/index.html",
+      "sha256": "25e2d8773733d667890574045e11f70ad056fbfd9a7381243fd2695656520ca8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/family-suv/",
+      "file": "ja/news/tag/family-suv/index.html",
+      "sha256": "d2f9f32d041e4508a51e907dacd15d6ddbfe95a603c0b6f22ab7633bda5bbd9d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/global-market/",
+      "file": "ja/news/tag/global-market/index.html",
+      "sha256": "767c9aad6bb5094faff9a89ee5865e5962867dd0da4a72fe5b65a212ef069d47",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/homologation/",
+      "file": "ja/news/tag/homologation/index.html",
+      "sha256": "e170d7613d2722233218ad4150a1d80dec80ef5a0fdfd8ec6b879ee126024f9c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/import/",
+      "file": "ja/news/tag/import/index.html",
+      "sha256": "c2f7bb8623b1842cb539cfc6b9227d49cdd67fb0b4d3621fa77488a4dcb564f4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/market-scope/",
+      "file": "ja/news/tag/market-scope/index.html",
+      "sha256": "63c61d6ea000bdb4dad575626ef9d4835454d8876cb5d269433fbc9791a6bae0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/market-specific/",
+      "file": "ja/news/tag/market-specific/index.html",
+      "sha256": "de28eb783787a669ff8206f235dfcb8b88f5610b1e1d1316bdcb8a2f7784125c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/mg/",
+      "file": "ja/news/tag/mg/index.html",
+      "sha256": "091fb4055d9eea11970da0a332baa51902282ffcd0a37ef76d370db5910e726e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/mg4/",
+      "file": "ja/news/tag/mg4/index.html",
+      "sha256": "658bae32744f7e8b74711f0c38456b5eaa90a9ef5f69a71973b6b26bfd0934b7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/phev/",
+      "file": "ja/news/tag/phev/index.html",
+      "sha256": "0e86d51c932f7f5c3187804aa1a6fa576c834b7f057a8db6f58aed618e4508b5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/range/",
+      "file": "ja/news/tag/range/index.html",
+      "sha256": "232d6e2e5e69d92a50699a70b2ecdc4dc39c17e25321335f0a5485243ced39c8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/test-cycle/",
+      "file": "ja/news/tag/test-cycle/index.html",
+      "sha256": "941469f3329539591986b3552f346bf6e1e091d68bc66d3e1c21aa6e38396d64",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/tiggo-8-pro/",
+      "file": "ja/news/tag/tiggo-8-pro/index.html",
+      "sha256": "f0cc73f9ca92070c0fc7453195f1407fa957ea92696f60627af0aa26b18ce991",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/uk/",
+      "file": "ja/news/tag/uk/index.html",
+      "sha256": "a5b22e36f410cc1da99892423497327be96c691de4b633b5294ce81f7902cc12",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/us/",
+      "file": "ja/news/tag/us/index.html",
+      "sha256": "063a4b6e1b0446c5a95565d47791043340feb0894e7aafea604f2ea216ce129a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/news/tag/wltp/",
+      "file": "ja/news/tag/wltp/index.html",
+      "sha256": "e06c711b6226996e2995f7c1f5d200844422b07e3117cc708170361b7c43512d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/privacy-policy/",
+      "file": "ja/privacy-policy/index.html",
+      "sha256": "36d08bb8626c1fcc688d61e7fe77aa30f757526e1eda3b21e701ed769ca5340b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/sources-methodology/",
+      "file": "ja/sources-methodology/index.html",
+      "sha256": "5685c4a888744dae113f8b69e20ba69cc57f4561981ffecf4df509c2937be9f9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/terms-of-use/",
+      "file": "ja/terms-of-use/index.html",
+      "sha256": "3f2c848118f778e18ce10fb26859dc45cd54abcdf8879097c5e74ae8e5ba5d23",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin/",
+      "file": "ja/vehicles/byd-dolphin/index.html",
+      "sha256": "7785720ae139246d3a6618f7049de31921c41888a991d340035d160332a9c94e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "ja/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "83ca3671b65160156ecc78b5dd55e60120fc72648610d29d478f86c56f6280bd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "15a5381ae83be9be19e332a71c6e9572ed5a3da43465746bcc8ee2d20a666f7b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "ja/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "7351e638e74d14cbf6edb37d174cd670373dd6dda4cc0e6b7a7a2389ae4a9c3c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/",
+      "file": "ja/vehicles/index.html",
+      "sha256": "3a36ee79fba54f9f21def0fc4d99cb7ad906165a5d407f086b636b2965434f7d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/mg4-ev/",
+      "file": "ja/vehicles/mg4-ev/index.html",
+      "sha256": "43a162222868f216c572334dfbe77c3ded7d7487082a3002bd52640d91d81bff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ja/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "ja/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "33adff2624dc4a1f7a49dea9baebc0f5eb16d0f824bf8ebc07c8121012f79c14",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/about-us/",
+      "file": "ko/about-us/index.html",
+      "sha256": "90747eba44dd4ddac210c9bd1b17fb7e2ec684a9aea265e6817b55f77f76d010",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/ai-content-policy/",
+      "file": "ko/ai-content-policy/index.html",
+      "sha256": "d5c9cc0f235d70dbb47c3d4df4726027ad54cc285f2644bcfb912d4eccdeb283",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/author/autobridge_admin/",
+      "file": "ko/author/autobridge_admin/index.html",
+      "sha256": "aa306bbe570b1c44a9e5de317823bfb333407e03f9a9bed59d9600d883ed6851",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/export-spec-trap/",
+      "file": "ko/buyer-guides/export-spec-trap/index.html",
+      "sha256": "4b8b5dff73120b0dc95914410f1cfd0fac85747b8cce6718f62c17fdb3bc634e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/import-documents-checklist/",
+      "file": "ko/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "7af8b15bc8d6fd936200e83a822e83d846ecdd091dcb59ee95fae739f0045579",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/",
+      "file": "ko/buyer-guides/index.html",
+      "sha256": "ac567d6dae9f410ccbb1cd505c847be4efaf153be29ce45c5b35976fd565c88b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "ko/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "48beaef07cf32611a9a1a3be1b5c171cf06a754d4a044c8808fec3ad0ae3a1c3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/buyer-guides/wltp-vs-cltc/",
+      "file": "ko/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "ed379ee6aa5cafbb88c7b429751929fb080fdccc3550e7330b5f1cbf3937307e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/contact/",
+      "file": "ko/contact/index.html",
+      "sha256": "12f46d0733bb8d901ebecb43e07b629ddd4b47972df81191f42483a07b9672e1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/corrections-policy/",
+      "file": "ko/corrections-policy/index.html",
+      "sha256": "64cb00f31c8998edf37363d05b19e8f88cea5f390d0ef555fc03b7a855c6ffcc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/editorial-policy/",
+      "file": "ko/editorial-policy/index.html",
+      "sha256": "672f52d84c0991b9fbe3d723f72cbcd703a1d1adacd151d198141dfb9c6274d5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "ko/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "00c0dba2e83dc2d79e5e0e8990b720b07d7625908dd1063e0cbd92d18cf68188",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "ko/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "1b002ee6f5c277bc05aaabc2bccebe9aca6b3ad23bf27f995e411ab731327dea",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/image-credits/",
+      "file": "ko/image-credits/index.html",
+      "sha256": "23d98afa191fd47b354e20bce260de73663217a7180a632b8f4470f967c418e5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/",
+      "file": "ko/index.html",
+      "sha256": "e91050a78615d4c958fa8bf3825aed7d64a37e84e55e1bf9c51925e75fea3f16",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/buyer-guides/buying-guides/",
+      "file": "ko/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "9ce66f5ff0f677d4552a4c7ca7421ad84a5065a64c36e175da1185a30c3bb24f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/buyer-guides/ev-guides/",
+      "file": "ko/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "10e5efc9b9bed43a34a1d91824b17be4471789dbb35dd2b73a52872c92d9967d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/buyer-guides/import-export-guides/",
+      "file": "ko/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "77c48e199f7ac562028f88cf06cdd68aee86780ed0ca5733b2a44de8164fbab6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/news/",
+      "file": "ko/news/category/news/index.html",
+      "sha256": "ccc1fe1f09a1d0f4888ad870f73869f3cdaf8290bd46059d5dbdef10fc03b728",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/vehicles/electric-vehicles/",
+      "file": "ko/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "354a97b0dece3f91ae48683d7c3c5108073297f3d033e902acd98da48bc1ff91",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/category/vehicles/hybrid-phev/",
+      "file": "ko/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "70803c942f0782a804ff89b3c508174937dd5c52dcf6f9e8211ab7e9a0175acf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "ko/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "1fb31122fbe90d3fc72b52d99a4ed85abfac468aeae6831500732e539cd02356",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/",
+      "file": "ko/news/index.html",
+      "sha256": "ca7d74ede0f59e035de73b6ae5e99044e7b590d34110311b83ca5d2fe832f325",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/byd/",
+      "file": "ko/news/tag/byd/index.html",
+      "sha256": "1679aad7c6c7675196c565f41e33743048d1764e6ba1c8268e9a4b6b766837b0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/chery/",
+      "file": "ko/news/tag/chery/index.html",
+      "sha256": "a1d6d80919e8548ba03e449f1532fda30aaaaf42364664a5be017cf844113c0f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/cltc/",
+      "file": "ko/news/tag/cltc/index.html",
+      "sha256": "2cf0efd101bb558a273ab0cb1f0de43a0146e641e21952b495db6a531e7beccf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/customs/",
+      "file": "ko/news/tag/customs/index.html",
+      "sha256": "70e959c0d354a0e99fa74b38cbcf5151428114753232a5ed148fc9ae5ce3e3e2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/dolphin/",
+      "file": "ko/news/tag/dolphin/index.html",
+      "sha256": "2b2221578193d013e8abdafac40343b1a4bbaaeb74c518e94e1d42a423ccc7d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/electric-vehicle/",
+      "file": "ko/news/tag/electric-vehicle/index.html",
+      "sha256": "26e1b7ee64af2a9cc8ce0fe9430b525240a199a43bd4bd115a1cb40210e9e168",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/europe/",
+      "file": "ko/news/tag/europe/index.html",
+      "sha256": "673265417543ca13e9ee351b6e62bc90ceb6a0ab69c3fed3d3e87a6593a03dd9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/ev-buying/",
+      "file": "ko/news/tag/ev-buying/index.html",
+      "sha256": "302ba5d0f684fd7d67c33e535d2f812533d91b883dce5ada2867ea7d3fe525c6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/export-spec/",
+      "file": "ko/news/tag/export-spec/index.html",
+      "sha256": "d13f702239584ed0c466521b8a0835be7ae39a6f6e5a8f108dd49a30da535f45",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/family-suv/",
+      "file": "ko/news/tag/family-suv/index.html",
+      "sha256": "f1e9bcc5f2647344b6815edeca7ee098a7e88552b8fda86f7523790fcd542092",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/global-market/",
+      "file": "ko/news/tag/global-market/index.html",
+      "sha256": "ee2398260a9778701bb9bb3b74ea6d2c5bb87f0c1351279f6bf3dca7d90dda42",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/homologation/",
+      "file": "ko/news/tag/homologation/index.html",
+      "sha256": "9bb3b9ab6eb0ea68de3dea55e40587bd4e945c60c0782486c35a44be085f9904",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/import/",
+      "file": "ko/news/tag/import/index.html",
+      "sha256": "2153a775b7477cc4595f04329109f61693c5363ad883dde66fa94d51624bbc26",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/market-scope/",
+      "file": "ko/news/tag/market-scope/index.html",
+      "sha256": "ff29dadd4c6be876bc77e2e74e36aa1641fe16bed00209bf00b40d3ea3da6cf9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/market-specific/",
+      "file": "ko/news/tag/market-specific/index.html",
+      "sha256": "a4c270349ee312fb94bde26703f4130ecf028d39010c3680f121123a63fda73b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/mg/",
+      "file": "ko/news/tag/mg/index.html",
+      "sha256": "807fad76261e608ed2b83bbd25380632cc9a2cce96c23d0be5ea0702a4eda00c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/mg4/",
+      "file": "ko/news/tag/mg4/index.html",
+      "sha256": "cfc13f10f41fb99b19ccc933b5cc7ef1dce21c427cd1c48ff03daeb4f217208d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/phev/",
+      "file": "ko/news/tag/phev/index.html",
+      "sha256": "a10176d57208a4b07a732036c6684d76bf635ac8fa488d898887f8a525463e47",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/range/",
+      "file": "ko/news/tag/range/index.html",
+      "sha256": "7ea8b7c85e8a4d84c641262f873328820df174ac4759e73626773909bad4f914",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/test-cycle/",
+      "file": "ko/news/tag/test-cycle/index.html",
+      "sha256": "2d85f8afa74385482d56a84833bf5959772bd6e230ed6422c078d62ea0c489ad",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/tiggo-8-pro/",
+      "file": "ko/news/tag/tiggo-8-pro/index.html",
+      "sha256": "fa899b9515396e2b718ff6705fbd0e05b0dc7c708cdbf344d9a4bed7f99f4554",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/uk/",
+      "file": "ko/news/tag/uk/index.html",
+      "sha256": "cde980a8a773009b20e7109234d087fdceb0651b6dccd4f0d807ce2b168ddf67",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/us/",
+      "file": "ko/news/tag/us/index.html",
+      "sha256": "a7197690a423d978d1d6eb96c1f5b4c76c0fd08e8fcbe453f2a5f2b1477e4005",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/news/tag/wltp/",
+      "file": "ko/news/tag/wltp/index.html",
+      "sha256": "a016f015bc2e6336c76e9123290210f54aa052cc61cb1d6faa38c0d4c58d4ce8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/privacy-policy/",
+      "file": "ko/privacy-policy/index.html",
+      "sha256": "251a1ddb07b2bf9dc840eae89e58a19415e4d9f6063246a6b879b4aa93c3a91d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/sources-methodology/",
+      "file": "ko/sources-methodology/index.html",
+      "sha256": "ef32588a6c1b3f9ccdf739d81d2bc9f06a30365265fa9c48965cee068b7c0c23",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/terms-of-use/",
+      "file": "ko/terms-of-use/index.html",
+      "sha256": "86567267aa05a96526136a6e79686d051ba0dc0c1de3197838428a411f4396c8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin/",
+      "file": "ko/vehicles/byd-dolphin/index.html",
+      "sha256": "cd5b030b35d8da979d8e9d7b0e0459da5b7fdad2dd46c5005e026c5306f2349a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "ko/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "3e904903e15ee2fac9e3a850d067a56980d67e96fa22f8ff0ae9e8d2be83c6d6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "fde0b45eb81207da6f9e20cfc006f5d57b80463d064aa3e69fc19548fea3589c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "ko/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "cc51bb08647108104521d3cc35d2adc1709d1d0b3819a1dfeaffdd8521383cf8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/",
+      "file": "ko/vehicles/index.html",
+      "sha256": "df0f9bae0d741d8ea015e3abf31e79776230b216b83f02860f87737c8a7c5485",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/mg4-ev/",
+      "file": "ko/vehicles/mg4-ev/index.html",
+      "sha256": "670bdec583b3f64e37b8e1332212282b4bbadb4bace161c32a676b9394ba632d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/ko/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "ko/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "b9be9d9c044a9d9a3db68ce8db77620f4c17e73b18eddbe8198f5744fc802b85",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/mg4-ev-europe/",
+      "file": "mg4-ev-europe/index.html",
+      "sha256": "acf153160c0abef1383049cf5e303699cc7cb49fdb58cfd76a4c0b840debad44",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/buyer-guides/buying-guides/",
+      "file": "news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "a87e1c2a0fc5819e8e2d7593f1bf6f54e2e6b843db5aca13c60a4449333569e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/buyer-guides/ev-guides/",
+      "file": "news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "e83c753e9e2a8b7260fad737bfb6b619433ade7473b409a81073430b38178cfe",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/buyer-guides/import-export-guides/",
+      "file": "news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "69039e24e0ea1b27cfeb0c9387783260d253d809088efe401ee4069ad38d9115",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/news/",
+      "file": "news/category/news/index.html",
+      "sha256": "d45c78971fd02a5a923e1bb82ad47e25aab89a60e998ecb08ddc4310183f3f4f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/vehicles/electric-vehicles/",
+      "file": "news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "9e4002bf94b98dd9b70cbfabfb43c5b685e59bacbd41ebc7329195bab9d21b68",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/category/vehicles/hybrid-phev/",
+      "file": "news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "0c0acebf9e9fe31fe366753353f7152e0433b27ad948846c6accaa462006c772",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "ac0f38ccf69af9918a5ab4d3befd5542fcff34df0067adb7fe4cb5e61868d1b8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/",
+      "file": "news/index.html",
+      "sha256": "e8916508111d330de72980ace50f99cb85a4d2f7f0f5abb312c8ca1fc49550e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/byd/",
+      "file": "news/tag/byd/index.html",
+      "sha256": "19cd25fbaf9b6057ecd35bc8f7483698cfb2b97aa65c3f489c1e81d0010064a3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/chery/",
+      "file": "news/tag/chery/index.html",
+      "sha256": "44afb1b525ee3a6164cd4e9a9215968d95abf8d13c02c5b9e7fb5717c3f12964",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/cltc/",
+      "file": "news/tag/cltc/index.html",
+      "sha256": "f1f635b03adcf12f6a3739fe3030df7e0574c288213ddbc60b325ae4cac497bc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/customs/",
+      "file": "news/tag/customs/index.html",
+      "sha256": "24cf666da62a4bbc527b667ba776e191bcae6d391249fc7d602c1257be0ceeb2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/dolphin/",
+      "file": "news/tag/dolphin/index.html",
+      "sha256": "2fd10f0c1cff3c6e2b042e54c4dbbfe147db3c15d40c58765f81ea1b1a04ef46",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/electric-vehicle/",
+      "file": "news/tag/electric-vehicle/index.html",
+      "sha256": "b841ab39215b5ec6860e9362981573f1eb235e333c78d53262520928c6cd2fd3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/europe/",
+      "file": "news/tag/europe/index.html",
+      "sha256": "e4d621736da8339a2b8f419f99498e3ab5b2276565ad4cb1acee68c05ab29595",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/ev-buying/",
+      "file": "news/tag/ev-buying/index.html",
+      "sha256": "9ac921a3ad6b8b4de03dc3b6d28f7367ed2dc83a05dd588178a426bd5e37d5a3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/export-spec/",
+      "file": "news/tag/export-spec/index.html",
+      "sha256": "777dbb590fc86610e360ef10d06d8ebd57c396cf9dff0e9dedb0964d26957488",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/family-suv/",
+      "file": "news/tag/family-suv/index.html",
+      "sha256": "77b4f767e8c5e53cc5406b96a3d1822c2df9af546c1d1e2b9efb2a695fdb3ed3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/global-market/",
+      "file": "news/tag/global-market/index.html",
+      "sha256": "7e1576c2017a11aeec41372330fd2cebb8fdd86e9b52e44e8976a46537f287ae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/homologation/",
+      "file": "news/tag/homologation/index.html",
+      "sha256": "3f66ee3ce7d87d0cb783c0889d14830f2b5d644f84a7013045b0f6fe74248494",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/import/",
+      "file": "news/tag/import/index.html",
+      "sha256": "c1f1ba2173a4e73c495e0d45644a429037064ed949e82fb14925ec0e9993a7b3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/market-scope/",
+      "file": "news/tag/market-scope/index.html",
+      "sha256": "84023bc4935acbf773026cbb45e63baade4d1a88da21a9b187e673507187d1db",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/market-specific/",
+      "file": "news/tag/market-specific/index.html",
+      "sha256": "919938389cb48b976f889269526cc4dc8f1d94932a592619f7a6cdd27a66cbf5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/mg/",
+      "file": "news/tag/mg/index.html",
+      "sha256": "40c5f58d2fa6bc55a7edb2f986208d699ee1f696479fe52b4bc0daced827fd57",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/mg4/",
+      "file": "news/tag/mg4/index.html",
+      "sha256": "1244ec33efddf3245667f8fa9c2d25c3f8f9854bfba1040a6e9b661a8cba1df0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/phev/",
+      "file": "news/tag/phev/index.html",
+      "sha256": "914d8b9106e24fbb984da79c1a1a00f3ebd974548c59b1e8da32c77e0cdd9538",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/range/",
+      "file": "news/tag/range/index.html",
+      "sha256": "92b28bf468daf8fbde952373745a1cdfc5ad564d099cfce3b0d9a6a7ad6eac94",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/test-cycle/",
+      "file": "news/tag/test-cycle/index.html",
+      "sha256": "09d95b24add011b5617827ee3593a37d2fe946027a9144bb53eb1ea2f4018629",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/tiggo-8-pro/",
+      "file": "news/tag/tiggo-8-pro/index.html",
+      "sha256": "d108a2f1fc6f33d7b12453a668d14b954c781bd47b0d4ccc50a6a51931b98320",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/uk/",
+      "file": "news/tag/uk/index.html",
+      "sha256": "987dd0b262366cf96f7babd5e935ad4c85d4d87348464315fb032ae3ea1bed0f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/us/",
+      "file": "news/tag/us/index.html",
+      "sha256": "99b3c587cfd4f84faef834567c84bd2cb8e0a53b61ddf1013b626ae0b2ded4b7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/news/tag/wltp/",
+      "file": "news/tag/wltp/index.html",
+      "sha256": "fdd6efe45613745015ffe52ca506b3ee77d47a1d72e8f82de13411155f9bd081",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/privacy-policy/",
+      "file": "privacy-policy/index.html",
+      "sha256": "7963bf085ad218c1f63e41678a61a5bedf417f696c5e1c40a2eb3c5fc6737985",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/about-us/",
+      "file": "pt-br/about-us/index.html",
+      "sha256": "b5591cff1ed78412437568d3f87d1a0f6a79da9684c5a0e4d22b411f4765af36",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/ai-content-policy/",
+      "file": "pt-br/ai-content-policy/index.html",
+      "sha256": "a939626ff15a9371cdb719ff6deaf40e3366c6d5680bb772f6b84b62a293ff04",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/author/autobridge_admin/",
+      "file": "pt-br/author/autobridge_admin/index.html",
+      "sha256": "1f4374924a27602292465be357f0620478ee00986d54e54fa5e93e8e4a2f4e41",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/export-spec-trap/",
+      "file": "pt-br/buyer-guides/export-spec-trap/index.html",
+      "sha256": "f41c6cd1b70ce69187e7f2357bfe0a68aea15238d01541104cf5b3396eb427ed",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/import-documents-checklist/",
+      "file": "pt-br/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "7fa7ba2457ad09b0c7e3981178fc672fb6a800047dd7538f7d5088edd0911946",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/",
+      "file": "pt-br/buyer-guides/index.html",
+      "sha256": "094189348dd4d495beb19605fd90f6861c0343aabeabd25dc29b6a2248414806",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "pt-br/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "a7306983fa919e6bd707c32fc41fc28f06e80e0e155b2798f66db12a2ca3c6ad",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/wltp-vs-cltc/",
+      "file": "pt-br/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "e6fee93b4f066efbe597241a74f03779f911ec7bdf1d7e5492f10b3928de7fa1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/contact/",
+      "file": "pt-br/contact/index.html",
+      "sha256": "f2e796e2667103206b4f7bf63bba14ffe104231dcb2a4cfd6bc7db2b34ea7a84",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/corrections-policy/",
+      "file": "pt-br/corrections-policy/index.html",
+      "sha256": "518ce6010fc5c7f18870333fbba6ae6af27111a506238b4ce880d8ea62903620",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/editorial-policy/",
+      "file": "pt-br/editorial-policy/index.html",
+      "sha256": "95a46bee330a6ac4141942aee4078ebd5989fe15f2fa81060e4be91593885324",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "pt-br/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "1111237b2a8ff9a94cb4d6deba9f1054aa123fd72d706e5c6870cfb36080abc6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "pt-br/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "60b0a420540355855577ec0d621aa14fde40f0173a90d660d4bb57bd51df0b61",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/image-credits/",
+      "file": "pt-br/image-credits/index.html",
+      "sha256": "e2666ce690adb02b4c30f99fbfe59ed657a8c32d016575ebcbe549c899bafa3d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/",
+      "file": "pt-br/index.html",
+      "sha256": "308315865e1e935505007888cc4461c3356df172770600dc2a9e3bafe62b7bfc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/buyer-guides/buying-guides/",
+      "file": "pt-br/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "ff02fc3d66922f6e848f72de754f56c41bdf9d0af8eed3dd45438d80ac51a0ae",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/buyer-guides/ev-guides/",
+      "file": "pt-br/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "33d61d48901fdca687285553167a4b31c56c1d85a28d7d367f8d40c040166a1b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/buyer-guides/import-export-guides/",
+      "file": "pt-br/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "c3ff5c241d3999074b6595a76fe28b42e7958beaa3dc93893fe91739af0d7951",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/news/",
+      "file": "pt-br/news/category/news/index.html",
+      "sha256": "c7e49d728287cf1c5805f2cec54730506896e64fd3a7f67e95ce01d5cbdeb1b4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/vehicles/electric-vehicles/",
+      "file": "pt-br/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "80ddc60c0fee30d925426180c1b9c58fc154d754957d93d507ea8b870ffdc9fe",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/category/vehicles/hybrid-phev/",
+      "file": "pt-br/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "fe53a8d16120a97b2e483a18654256fc50164286308448bc6d4d86d72c9a16ba",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "pt-br/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "185f93b8f536d4ea16eeb868800c78e1cff6ae710500c299a4d60fb05629bfb2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/",
+      "file": "pt-br/news/index.html",
+      "sha256": "aae1e5c35a85ce4f35ba912460851622b233516bc6506848460b4a0201a59b28",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/byd/",
+      "file": "pt-br/news/tag/byd/index.html",
+      "sha256": "a8294150dd5adee5119c97c7c61151c6de6b6afc5a2b3b76f9671aa7a61dc43f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/chery/",
+      "file": "pt-br/news/tag/chery/index.html",
+      "sha256": "8b344cb5f6aa2be6ea3168e0d603fb03ca655c7d09c87b40759d22061fa24ba0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/cltc/",
+      "file": "pt-br/news/tag/cltc/index.html",
+      "sha256": "d88d90680a83ffbbe0015980864d4308958512544753918475deb7d523474d08",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/customs/",
+      "file": "pt-br/news/tag/customs/index.html",
+      "sha256": "fbd08276ce82448089bac9d89e976356c2f56574088e721de77c4f4683d2e19e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/dolphin/",
+      "file": "pt-br/news/tag/dolphin/index.html",
+      "sha256": "51526c711528dac98575ba1d17349da55ffb038f4658c19332b2f9c290f1da38",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/electric-vehicle/",
+      "file": "pt-br/news/tag/electric-vehicle/index.html",
+      "sha256": "bbc644b3eb33fcc51edc8b40d701921a5f160f20bd8e169e659f7dfb931b05ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/europe/",
+      "file": "pt-br/news/tag/europe/index.html",
+      "sha256": "3f245f58f303963ba71041e4620859a5b869b1873bc879ff781b4ab75641879d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/ev-buying/",
+      "file": "pt-br/news/tag/ev-buying/index.html",
+      "sha256": "db1aa915839bdb52999835fef78bd95dc608bfb5789d724c934fbaf2f503d661",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/export-spec/",
+      "file": "pt-br/news/tag/export-spec/index.html",
+      "sha256": "d89c8d23344cbc3e31669ff7809dc6d62446db2418309b315f92d73c9540c845",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/family-suv/",
+      "file": "pt-br/news/tag/family-suv/index.html",
+      "sha256": "cc050b8dd6c3b07d06b89cd5f430ded4088b5b33bd04168499d8561c93244b6b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/global-market/",
+      "file": "pt-br/news/tag/global-market/index.html",
+      "sha256": "189483a9a5bbd4c73f0ce98f5a5e0d308bc808c42b6dac323336d8b548d4f180",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/homologation/",
+      "file": "pt-br/news/tag/homologation/index.html",
+      "sha256": "6157784f551b2c403a2bc302df9f90aef5b6ba82b4978d7799a1b5514f6395e2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/import/",
+      "file": "pt-br/news/tag/import/index.html",
+      "sha256": "103af42da07ccaf90efbd7af3c980a3095b6df3d7881fe4cd8ea687e665f3778",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/market-scope/",
+      "file": "pt-br/news/tag/market-scope/index.html",
+      "sha256": "f53bfdfdf95aecd11dd40c7bffe310167164afddaa56f9ac7c97971f125e8081",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/market-specific/",
+      "file": "pt-br/news/tag/market-specific/index.html",
+      "sha256": "4a1a3cb10adc440d128a10d8dd4db52593466de0c9ead07482416d8a9b8c7812",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/mg/",
+      "file": "pt-br/news/tag/mg/index.html",
+      "sha256": "350db4fd61904f50a1a0d5824e1507ef428e5aac549c5ded5b0d50d9ae79436a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/mg4/",
+      "file": "pt-br/news/tag/mg4/index.html",
+      "sha256": "e5fe1e2d8dd158ad3222540bab6718013ee6e7668e975ab3edfbbf900c81b110",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/phev/",
+      "file": "pt-br/news/tag/phev/index.html",
+      "sha256": "3c516a716838e60edaa97e7e58e74be1e354f82d06ddd111b7455bee7050b5b1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/range/",
+      "file": "pt-br/news/tag/range/index.html",
+      "sha256": "2ebb52f7074aad1454b60f5194c78d0db0ec9fa529fddd8c9110508e46bd30f0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/test-cycle/",
+      "file": "pt-br/news/tag/test-cycle/index.html",
+      "sha256": "db6e5bb493d46c52354f2da092a2b407b4095a286e4446c79ef9dcde41257c80",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/tiggo-8-pro/",
+      "file": "pt-br/news/tag/tiggo-8-pro/index.html",
+      "sha256": "48defd2f19e57e34787cc85a881ac3f2870b49ff4309ba530740a96b0b1b3343",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/uk/",
+      "file": "pt-br/news/tag/uk/index.html",
+      "sha256": "f1324c0bad9512304abc109e99a14537ffc26c13109383bd799030fad2ac89a5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/us/",
+      "file": "pt-br/news/tag/us/index.html",
+      "sha256": "a6b7cc48143bcffb848d2cd9c92cddcb3e03043d730f3587b0270f8d8913265f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/news/tag/wltp/",
+      "file": "pt-br/news/tag/wltp/index.html",
+      "sha256": "9e9b19aab5e86c79fe1424bb3ce27e6885f4be125096a07b1601b7ccebe61407",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/privacy-policy/",
+      "file": "pt-br/privacy-policy/index.html",
+      "sha256": "95930100431c3c4e973f11491a99c6fe40ed48101b5720428cfcc79a11a85627",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/sources-methodology/",
+      "file": "pt-br/sources-methodology/index.html",
+      "sha256": "152ff19a156ee2658dd9b291b777c5bf8f14fe8e518ba2a30e2d8e2fef09cfe8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/terms-of-use/",
+      "file": "pt-br/terms-of-use/index.html",
+      "sha256": "80adb2fd40f72398092f97f6a66679f7939db28b0e8d9eca58449372a182fba8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin/",
+      "file": "pt-br/vehicles/byd-dolphin/index.html",
+      "sha256": "b185a6d3b3429e4711be5ab35ad4e2b040a676d48c0e44d88a9d311d99311fd7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "pt-br/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "88909143e086115be25db21b58217352dca47ccbfad8ca7820cbd2e4d9996e70",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "b806bed48afdcc055fd4473d9a97f4f8057b78433f75c759242479f7f4c0a1aa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "pt-br/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "cb6d8d75c91da60abb598cfab3330e251bfe8246187e8f5da845e3dc66395fd4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/",
+      "file": "pt-br/vehicles/index.html",
+      "sha256": "aedeedfdc40609f40389e0eae638fb86c5a2a3cf511ba5dd9c3cf077211369df",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/",
+      "file": "pt-br/vehicles/mg4-ev/index.html",
+      "sha256": "4d92f1affbd4e6327e7c746517ad6016a1b1188be89d69e114a262aeea44bdf9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/pt-br/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "pt-br/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "67bed15848f00f29df75fc335302f403b02d681998323ad1cdb509f8de823dc3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/sources-methodology/",
+      "file": "sources-methodology/index.html",
+      "sha256": "813769e81bca2c96b40d2e0912af707230b0b16af6e2dd21c6e5e61c550bd7a7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/terms-of-use/",
+      "file": "terms-of-use/index.html",
+      "sha256": "617ff64fadf0b1a53867b4408766ab1c10c4c1f582e4096302113fc04705ecbc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/about-us/",
+      "file": "th/about-us/index.html",
+      "sha256": "36025e3d4bced9e838bfc7340ed460de238c7e76b7d06c749144ad5867b4b2a0",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/ai-content-policy/",
+      "file": "th/ai-content-policy/index.html",
+      "sha256": "1c7e1004338cd42d898eac21fd9dc2f4c0ed7685dba452847f8fd02aeb86e193",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/author/autobridge_admin/",
+      "file": "th/author/autobridge_admin/index.html",
+      "sha256": "bd7c3af4ffd3d4ed3406dd83673cc93736c7da58d2cf027fca3764422b6daf94",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/export-spec-trap/",
+      "file": "th/buyer-guides/export-spec-trap/index.html",
+      "sha256": "c72f0262d03152ad0b2c0fde9fe0b10ac73e809766a1f927579763cadc43e7c2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/import-documents-checklist/",
+      "file": "th/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "a282c54427dc6b6c1c5f7d6572362832a9b841cc86c76c57f518527ed6989118",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/",
+      "file": "th/buyer-guides/index.html",
+      "sha256": "0da0b1445382a6f78f68142ac40a36f2d6714384480951c4f16c796408bdaac3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "th/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "494d5bff80dd4fe458fd6117c0a4a3a00522878d6cefff1ed77d45c09e0597cb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/buyer-guides/wltp-vs-cltc/",
+      "file": "th/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "28774e68c33fbf170ca202015ed0620f98e647619c47015198c5581a00f9d5d8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/contact/",
+      "file": "th/contact/index.html",
+      "sha256": "303656226fec57019503a5c6f9615f618f6de6210d9dab5cd10d563df3c675f3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/corrections-policy/",
+      "file": "th/corrections-policy/index.html",
+      "sha256": "7d67a1e96b854b1492f6f6e030924481de0437dcea866ad768847a760131e60c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/editorial-policy/",
+      "file": "th/editorial-policy/index.html",
+      "sha256": "f023de94a2e1f6983fe0d3968cfd7bde81eeb813962afa1ee944e9a528a619a8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "th/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "893aa723bc18e107e8434c8de75237e6adc292cdfaac3d9d4983f8b319441758",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "th/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "63d6961ca893cb918c1683714bffe43353ba124af07fef89284f2416ae2d0056",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/image-credits/",
+      "file": "th/image-credits/index.html",
+      "sha256": "075ca349ca528a92d36e694a9543ea109a4e913f4423658b76d80856b4c8d491",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/",
+      "file": "th/index.html",
+      "sha256": "a03bb29843cfbe230cc652107c3cec652a2f076f1d03fa331b9f690293b399ff",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/buyer-guides/buying-guides/",
+      "file": "th/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "9c94ec79420ef76cd23092a92be7296a5b2fad3478db92c29bb62f2a4bf01d69",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/buyer-guides/ev-guides/",
+      "file": "th/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "aea2376ab59054d317b0f32232263e4aa378b98f47a20a437d0f03fa42f29ddb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/buyer-guides/import-export-guides/",
+      "file": "th/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "70e128925d7bafbde47ad52055520b43f1a50f36ae90514e4cbca0ac8acdc304",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/news/",
+      "file": "th/news/category/news/index.html",
+      "sha256": "29ad3275d787e87caf78f1ab72de86453e4293b47bd4acba0ed107bca28d36cc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/vehicles/electric-vehicles/",
+      "file": "th/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "276aebe8c453ecaafb2bda03c688f58e14c8928ac583567ac2b65e28c6d5fe35",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/category/vehicles/hybrid-phev/",
+      "file": "th/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "f0e85f8ad4ebebe969eb483e2d2a61d2cd9f5c5b4bdde4a8e55f391d75576fbc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "th/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "49ddf1be629af0c82b62ef0e370de55b95b033776d04aec7b249df35cea4b633",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/",
+      "file": "th/news/index.html",
+      "sha256": "b1a5a775a9b60f47c7bb0089321a6a7c0f00a6efd6df7a31971d16976e33258b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/byd/",
+      "file": "th/news/tag/byd/index.html",
+      "sha256": "357f489a35a4564c4488fb6ab253c296fbbe2b3e4e33fecf780eca008173d854",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/chery/",
+      "file": "th/news/tag/chery/index.html",
+      "sha256": "7e9274fd5d38acff230ceb9d0148069f69ca4a02ed5cb9d2c9c557f3587ec2e1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/cltc/",
+      "file": "th/news/tag/cltc/index.html",
+      "sha256": "2386c9c1dcca55e102ea7fcd732e05620d45995a83abfefce8ffe7572b7b3e7c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/customs/",
+      "file": "th/news/tag/customs/index.html",
+      "sha256": "d8f66960ac6f691de6e5c406a6f38e77c2f3f11f89d33ac392a4b042a15c9574",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/dolphin/",
+      "file": "th/news/tag/dolphin/index.html",
+      "sha256": "3e4684dcba9f4a6e846ba52dad68a39a8fd65211e70802669c7c880c07bb8121",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/electric-vehicle/",
+      "file": "th/news/tag/electric-vehicle/index.html",
+      "sha256": "d0925bb6521101e7d9f2bf01a6c20b7d99faa4b14f7c5b15eb984a9c919c2ec5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/europe/",
+      "file": "th/news/tag/europe/index.html",
+      "sha256": "2c0d0f11d976e11703ca240ad1132eb61424cad5e12bea81d4eba560a38a08f3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/ev-buying/",
+      "file": "th/news/tag/ev-buying/index.html",
+      "sha256": "d001f6aa9ea83e50beaebe942a3a760735809c35474a669c46817d39d6de0052",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/export-spec/",
+      "file": "th/news/tag/export-spec/index.html",
+      "sha256": "58c415a1240ad8ac3260d6efacda2c3b993974bcbe22bbfc3d1dc2a25596d25f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/family-suv/",
+      "file": "th/news/tag/family-suv/index.html",
+      "sha256": "2ddaf2380b6c9a2b4e4b3a06cb062e9b7b0dacefaaaea23d94824e8be396ce59",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/global-market/",
+      "file": "th/news/tag/global-market/index.html",
+      "sha256": "d191d2ae27f010864697afc5487981cad9d0709923e7f53a06668a934b21f63d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/homologation/",
+      "file": "th/news/tag/homologation/index.html",
+      "sha256": "f1752c8e7a1c7ff630b1be34bd6b3e452fff0081131e2d937034bc43a27fb9e6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/import/",
+      "file": "th/news/tag/import/index.html",
+      "sha256": "bb8de7057bc32258e945a8cdc2f7f3dd57db144fa37c364dedd000a2a14cff34",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/market-scope/",
+      "file": "th/news/tag/market-scope/index.html",
+      "sha256": "e0fa0017df67618b79729d80a0e191eaadb1f5db75563188524cc85719e8f2de",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/market-specific/",
+      "file": "th/news/tag/market-specific/index.html",
+      "sha256": "37655537297dac468064bcfe42679470bc21c618efb4cdc4b549676bab6e7a62",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/mg/",
+      "file": "th/news/tag/mg/index.html",
+      "sha256": "2c25d3911dc0e15513a1786e44d5bac86b85b8fad28bf64ebfb8733155835551",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/mg4/",
+      "file": "th/news/tag/mg4/index.html",
+      "sha256": "8c65e4c43c52225d90f9b019d85adab5b2ac0fac9a459305b44e741860a875ed",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/phev/",
+      "file": "th/news/tag/phev/index.html",
+      "sha256": "c11ffb7b6cf669c998a1874fdc9f8a4d1386031ee9b32fe8cd5d7db51c220bf8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/range/",
+      "file": "th/news/tag/range/index.html",
+      "sha256": "257cebadea8e6452d19943dfe0ee336761435a720d5abcbe3f1adc00829b2404",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/test-cycle/",
+      "file": "th/news/tag/test-cycle/index.html",
+      "sha256": "10827fd771bfe43cb574b149f92c757c75cfad4242e7a611555a383b4b7268fc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/tiggo-8-pro/",
+      "file": "th/news/tag/tiggo-8-pro/index.html",
+      "sha256": "17a4ea113132618d3ceb18899cbdb0c508bb3189decd68ef5875a89956c6bc24",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/uk/",
+      "file": "th/news/tag/uk/index.html",
+      "sha256": "b74fb491002f80a9864c037983de66f793d790cb46795350902c6db60f8bd839",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/us/",
+      "file": "th/news/tag/us/index.html",
+      "sha256": "30204c937e6ef997e4c927e503e6a6e8b5d88f61c03de39e7698b90fc692dc18",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/news/tag/wltp/",
+      "file": "th/news/tag/wltp/index.html",
+      "sha256": "e41c1ae7b48ef7686e6d786279f5634d4383d8128a9c83f4d635587a0418fbc5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/privacy-policy/",
+      "file": "th/privacy-policy/index.html",
+      "sha256": "94868d30a5b40f72d2d326bdbb98a02fb9c0c2c556360680567d329f6a68970b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/sources-methodology/",
+      "file": "th/sources-methodology/index.html",
+      "sha256": "43a62c1005c4b25ecd612452740501d18386f8bd844e132d77bb9cb2e93f0d35",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/terms-of-use/",
+      "file": "th/terms-of-use/index.html",
+      "sha256": "b7416f26f277fb07a6fabd00bee166ae11929fc7475af2f7112bf357236c6482",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin/",
+      "file": "th/vehicles/byd-dolphin/index.html",
+      "sha256": "4244ffefec5a38a336bcfad932fb3f8085b15da66b94743a5480da8ba0c77917",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "th/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "53538e7cbd4bba8c93cc4a49887afb4108918f490d03856546f51311bf471b8d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "af4e12cc68ebc843ee6cfbe4697ba2653773d9f405f3c51053b58ffa564f5ee8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "th/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "ce4c3813a1df934498bb2b6c92ef7275a753b62fa6dd325ebad924e03df38796",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/",
+      "file": "th/vehicles/index.html",
+      "sha256": "584d6213ed2d295d1315c5f6363ad1ef4ed5fcea6a0f04dc043f892fec6c8534",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/mg4-ev/",
+      "file": "th/vehicles/mg4-ev/index.html",
+      "sha256": "2e22148c89e7a5954ba7947d001d4993a6d302f76b6bf3f36e497efba55f8e42",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/th/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "th/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "dade117a791cee0d0e0b565ce78339f51ad2bb23e68ed50a0b495307d5861d21",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin/",
+      "file": "vehicles/byd-dolphin/index.html",
+      "sha256": "2ae874f60c920d1d65b254bc96c11ad5f4020e3963d3f5a42ce9ade7974ef714",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "f5f2f448ab17a6981afc06254d24af2fb847b5c5008a77b75c0d8298f58d140a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "73c27eca3dd8b93e652e1bf73ba0eb9c55a2e95338c4d9e6c4dd59e592111c0e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "2362de0802b3786e531399ed8ff76282c9844183baf7f10b04811edae96b35a3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/",
+      "file": "vehicles/index.html",
+      "sha256": "80464ab4167d8ec32aaa869d6664c6bfbcbe340a7dfdba76fe4a761a3c32d2d3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/mg4-ev/",
+      "file": "vehicles/mg4-ev/index.html",
+      "sha256": "4798b46c033ae66b871f6ccc425911aacef69b84d6555f3bb6286ed0da44c68c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "8cbb1494ca36cf89e7881de4c9a7e7eab5b20d96140bd05c09852e584b5aab17",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/about-us/",
+      "file": "vi/about-us/index.html",
+      "sha256": "deabe2dbf68d88bcca060bf13ce316e217457137908e226f91f8476ce8ae0553",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/ai-content-policy/",
+      "file": "vi/ai-content-policy/index.html",
+      "sha256": "85c820cebc664a669cd32654afa0d3efc7494236e1db1a050065468d0813cec6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/author/autobridge_admin/",
+      "file": "vi/author/autobridge_admin/index.html",
+      "sha256": "a3c4b781c9702d6a4fc0688f113c6cf540f3d9c46353bfb023532ed872c68829",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/export-spec-trap/",
+      "file": "vi/buyer-guides/export-spec-trap/index.html",
+      "sha256": "642dc2896a879016fc2818d17643f0c96e428b58ea0244d7d2a6996ab6b99ded",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/import-documents-checklist/",
+      "file": "vi/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "bf825ff0f364289d280c04e5808cd10dd287c3fcd85e813eb8dc523123827213",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/",
+      "file": "vi/buyer-guides/index.html",
+      "sha256": "b8dcccfcd99a03401c938f9cf6776aa40ddf35b485bfb53904f21c536220280d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "vi/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "90cc84261fb90105ed37f1115e824b58f02f563e695701b5943226637736564d",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/buyer-guides/wltp-vs-cltc/",
+      "file": "vi/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "62fd732fc27d354902f9f2dd587c0dc4e1d2a164606b70976f04132a336557bd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/contact/",
+      "file": "vi/contact/index.html",
+      "sha256": "feec8a8980a98161915615d5a8628cb3201101998ed0db598ddadf9d564176bc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/corrections-policy/",
+      "file": "vi/corrections-policy/index.html",
+      "sha256": "1759c875e945da810b8f456fff9268ea2505bdccedb606cfb475c70bb34c902e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/editorial-policy/",
+      "file": "vi/editorial-policy/index.html",
+      "sha256": "5fe9c35316a071790ef7ff3d09fc800379ca03c8919032ab709932be8c437cc9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "vi/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "2f7f788b32cc04db2e3ed20ea5857cce7946c9995bd4296f443b7081ef2da546",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "vi/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "97ea35f658ae5763b6296c519ab0345f94dcdf82169c3f2d39973e07118dd1c3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/image-credits/",
+      "file": "vi/image-credits/index.html",
+      "sha256": "ba951c6ca3ea3818e5485ec014d0b9bd6e0d8bf524310611ee8493279b5b0d4e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/",
+      "file": "vi/index.html",
+      "sha256": "a84d7a8a5a768e357544f5ac883938a84fb4b875df4e571d92c152ee4030db4b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/buyer-guides/buying-guides/",
+      "file": "vi/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "8c5a920ace6dd19c1fba603f543c54227b5174b3b019682e7e0e553d3ba3373f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/buyer-guides/ev-guides/",
+      "file": "vi/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "f54757436d80d925f40ff45d9fe2e813ee2a548453ef7f30d622320d4a8bbdf9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/buyer-guides/import-export-guides/",
+      "file": "vi/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "32b4dba85d9842367be3d042c12f21bf72142c27ceeec465ed99d02751500274",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/news/",
+      "file": "vi/news/category/news/index.html",
+      "sha256": "92cffa6f6a82772029de03cbc00b4a1d541f4e73db9a7f66a0bd91e00656d1da",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/vehicles/electric-vehicles/",
+      "file": "vi/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "e68a99c06ebefebf32d2660ad68d304fe168e47d1ef22f53d9c67fc9638803d5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/category/vehicles/hybrid-phev/",
+      "file": "vi/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "ebd904d582de8781274e340ada8a3779cb38855918a0cc6a433233bae580ce14",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "vi/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "09b6f58b8959635890cc327183c19c19c5fa7d7b7fa72d7e68765a250096bef6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/",
+      "file": "vi/news/index.html",
+      "sha256": "be4e98e00f317f3d5398147e9415a593fbe1c44aeb06e14a45a730f0ce4f3917",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/byd/",
+      "file": "vi/news/tag/byd/index.html",
+      "sha256": "cf5471f7cec0a123ca219bccec687d9ea74e81f5795374e33ff32a6bf6043e84",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/chery/",
+      "file": "vi/news/tag/chery/index.html",
+      "sha256": "c2a33884aa707474ee872bc99c74f4423884227348675d5ae4dddeb19e2efccb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/cltc/",
+      "file": "vi/news/tag/cltc/index.html",
+      "sha256": "0efdcfeab897ec46406b860362e5281ab0111d68f760501d9f5372f7de4e4fb7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/customs/",
+      "file": "vi/news/tag/customs/index.html",
+      "sha256": "9e52357c28b6adbf4c96fc446fcbd9664158b1eaa22b12421424c37e187109aa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/dolphin/",
+      "file": "vi/news/tag/dolphin/index.html",
+      "sha256": "96fa9657040a683d4a50ff172a11d49c7b5fa4ea5535a201dccd374601ddbafb",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/electric-vehicle/",
+      "file": "vi/news/tag/electric-vehicle/index.html",
+      "sha256": "0fd84969ccc3f14c13055d37b4093ff7a2e74210b4357ede2958f991954742a1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/europe/",
+      "file": "vi/news/tag/europe/index.html",
+      "sha256": "37af8a5855e28645606232c20fe925c3a67187f1e67f8032ce86e2a0476daa8c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/ev-buying/",
+      "file": "vi/news/tag/ev-buying/index.html",
+      "sha256": "39981d270933a7e8ac97b75d154b1ae85cb19983449a154512376cea1fd82977",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/export-spec/",
+      "file": "vi/news/tag/export-spec/index.html",
+      "sha256": "eb350eb5cc21f90c7f4e9f99085fed79215cb912463bd69880772d2be894ddc6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/family-suv/",
+      "file": "vi/news/tag/family-suv/index.html",
+      "sha256": "3e3253ae6486cd6fa1dfed84c15e48ad29cf2c39b7ce1fede31143e126b76323",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/global-market/",
+      "file": "vi/news/tag/global-market/index.html",
+      "sha256": "ab566c6cbed8cd6a16ad6c2dab3efd50f5123f63591cfa869d0ea6e106756a56",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/homologation/",
+      "file": "vi/news/tag/homologation/index.html",
+      "sha256": "80471fac852d975d9bfc1933f38d4598939a95e6b9340a1db318b85a8984b3b5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/import/",
+      "file": "vi/news/tag/import/index.html",
+      "sha256": "3d7b5f453e73630fc0bf75a9f5f01ab362be71987c2bb60ba04f6ff462065c1e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/market-scope/",
+      "file": "vi/news/tag/market-scope/index.html",
+      "sha256": "bf6b23988162b6f786a468cb689fd3bc03081d450eccdfb60cca926aa94eb2db",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/market-specific/",
+      "file": "vi/news/tag/market-specific/index.html",
+      "sha256": "164268638fe2f9f2b655d052059036ea8015455128b98c04de57cf9f6c7d946c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/mg/",
+      "file": "vi/news/tag/mg/index.html",
+      "sha256": "e9b310ff571cd676e10c6b53b259e2314a3ebe1f0ba68ec6d40cda4295216431",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/mg4/",
+      "file": "vi/news/tag/mg4/index.html",
+      "sha256": "25d90b1f25e360f22688415d02a9f11ed76aeff22f0573cb898ce4eac44d88b2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/phev/",
+      "file": "vi/news/tag/phev/index.html",
+      "sha256": "c037be95000bc595106e5586c7fcaa3a4842ec467974a4b10528111b40983b76",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/range/",
+      "file": "vi/news/tag/range/index.html",
+      "sha256": "264f7ef115ee5a2f89ef50aa18d92e3401fbc532a4e5127fa408a01b075d16b8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/test-cycle/",
+      "file": "vi/news/tag/test-cycle/index.html",
+      "sha256": "422662a7479fb43b9f9fa039d5ecbcf6f813460a6144d20d464b095e95812d82",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/tiggo-8-pro/",
+      "file": "vi/news/tag/tiggo-8-pro/index.html",
+      "sha256": "40870dad8b8b8e82ee3a0b2809bf5c3a8fbc7dcb3321c2a7fe71568399355dbc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/uk/",
+      "file": "vi/news/tag/uk/index.html",
+      "sha256": "c87093b11a3f6f2d1302e10a1b9f8ff444995157a35a63739165f2c69b70205f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/us/",
+      "file": "vi/news/tag/us/index.html",
+      "sha256": "38eb54a9edf5a13737a0f6d538650093553a97da7a390adabc2ebd66e01848da",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/news/tag/wltp/",
+      "file": "vi/news/tag/wltp/index.html",
+      "sha256": "c73fea411d7a4d013a3fec2247adb9ac63618fdbfb89df08dbb2500f3f569e26",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/privacy-policy/",
+      "file": "vi/privacy-policy/index.html",
+      "sha256": "2c1048397649f5d36bdad2f3126a6606e53f5f58f01fb56a4b4b312a697fbb4c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/sources-methodology/",
+      "file": "vi/sources-methodology/index.html",
+      "sha256": "a173111dfe7cfce374811c67d81fa8b582fdad96ea464b12a9ed7f56b6a7d649",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/terms-of-use/",
+      "file": "vi/terms-of-use/index.html",
+      "sha256": "338151adeedfacb9ba567984aa927e01b265bfde06b810ef19334d9745e82f51",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin/",
+      "file": "vi/vehicles/byd-dolphin/index.html",
+      "sha256": "6b75de6b9f6e3920a6e738b34ec5dadd87d091849741bfe81e54c554e520fcc3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "vi/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "0675145662d85437ac963ffd462221e47880bde94b4514ae3393e2d6620c94fc",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "79899bd793567f6cf86f3c5b70b60b6c80dc4f5a41a67ec57480b9e7a7a12245",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "vi/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "e13d8ea203c5080742504940adfe84786faed1eb43789051ab4a909a459a4860",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/",
+      "file": "vi/vehicles/index.html",
+      "sha256": "ef551c75362b0509e2d3650c87b56bba5801c607172cec8e8eea5dc8a3c77430",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/mg4-ev/",
+      "file": "vi/vehicles/mg4-ev/index.html",
+      "sha256": "d2d83c7b7bfec5bc04da2a1a65d49f9e7c17162fc5e77feee616bc50e37d5975",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/vi/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "vi/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "3c060d15e713c10be3e6b949ea27548f5869b0b7a3490c91c64c5747e1b2417f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/about-us/",
+      "file": "zh/about-us/index.html",
+      "sha256": "64406953ec890b79bd0b6f1d118c1534e0bb112abfd7b0342d06dad6f4edc7d1",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/ai-content-policy/",
+      "file": "zh/ai-content-policy/index.html",
+      "sha256": "b08673ee05b267a7fc259e8076a80696e5c04651f7cd52fc0531204eb165256a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/author/autobridge_admin/",
+      "file": "zh/author/autobridge_admin/index.html",
+      "sha256": "151eb987b8549682ed0f2174eba75e83131e8dea2ff89601bb36b81c791a7bd3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/export-spec-trap/",
+      "file": "zh/buyer-guides/export-spec-trap/index.html",
+      "sha256": "d4e1cc2de4b1954b27436928136ca6896b26bd02db0b4a876c7669207a640ae2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/import-documents-checklist/",
+      "file": "zh/buyer-guides/import-documents-checklist/index.html",
+      "sha256": "db793298f6817bf08db8acd90b9bbec6568bcf64db69b2307696722392367b9c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/",
+      "file": "zh/buyer-guides/index.html",
+      "sha256": "2a6c4da5f05062fd849b6edea5b3de1e45483a4a5aa91a033b617e93372ffbe4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
+      "file": "zh/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
+      "sha256": "78101e027b336db7b8cd154ac5c435036e1cf0713adc5eda71c5a49e4e0e9d68",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/buyer-guides/wltp-vs-cltc/",
+      "file": "zh/buyer-guides/wltp-vs-cltc/index.html",
+      "sha256": "bf65c4511ef8c66e8016946e129c2112e39d6626dc31e847b913ac336300f7aa",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/contact/",
+      "file": "zh/contact/index.html",
+      "sha256": "cc3fe9a418a1bb159b00972cc0ef8ccc954902cd1c554c4267a09b692d905aa5",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/corrections-policy/",
+      "file": "zh/corrections-policy/index.html",
+      "sha256": "4c7185097028dc48ec2fde5784179dc66fe979f42948ceb20036eb9abea627a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/editorial-policy/",
+      "file": "zh/editorial-policy/index.html",
+      "sha256": "7d9760507c62008dae1a3a13637d22e367386ab919e0e0a7fa03026fa2cf02af",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "file": "zh/guides/france-ev-subsidy-tvv-ademe-list-check.html",
+      "sha256": "242b738db7e6c6dcd60ece3344ade3295a5bca27fa15687c4916d3e9e2bf6a66",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "file": "zh/guides/nsw-apartment-ev-charging-before-deposit.html",
+      "sha256": "4abeaac3205e0bdfebf5f61e1013b7d519684bcb4992967c7f01626661803b09",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/image-credits/",
+      "file": "zh/image-credits/index.html",
+      "sha256": "92c4dc46d676b8a5bafa69911dd1e5d1ff4b6fb18571000aa220e09df11e0616",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/",
+      "file": "zh/index.html",
+      "sha256": "43aa2939e5e6df8f6f3200242bfc9f62c1b5464e2d05edb6fc99999240df94f9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/buyer-guides/buying-guides/",
+      "file": "zh/news/category/buyer-guides/buying-guides/index.html",
+      "sha256": "0d57da6b6292eb4fac17a0639b9d23992afb9b2c57de971fb0b6d37eff0cba01",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/buyer-guides/ev-guides/",
+      "file": "zh/news/category/buyer-guides/ev-guides/index.html",
+      "sha256": "378aaf2a4e200f89a4cf58319858744586feb3f7bf465a4b4cef3e8e1c4556e2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/buyer-guides/import-export-guides/",
+      "file": "zh/news/category/buyer-guides/import-export-guides/index.html",
+      "sha256": "ae1f9fc280e5e04098b917965e14fcedfe87225334e71c8a6df8818a5af6a6a6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/news/",
+      "file": "zh/news/category/news/index.html",
+      "sha256": "af96fd29240db09d19692eba3ae4c5bac04e7c1b9fbe569522b8481512ff836e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/vehicles/electric-vehicles/",
+      "file": "zh/news/category/vehicles/electric-vehicles/index.html",
+      "sha256": "4c5c1d2c1fb90bb5250eca3a3eef4e6395de1989e2601b41d6fb159b4a29c849",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/category/vehicles/hybrid-phev/",
+      "file": "zh/news/category/vehicles/hybrid-phev/index.html",
+      "sha256": "9f385734a75f4053bd8b495b0fb4d287a0770197a84f8793343af987c6ba749f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
+      "file": "zh/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
+      "sha256": "2a055aba1ddf49718b4852c0d5a1375855bde8ea6aa876c3d76a8ad9583ec50b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/",
+      "file": "zh/news/index.html",
+      "sha256": "16cd716e53f965a2a540cfd28bb2a4f12bd9ca1ef98d52fb0fb0416917c0e72a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/byd/",
+      "file": "zh/news/tag/byd/index.html",
+      "sha256": "0c6546c71acac62aaf761fb28c14c75a1698e10b6c4d90ea3d0bb44ef8c794d8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/chery/",
+      "file": "zh/news/tag/chery/index.html",
+      "sha256": "817e7f0df561e52234ec6d59377e49b6a80cf58cad95452e9f5defc5dc93a85f",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/cltc/",
+      "file": "zh/news/tag/cltc/index.html",
+      "sha256": "214a9f2054b47ca09110584f4f963970f7267a9d81928eb73ab8f49de9b91ebd",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/customs/",
+      "file": "zh/news/tag/customs/index.html",
+      "sha256": "b2da85fced0657427a609e924fd18e92f36cf06bd923be3f8e5a3884da9031f6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/dolphin/",
+      "file": "zh/news/tag/dolphin/index.html",
+      "sha256": "a8e13b308d647db626db6e42e87c444c7c646aa42f67ff28000712f059f7fd59",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/electric-vehicle/",
+      "file": "zh/news/tag/electric-vehicle/index.html",
+      "sha256": "1a64e9fd9af1b0c3532383e8f9009074fa239cd09b02de1fb24ed281f5f2aebf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/europe/",
+      "file": "zh/news/tag/europe/index.html",
+      "sha256": "eb150b9a0859e2850f379402cd8cd4e2863ed2d7ccd301e7e22012062634230a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/ev-buying/",
+      "file": "zh/news/tag/ev-buying/index.html",
+      "sha256": "47b8f652e063940e829e226e8107be666196a02760ec344c16d2b77b7802b9ab",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/export-spec/",
+      "file": "zh/news/tag/export-spec/index.html",
+      "sha256": "1652244fa3a5094457204e9adcb297b49a5de361bf59f0636325730c140738c2",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/family-suv/",
+      "file": "zh/news/tag/family-suv/index.html",
+      "sha256": "23f549da8ec2bcc6d2ae795a680ed753dcf654cde3c6a0a4e70c2971cc83d38a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/global-market/",
+      "file": "zh/news/tag/global-market/index.html",
+      "sha256": "ca8324ffb59d2958cadadf9ca96ba635ecc4b6a69d3816c9e62f73e5f7ed8970",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/homologation/",
+      "file": "zh/news/tag/homologation/index.html",
+      "sha256": "1417170df67ead53a62afd7e98dcba9ed31d8f22dd24b50ebb01681ebd318292",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/import/",
+      "file": "zh/news/tag/import/index.html",
+      "sha256": "ee8fe64c1105df71040aa4acb6d31b363ba77ebe02dc5a3ec5835f2ab422587b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/market-scope/",
+      "file": "zh/news/tag/market-scope/index.html",
+      "sha256": "ef543387e56ef9cb52e5364b93aeb35580a16a7d9ef5b249eb02f4f8ad1b4a3c",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/market-specific/",
+      "file": "zh/news/tag/market-specific/index.html",
+      "sha256": "562675eec10f3d14c9e66a5b070ad729314145b358031dac1c18dadaf9c00c53",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/mg/",
+      "file": "zh/news/tag/mg/index.html",
+      "sha256": "decc70462f271ca35c16e788252d45f2d83b0353619d15046fef2f231849af30",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/mg4/",
+      "file": "zh/news/tag/mg4/index.html",
+      "sha256": "4f0a0dc4fe8e1d81201d1b2919a9b665bed8318cfaff3451193d99d8d8ef9286",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/phev/",
+      "file": "zh/news/tag/phev/index.html",
+      "sha256": "2054930b1ab8a0bab390d2ac8ce0f8162834652638d09cd4db344e516a450e29",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/range/",
+      "file": "zh/news/tag/range/index.html",
+      "sha256": "c9ae867d3301be0a3d988988c35ad18e57de709cd95ef150cb8ad03338cc9ee4",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/test-cycle/",
+      "file": "zh/news/tag/test-cycle/index.html",
+      "sha256": "0b20714fe728bdd8853af7931b61f74245f75d4fbf4dbaae90222c82d3fb0fe3",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/tiggo-8-pro/",
+      "file": "zh/news/tag/tiggo-8-pro/index.html",
+      "sha256": "778462b82e4104dfdfa6be5259acbc4950b9f6f1e977e81b18b86c74fe9b29bf",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/uk/",
+      "file": "zh/news/tag/uk/index.html",
+      "sha256": "188732d8e7c36cec2efd6ead9ee4de038509f5a277d4fac3f11f43d0804323ab",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/us/",
+      "file": "zh/news/tag/us/index.html",
+      "sha256": "8d7f6d69e4f3f9b6b8a2b92cdfb358df8cdc8cc4bfd30af13f5ff9a440706c53",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/news/tag/wltp/",
+      "file": "zh/news/tag/wltp/index.html",
+      "sha256": "b102511ef30a157de232e58e519f26a04cf5c727c4e7c0a6477a7ed844cc02b7",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/privacy-policy/",
+      "file": "zh/privacy-policy/index.html",
+      "sha256": "a2bff2e91186246875641fe60061b30cfb086ab5433f871f4b7db38ef971a621",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/sources-methodology/",
+      "file": "zh/sources-methodology/index.html",
+      "sha256": "126d9552c9854fd67839df1d26f5500eb1e1a25644b924561345c15e6d2361e9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/terms-of-use/",
+      "file": "zh/terms-of-use/index.html",
+      "sha256": "48583641147cae0d007db75d0d088a26b61c830d5a2662d3f473754bceaf5108",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin/",
+      "file": "zh/vehicles/byd-dolphin/index.html",
+      "sha256": "69d1e4f9720418543610f438fc405c6717fbe8860adcdbd0033c4d18f1f09900",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin-global-search-2026.html",
+      "file": "zh/vehicles/byd-dolphin-global-search-2026.html",
+      "sha256": "2a3a159a0f218dbeebc25d57043a2b654c1ed18726e3c26c4fdf9279e60ad241",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
+      "file": "zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
+      "sha256": "761877abcf93b0b6d5220dfcca2f5ac3575028937a1282573ffa7f3f92d471c9",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/chery-tiggo-8-pro-phev/",
+      "file": "zh/vehicles/chery-tiggo-8-pro-phev/index.html",
+      "sha256": "9b05760194c14d5c620b04a0cee5d5083df475fb4ecc57542f03a5e51d17a11b",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/",
+      "file": "zh/vehicles/index.html",
+      "sha256": "c567fa7794cfeaa0e15f413bd3a1c5f5e5d02317dea7f4044210357b87cc52f6",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/mg4-ev/",
+      "file": "zh/vehicles/mg4-ev/index.html",
+      "sha256": "1448f96ba4cfd00e66218d89968ba59f0f122b2fd479f8b9437b65e85f21388a",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "file": "zh/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
+      "sha256": "8e2903f14cd9eebd8f74437cf6494d68c4fe28776e99e5e9648d102821e763f8",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/search.html",
+      "file": "search.html",
+      "sha256": "e96406eceb6c1738f8b40e2b42c841213a4189ed7eb94ab72db902f9e80b5e9e",
+      "status": 200
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh-cn/",
+      "file": "zh-cn/index.html",
+      "sha256": "fb04c2fdfdc13367e6bc0f3348f5542d2bb181ddc2b901f26875b2b3e01e9791",
+      "status": "alias"
+    },
+    {
+      "url": "https://www.autobridgeexport.com/zh-cn/contact/",
+      "file": "zh-cn/contact/index.html",
+      "sha256": "f1030f5370f24d17d8ed70bc7f0fe509a077a15b32a699b90a0c4ac7f7043128",
+      "status": "alias"
+    },
+    {
+      "url": "https://www.autobridgeexport.com/wordpress-preview.html",
+      "file": "wordpress-preview.html",
+      "sha256": "a4807faf625312eb543dfcdc570ea355e7a920be177c2c0226f5bd71e0214656",
+      "status": "notice"
+    }
+  ],
+  "member_count": 5077,
+  "candidate_commit_note": "No authoritative source-repo commit bound; evidence commit not used to infer source. Snapshot content fingerprint tree 9a1c1ab5bafe7e2c68820ad6e59530def02c0383."
+}
