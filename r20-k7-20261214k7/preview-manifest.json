@@ -4530,5 +4530,7 @@
     }
   ],
   "member_count": 5077,
-  "candidate_commit_note": "No authoritative source-repo commit bound; evidence commit not used to infer source. Snapshot content fingerprint tree 9a1c1ab5bafe7e2c68820ad6e59530def02c0383."
+  "candidate_commit_note": "No authoritative source-repo commit bound; evidence commit not used to infer source. Snapshot content fingerprint tree 9a1c1ab5bafe7e2c68820ad6e59530def02c0383.",
+  "preview_commit": "68319377e830de7300faad5132982be560499166",
+  "preview_commit_note": "First snapshot commit; this manifest backfill is a second allowlisted commit."
 }
