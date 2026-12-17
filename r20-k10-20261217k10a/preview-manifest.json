@@ -4530,5 +4530,6 @@
       "sha256": "bcc296232bc2a4060d8a8e3aca52cea96261023376d5672fafa40a09c947ba50",
       "status": "notice"
     }
-  ]
+  ],
+  "snapshot_commit": "127b7d650955f87bcf2773615c1f4619d752a187"
 }
