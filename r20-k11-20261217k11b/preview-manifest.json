@@ -1,7 +1,7 @@
 {
   "preview": "AutoBridge R20 clean WordPress static snapshot",
   "candidate": "AutoBridge-R20-k11-candidate-20261217",
-  "candidate_zip_sha256": "680e4e255e9b66cb9caca4e4a81c58e67e5ec5ac1284b08be5f01128f245bc24",
+  "candidate_zip_sha256": "a119689791684098da62eeab7486f808e7c01e379da83217a864ab719aa8f012",
   "candidate_commit": "",
   "snapshot_dir": "r20-k11-20261217k11b",
   "publish_prefix": "/autobridge-wp-r20-preview/r20-k11-20261217k11b",
@@ -443,13 +443,13 @@
     {
       "url": "https://www.autobridgeexport.com/ar/buyer-guides/export-spec-trap/",
       "file": "ar/buyer-guides/export-spec-trap/index.html",
-      "sha256": "ed6bdd824d18ae33aa0676b76d0cd7afbede9c7ba30b1fd19cf9983ef5827f84",
+      "sha256": "3914ed26372ebfbaba06c937e0b8c16b4e7c6bad9993c106d124ef48ffd4445e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/buyer-guides/import-documents-checklist/",
       "file": "ar/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "9ef4225cf5fafdb2a12ba83ff33a8fc87f01b108c9efebcf8003aafcb9e6125c",
+      "sha256": "5c538e560f6b9634157e5467ad9db97ab8e1d78d01807ba85154ad2b0c9969cf",
       "status": 200
     },
     {
@@ -461,19 +461,19 @@
     {
       "url": "https://www.autobridgeexport.com/ar/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "ar/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "868d9e564cf1e4d9f5bed9ac27985ee3dcbb26c8ab06e4df0d5d3b0290430392",
+      "sha256": "2b66ac712951acbc688ab3e2ceab31498b0583f1e09d13966152c6c5ef53d4eb",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/buyer-guides/wltp-vs-cltc/",
       "file": "ar/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "481fb28ecd1dea3862c11a0ef5a1c3ac41731ff14c91398874da30aed967ebac",
+      "sha256": "9a901d0c9911b767784ea85accfbb81f24051d096de158b31a441f895b56b813",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/contact/",
       "file": "ar/contact/index.html",
-      "sha256": "399ffe1b33451f31b3b1eb69b937e6adccb8cfeffac4562d0c34a0281b172d48",
+      "sha256": "4d3191c6a57b2da9172d8e2bde0c5f0ee650bac9d444250702e812d96aa019d2",
       "status": 200
     },
     {
@@ -491,13 +491,13 @@
     {
       "url": "https://www.autobridgeexport.com/ar/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "ar/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "ce0d2a7813d25595392b9938832f3a6aa5d54b347b7932ae928e1f0b36919534",
+      "sha256": "e7a2c41892a88af6f74a90e02ba5c3c898dfaf6eb3defe164e5c44af96844b44",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "ar/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "1b54ed001e0037fc60360a2a55603265e52d9c5caa46ed7914a512713a3c65bd",
+      "sha256": "2efc1d0f26dc771673ef8dec371b3261dfbb1a8d983dea7af1ae3e8a14f6fec0",
       "status": 200
     },
     {
@@ -509,7 +509,7 @@
     {
       "url": "https://www.autobridgeexport.com/ar/",
       "file": "ar/index.html",
-      "sha256": "d5dff10f9d0dedb8342152ce04513a43fa001c5e0a1254e8b8880cfb8e0609e5",
+      "sha256": "e399332a3adcf4f9a3b6121fd296e81dabe3c7ec97f3500b58ccc575b777e8de",
       "status": 200
     },
     {
@@ -551,7 +551,7 @@
     {
       "url": "https://www.autobridgeexport.com/ar/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "ar/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "0c7e2b18155d4b6fd1d5206f70a4547a4570e1844b4b297b95100f54e616a8e6",
+      "sha256": "e95799d00a54da48e4f587eed62fbe49322620fcdde08ba6cbf64ac18fdd424f",
       "status": 200
     },
     {
@@ -725,25 +725,25 @@
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin/",
       "file": "ar/vehicles/byd-dolphin/index.html",
-      "sha256": "0a31430bff35043e8235888863b457e3a86a32f682d8ac835e30a68a5060f267",
+      "sha256": "03bb5b86171221fa43b770ad7565de1d682b1288468a84a7fb2f7c8a20fe6020",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/byd-dolphin-global-search-2026.html",
       "file": "ar/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "d915cfb5e862151dca98e24bc7712b526d631d2ba5e4c200646fd43c0d06199a",
+      "sha256": "e23a83c1bf20027ff9a5f8adb46c218aa881278de1f55101af51a666c255efb1",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "ar/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "c93523e847d6a2001d7ba9b81af9e7f0baeb1d1ff06465358591571494d0adaa",
+      "sha256": "34cfe3756849799a615195d2af565a55ea2bbb98fedb920462567ba7436d46f0",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/chery-tiggo-8-pro-phev/",
       "file": "ar/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "5e1228a7325f461c0e7d17c231dd1f467c1d26df6982bdb5554e745900dfd72c",
+      "sha256": "59419ba2fd47d0b5f9d61a7596ed70b287c808b41e398209c094a94f42f30994",
       "status": 200
     },
     {
@@ -755,13 +755,13 @@
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/mg4-ev/",
       "file": "ar/vehicles/mg4-ev/index.html",
-      "sha256": "24f2c686a8c4fd80e3ce43fd680de99df80c386f08a4156916acb8a4060cf2d9",
+      "sha256": "e01315d9c7e148fa91e8384658ef4597c6807e35488b479b8c0385660a809281",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "ar/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "96d4e03347f9b6bdf9265234a3ac67847110a0686f6254180df5034c5e2870a1",
+      "sha256": "3bf6b583132ee0177f42e7a35a1192231f8835d624451155ef68866fbf796701",
       "status": 200
     },
     {
@@ -773,13 +773,13 @@
     {
       "url": "https://www.autobridgeexport.com/buyer-guides/export-spec-trap/",
       "file": "buyer-guides/export-spec-trap/index.html",
-      "sha256": "929e1584fcc3e6542072b6cb9102365424588de4c4aca445ca5852277ced7e58",
+      "sha256": "ab49fe38ef5b798281bb4c5f35b653d2092d7a4583388330bb893e7b92c31f14",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/buyer-guides/import-documents-checklist/",
       "file": "buyer-guides/import-documents-checklist/index.html",
-      "sha256": "2204c0f464eafe8c93213f8b58bf49041406dbea8ba519ee2908b36f84751154",
+      "sha256": "cd5250ec975032df75188a7f0cf05d353e664339c2c2bda2d5d9537389a48456",
       "status": 200
     },
     {
@@ -791,19 +791,19 @@
     {
       "url": "https://www.autobridgeexport.com/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "98e31b2f1c0acae965e095b39be22258d035a28286bdf9855ff19b4d36ea3434",
+      "sha256": "190d6bc34bb0d71962f8c63550001517d4ceb045cf5d7446617d64b423108e48",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/buyer-guides/wltp-vs-cltc/",
       "file": "buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "e9ac555bc6e261986b03def80ab953314f8bf21806bd2c09f6471baaae09d286",
+      "sha256": "05302022f9a8dc3082b65631212eb884573b3a2c55968ce19767038718cd0fb5",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/contact/",
       "file": "contact/index.html",
-      "sha256": "699c8349f58a872d7ad4dad97ee562967c2d494536d3efb097ea4e33bc8de235",
+      "sha256": "5c5c634d69491db69cd209ae0bf7c38d5b69767604953d84284c0c5141f65738",
       "status": 200
     },
     {
@@ -833,13 +833,13 @@
     {
       "url": "https://www.autobridgeexport.com/de/buyer-guides/export-spec-trap/",
       "file": "de/buyer-guides/export-spec-trap/index.html",
-      "sha256": "fabc8d5ed7aee4a70a8dc49bf0a192d8c0bc48af3db3b77c24c14d288082444c",
+      "sha256": "37d08e7ff6473784663ceb99a3986ff21ff07a7c2cda99c13c2ff39c79b37436",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/buyer-guides/import-documents-checklist/",
       "file": "de/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "79b3e54669a7bdc4e9bdfe07a0ce65f5cb4789d5873c8603a571ba0db30b4d9a",
+      "sha256": "7327c4e6211e11cd19d556532ee6c01781f9b26cb02ed74719c6516f978fff1a",
       "status": 200
     },
     {
@@ -851,19 +851,19 @@
     {
       "url": "https://www.autobridgeexport.com/de/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "de/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "ca7ac991fc52bf6388d3e9bcb11641b6dbdeb69b71f219f304ce5edaacdb804e",
+      "sha256": "8cce96505cbb6b3cffb37f9131ede0d16dce7e4699502dc3d4a536d1113ee13f",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/buyer-guides/wltp-vs-cltc/",
       "file": "de/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "f05a34550fabe0487c218504fa20020792b236a4673d1afe677169a24e329277",
+      "sha256": "7539e3b4a87dfcf38676c6fafccf8b95aba23bc7ec3cd9e4e33925801508d2f0",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/contact/",
       "file": "de/contact/index.html",
-      "sha256": "ced54d0c69565d04e28ba90d41ee515c5374b3107fb6480a84172700fc146c8d",
+      "sha256": "9cbb42364949a46a53c9dbab4d635092a01f5c52d68db3c1e89da352d53cd97c",
       "status": 200
     },
     {
@@ -881,13 +881,13 @@
     {
       "url": "https://www.autobridgeexport.com/de/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "de/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "922fff1d85c1a1fe7f24856de542fe9aa4edb2c103a463d9ded44cacc4cdb329",
+      "sha256": "e8b7a7f9740240712705b463a8c38efbcb9771def2d9dd0c4a97bf10b048c3d3",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "de/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "9c574afffa4eb584678e150f7495e1fa752a5eeb83ea8fa4dc161ec9ad63cf8a",
+      "sha256": "ab52021292b5ae48c02ca418f7e9eccf7b0588f4eb4f41dfcfdbb43f463bc69f",
       "status": 200
     },
     {
@@ -899,7 +899,7 @@
     {
       "url": "https://www.autobridgeexport.com/de/",
       "file": "de/index.html",
-      "sha256": "afc3491cd1ec0ba32b1c2bf1c1acbccc4cb849e98ed593d75943615b672acd76",
+      "sha256": "7a4dbe0832cb695a53ee1665bf6e34a777cec9dd9638f2eaa4eb859158fcd483",
       "status": 200
     },
     {
@@ -941,7 +941,7 @@
     {
       "url": "https://www.autobridgeexport.com/de/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "de/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "ff215fe7f709f79b50c8c1b281712f1d6b53da4045afdf026085378fd0114a0d",
+      "sha256": "ca7c193d5e1a0450cd067ea1c30b4b754b4e5a6c842e7ac33f5af5c1607b1230",
       "status": 200
     },
     {
@@ -1115,25 +1115,25 @@
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin/",
       "file": "de/vehicles/byd-dolphin/index.html",
-      "sha256": "94e59bfb29f35b99162fffafb08c46e21cca617e2af12ef57a99d42519ea6332",
+      "sha256": "bb531686c7ea96fa1e28306f94d174988fdab6a063841688c5bb9d316ffcbfe8",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/byd-dolphin-global-search-2026.html",
       "file": "de/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "6f9e51220595a3f753f6bf7f8b0fb8606430db55189f0bd059602b2c5efad934",
+      "sha256": "64ddb64a21c188e822ca742aac72367ea5c257fd7c7d30963fcf38727c55819d",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "de/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "eaf34c630259b75d15349aa139a8ef7e86483b327436ce90157509c4f0388168",
+      "sha256": "f0b788ddf87210a24f9410ffe9aa089427a37333b0393590c043e046c0c97567",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/chery-tiggo-8-pro-phev/",
       "file": "de/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "8775285d9002c978385af3434e9f354652fb0fc048f7d2f0b9b874cf72366a30",
+      "sha256": "b8516b4f6b0267c764931b313bf345e8a311a8bd45174f35e39ec4add0581928",
       "status": 200
     },
     {
@@ -1145,13 +1145,13 @@
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/mg4-ev/",
       "file": "de/vehicles/mg4-ev/index.html",
-      "sha256": "5b57910ccc9111b351964036ebbc7b1b56b74eb222297a424220a03f0f827825",
+      "sha256": "c6dea2945ac0bba58ea04dbbf14b57179ecd2a1acd74b9b91e86cd2a6aaf37c8",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "de/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "cf047f0d8c7d0e8d8e82815553c3e6da66a427067e2b05fba5a963c5895c72cc",
+      "sha256": "5d33d4cfcc4325e476bdae4f11395ba00db0faa7eaef5562eaa22d0118df97da",
       "status": 200
     },
     {
@@ -1181,13 +1181,13 @@
     {
       "url": "https://www.autobridgeexport.com/es/buyer-guides/export-spec-trap/",
       "file": "es/buyer-guides/export-spec-trap/index.html",
-      "sha256": "262bfc6f44ac94fb72df00ad9ae233d4de0245add05492458914d548cefd8921",
+      "sha256": "ed330d03ddee7820bce6ce21755081b0ee162fb11351f97f02fffb9c05593855",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/buyer-guides/import-documents-checklist/",
       "file": "es/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "d1862d262ba08165b060bc4c9073b6c237202a2bed746bd323b3a9aa93fa5c34",
+      "sha256": "1571b72943afb7ff70d6096a9b934bffe6e687272081130fb639adafe74613e0",
       "status": 200
     },
     {
@@ -1199,19 +1199,19 @@
     {
       "url": "https://www.autobridgeexport.com/es/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "es/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "cfd6a6930c0a8fd0699428e1a4dc8b53ba4765fc17646b927fbcac4ec3161388",
+      "sha256": "edf8212137e6133964bf84918b15403b1d9efd23229d44b75a8bda3fe2e51df6",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/buyer-guides/wltp-vs-cltc/",
       "file": "es/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "1136053237500c01eafa679abd38a37afdd50806cd226d693aa32af6d47cc487",
+      "sha256": "257f2a33df3784ff97c276d3b4826d5265cd1050577203b3fe8f6b4edcaf7df4",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/contact/",
       "file": "es/contact/index.html",
-      "sha256": "001017c1d742ff5e3e9e18ceffbecd1123bd135cfb9ba64600ee6d08d701c322",
+      "sha256": "011f7ded11e76878cc7ad20fd13678499cf655aa4f276ab0c27d614df380787a",
       "status": 200
     },
     {
@@ -1229,13 +1229,13 @@
     {
       "url": "https://www.autobridgeexport.com/es/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "es/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "8843b27a435b30d6ef2de090f479d8c7f4bfbd5b1310ab544788d9029efb7424",
+      "sha256": "5b6f63be29ae17715031815695d511918941526addae822640b6ce832414b442",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "es/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "48e477376ccdab33b8c86a79639e0f200ff158e6da6d297fc4a84422587f80d6",
+      "sha256": "9bb9ead99f93823bf2c58560db9d23e1e04e6515b93409e4df5e81ce2645fbd1",
       "status": 200
     },
     {
@@ -1247,7 +1247,7 @@
     {
       "url": "https://www.autobridgeexport.com/es/",
       "file": "es/index.html",
-      "sha256": "1148ec53583b66626e18811a7ee919d9531c636c5eb76882132e45479c5753fa",
+      "sha256": "0331a76a0ecc5f9cd464a892f9352afe555f1c8aaacbee174bed8845d310813d",
       "status": 200
     },
     {
@@ -1289,7 +1289,7 @@
     {
       "url": "https://www.autobridgeexport.com/es/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "es/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "f4399865eae0813ba222ba75c327fb748edb678c28879b61b492a62458dbd7a4",
+      "sha256": "9f46ee7913917f237cead03f285c92d53becc5b89516d092618a75d9ce01a959",
       "status": 200
     },
     {
@@ -1463,25 +1463,25 @@
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin/",
       "file": "es/vehicles/byd-dolphin/index.html",
-      "sha256": "2679d39f3ade2e356ced8e23913b5586c468576990fca2b06d966c24df05f791",
+      "sha256": "f94224fac0be230924c9d89bfbd54d161ad09d283f8f12d49b02c3838cf97845",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/byd-dolphin-global-search-2026.html",
       "file": "es/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "763cdf926daad497c3c9d6c636d94402e050aed9a8f364ca6af8db8a975e68e8",
+      "sha256": "f8e25a721c5c81adc798839061b9a8cbe072e75b7d1aa3ac9e6d7eb8280bb298",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "es/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "3bfa2aaf87a2e0c726040baedf21c48aeb8100b0bc854a9e2b7a0bda0c736e1f",
+      "sha256": "1ba4bf8e19355328ad6ae1390d01eb7c70697e235c385770eefc333b0702e87e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/chery-tiggo-8-pro-phev/",
       "file": "es/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "4edf24fa455185f45024272fd108c02a5873dd53db0998c028f051ae26734ad4",
+      "sha256": "1891e541858f99a21d78edf029a376ca87f183dfa2469aa4c20ebcd9209e7010",
       "status": 200
     },
     {
@@ -1493,13 +1493,13 @@
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/mg4-ev/",
       "file": "es/vehicles/mg4-ev/index.html",
-      "sha256": "f954428afdde5114eef2fddc4da3246b0f8e99500ee57c253342e581ce4af820",
+      "sha256": "f824d947d658068b5ce1cb4407da3b94009cf4027da3f03cdfd3aa41b6286452",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "es/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "1936182927e0e8cd8fba5ffada92f47572d2e2351d1402f3093e91a4dbe410af",
+      "sha256": "6e3dd3747dd24cc1eb7ad1951e820430cb7b49748e47b80a512d86833fa95cba",
       "status": 200
     },
     {
@@ -1523,13 +1523,13 @@
     {
       "url": "https://www.autobridgeexport.com/fr/buyer-guides/export-spec-trap/",
       "file": "fr/buyer-guides/export-spec-trap/index.html",
-      "sha256": "319cad53bbe56dd37d801f72371425bee93faa2301ed3892e44533a20376a8b0",
+      "sha256": "bc9d10b0e6bd8397ab1eb867e0738b279e59a449cd92d6108fe30c33197090d5",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/buyer-guides/import-documents-checklist/",
       "file": "fr/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "7353a8b4507f43aacc6948415450c8276c5fb07fad1951ec10931db58413c916",
+      "sha256": "1b27c4e21bcc6b4a58cea03cb177017191747da1107610b26032c43fa59e670b",
       "status": 200
     },
     {
@@ -1541,19 +1541,19 @@
     {
       "url": "https://www.autobridgeexport.com/fr/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "fr/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "957274a92baec29865d06b059036f7636f1262892f3952d54beb38d1d4969f38",
+      "sha256": "2cba3fe9433ada64e3bfd026197f499853a6bef2a6d61755bc3c9f327fd474b9",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/buyer-guides/wltp-vs-cltc/",
       "file": "fr/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "25b93fa86e5659883df2c6cfc62f4db822bc50382058440e8961a2c2706d95d9",
+      "sha256": "880c11bc61dfd077b59da1fcbde666e192b419b984f6b74fe83ba76a3524745a",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/contact/",
       "file": "fr/contact/index.html",
-      "sha256": "1a984d578bde72206eec6ef1db205c15daf20e40931f6739d3c5492b93364787",
+      "sha256": "03918141ee8eb22f94945e74bf63cc48ed3315dd9b25fd90c7ae7f0796687605",
       "status": 200
     },
     {
@@ -1571,13 +1571,13 @@
     {
       "url": "https://www.autobridgeexport.com/fr/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "fr/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "08194657ce2cc237729fd7b648cd65dd1713207627e734e4caffca7b0e455f59",
+      "sha256": "cc3828c9051cd063c1c719f96a748ccc642e8c8af8f0b2f8e585595a7f6ad6f9",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "fr/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "dde042dd5209fc2ac39ebc4c9b58dd6006f97a2e8cb4797be186031f6ddfb089",
+      "sha256": "14a98254c534ad32b88ae937db670682d13ca8fdaeca4f451cf4e036a503261c",
       "status": 200
     },
     {
@@ -1589,7 +1589,7 @@
     {
       "url": "https://www.autobridgeexport.com/fr/",
       "file": "fr/index.html",
-      "sha256": "3332aa5515caa24444dc772b85b8639108060e76cf98a94204771422b5cc9742",
+      "sha256": "354584634990ad268c330ef9a36fc428162743782e152af4321a13925f279679",
       "status": 200
     },
     {
@@ -1631,7 +1631,7 @@
     {
       "url": "https://www.autobridgeexport.com/fr/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "fr/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "389f0f0055ce9c4dfd81c3fc47045338e5c52292ed0fd25a5c405df6dc5120b9",
+      "sha256": "3ec61f80116b700f2578d97b2b928e546d012dd8bd7b3d8563fce0605d2f4eb1",
       "status": 200
     },
     {
@@ -1805,25 +1805,25 @@
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin/",
       "file": "fr/vehicles/byd-dolphin/index.html",
-      "sha256": "a3a3ab533598e24483f2397edd0f716b27570382cdc3aae6e9c3b1b594a2ceb9",
+      "sha256": "96af50bdd3b14e918cb4aef0d3e08485abd144c00616aaf1c40f33d25fbb89f3",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/byd-dolphin-global-search-2026.html",
       "file": "fr/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "566fa178818f5dc7407f3785019b8f3ceec91535d777d1039c6c404daac7931c",
+      "sha256": "d1e4513007e6fc39f1cfabb9471bbcc82de9c3a8770e3b24800b6e76e49bf897",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "fr/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "83ae43c902ead0cf0fe6e12caefb498a6c61d5e598bb3ac6be2496a2dc235e69",
+      "sha256": "6c3a42469c5b5b21acabeeabe7f7b6faaecb3327dc0fef8f0649e3a2d02edfb1",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/chery-tiggo-8-pro-phev/",
       "file": "fr/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "724fe358c61646210bc41033731087d443a556763d4d56ef92629940f2d24013",
+      "sha256": "5197193a52cb22c39be033fb210e8cff43fc8daa880d2615a246b16d6acffc44",
       "status": 200
     },
     {
@@ -1835,25 +1835,25 @@
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/mg4-ev/",
       "file": "fr/vehicles/mg4-ev/index.html",
-      "sha256": "ee6c3971ffc498719c726c011cd76ee5d33ed7bac722f391fd72cf42b79ee321",
+      "sha256": "8606f8b25463e32839a69f9a802fbb767172340f9aaba65be7fbdfb0a113e56a",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "fr/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "eeb14102780ec66cf82d5246d98327ab27ea62b6e35b067131f8a98a77909f87",
+      "sha256": "b6c6de4e004e9f9f23a865878a8f10f36f32f03b26fc87654f71ca2da19465d4",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "60236059ce10716d8e039ee540a36cbb1251fda517e2fee20b1bf6eb74c66fd8",
+      "sha256": "8ef9980253a1be2b0272b177752e452c5064ee53a0472467f2f18b3e7d7e722e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "0ce301a31b915831aefeee8e3d8436184a8d54b03079744b0d39634ef20b3dd5",
+      "sha256": "25f06d3dc3a37c3896c2e095684712af9a15da1ae56c55ef2d537fac12a2dc21",
       "status": 200
     },
     {
@@ -1877,13 +1877,13 @@
     {
       "url": "https://www.autobridgeexport.com/id/buyer-guides/export-spec-trap/",
       "file": "id/buyer-guides/export-spec-trap/index.html",
-      "sha256": "8a7acb119462adc5d4f5f47089588610bb8dadae27d0fc51e0feb2b19ca6aea2",
+      "sha256": "069163512fd59ac3a7004354b9db7e452e44ff18c8df07e17d636a389cbd7598",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/buyer-guides/import-documents-checklist/",
       "file": "id/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "e947aaee3bb391a051373f347692988f84a2af7bf938ed559770d69660c78706",
+      "sha256": "192edee162e13ccfbf5839a026ac0d2e4113be50af9a6e488d1a613ab76c6db4",
       "status": 200
     },
     {
@@ -1895,19 +1895,19 @@
     {
       "url": "https://www.autobridgeexport.com/id/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "id/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "5d0fd384fc02327928be4e20bb8047cbf70bf1d1de5fd627aa5811e4375a6452",
+      "sha256": "fd68d7bc5c0e41082625e6604fa06276cd8bc1df5fd8ccd0bba40db79f07ccfa",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/buyer-guides/wltp-vs-cltc/",
       "file": "id/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "d3a36752442c212efe29196127e0e830fd5b26458cbee6ac17852c1672a3b8d9",
+      "sha256": "32247b5ada876d8e537a2e5224fd0eee13cfb19c7acf86e276f7ebed0fb2bf64",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/contact/",
       "file": "id/contact/index.html",
-      "sha256": "f9b4e8bdbc6b5d45e7d5962b14dee6cbccb4f3cfc94237ea079170396cac2828",
+      "sha256": "321f123a829f4d11628fa872db777a18444d79adb0e436baec8bcf9fd25d879a",
       "status": 200
     },
     {
@@ -1925,13 +1925,13 @@
     {
       "url": "https://www.autobridgeexport.com/id/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "id/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "d251117f04802b01d94b38a28df2125976db87643c51509d4563f74ae2d1f362",
+      "sha256": "45696c28db309d9f1de1ee6a1e9235e244bb06daff2ed93a56648fc4e69abf72",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "id/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "3d6a7847a145b34885b01799673189f9f0a851d2a7831a1f76e35ccd1715d439",
+      "sha256": "2bacc5d5b75d97248ea2fa5e212d373fd8453e41075c8f2f9f14aeab0ca90551",
       "status": 200
     },
     {
@@ -1943,7 +1943,7 @@
     {
       "url": "https://www.autobridgeexport.com/id/",
       "file": "id/index.html",
-      "sha256": "abfc0605bad30364958433042cc1c431797c029f661f69e30eb6c5b1defcb79d",
+      "sha256": "522c9aa1e7896fa2c3cf0e0e7d0b5fa65c5f9f88e52d854f33969dd26207c6d3",
       "status": 200
     },
     {
@@ -1985,7 +1985,7 @@
     {
       "url": "https://www.autobridgeexport.com/id/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "id/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "ed4062e84ab7a7821ad8edc6546aa759b3b70d836f5188deaf45b9eb1b0a327b",
+      "sha256": "973481dc70e24dd7001cb3a434248bfa1c0803131b55e9a0cbc83abdb51bce3e",
       "status": 200
     },
     {
@@ -2159,25 +2159,25 @@
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin/",
       "file": "id/vehicles/byd-dolphin/index.html",
-      "sha256": "f739c594905490e776d53f68079e6810f7a6de1919c790ceef7c867640830b1f",
+      "sha256": "7cb5e1006f0bfb4edb5bacde9662681cd3654995ccd1dc006a443f9afd0e96bd",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/byd-dolphin-global-search-2026.html",
       "file": "id/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "326c6c3338f7d840ff8f47a81bed85ae98c1358f4c229e177cd066a50c675a5b",
+      "sha256": "af0f7d5837019002b87db1da4f32a407b0dbd4c8ef1d3c3a786601b2cc6bdf02",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "id/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "55faf268715576c71d088a598e0d270787b190d825b233ac9021fa85904455ea",
+      "sha256": "b3609c859caa9437bd3b11db256e79cf5ed1c71bf8fd9f30fc7a127c0ffc1f21",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/chery-tiggo-8-pro-phev/",
       "file": "id/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "4c97da856aa5ee272940f9d608cccea55b91e8c0ac0c9d36f9b9e2eefa4a5d82",
+      "sha256": "83f4813c500535c001d4183b0a6972422cc94cd1a0d1aa55e9c674216e505b34",
       "status": 200
     },
     {
@@ -2189,13 +2189,13 @@
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/mg4-ev/",
       "file": "id/vehicles/mg4-ev/index.html",
-      "sha256": "a23e16a0c68a1a4cc372f462bb08119fc4f66640065983e5bb265a8926fe19ea",
+      "sha256": "0eff6d0f161a8c4feff997c02f38da851ff97893be9135a1fff05ee4adc92e7d",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "id/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "12c203a1ad483a5a7f5b025ee25ad6f4c4ec72e783716188bfe0ca6bbdcbd159",
+      "sha256": "0eeea7c6f6b18f2a02c91511acf423c8f113c0cd2eed8ccf90ae6c26bcd276c7",
       "status": 200
     },
     {
@@ -2207,7 +2207,7 @@
     {
       "url": "https://www.autobridgeexport.com/",
       "file": "index.html",
-      "sha256": "25ca0c2dc5a71c281d10b34db003463d694690b376a430436ebca6b9b6eaf179",
+      "sha256": "4aba2dfb1458cf16a9bc919b34a697a72a94fa1f2a9acbb7f33b93b3123a9c34",
       "status": 200
     },
     {
@@ -2231,13 +2231,13 @@
     {
       "url": "https://www.autobridgeexport.com/ja/buyer-guides/export-spec-trap/",
       "file": "ja/buyer-guides/export-spec-trap/index.html",
-      "sha256": "452faeaa56d7287a362bc8a3d210a2c583da799da52c7f46519b008217bc4041",
+      "sha256": "46c47ba2e516aa2bed287ef38299cc05c3695007fe9295ff737c0ba0bb504295",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/buyer-guides/import-documents-checklist/",
       "file": "ja/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "6f11b2bea37194040ea5373802ea1ca445b3432e9559d2fa889424520ee52a8a",
+      "sha256": "d5f11517a7eeedaf4337f4f3bc9b23a97427ab4b3ff7ac6d6a5cda61e7ad3ddd",
       "status": 200
     },
     {
@@ -2249,19 +2249,19 @@
     {
       "url": "https://www.autobridgeexport.com/ja/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "ja/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "a40b8a8847d3eafd4a48c0982f016a3fa6d34df00337c19ccc195158963f6c9b",
+      "sha256": "2c39f48becf75d2a6303c4c50d4fe36292ec44788218f8014d7a5aad50eb62e9",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/buyer-guides/wltp-vs-cltc/",
       "file": "ja/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "acc96b1f27c965c138e15735f544f5d2541fabcf50b345a1125648597622ea3c",
+      "sha256": "eea62fc1a8c08506496867adf01f6d34ea6fc2c72c5706ccf70a621f970f5d8a",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/contact/",
       "file": "ja/contact/index.html",
-      "sha256": "3d142337f27c281bbc26f0c36d012d3fc6b90950ee0f996920c9d259dd6fd81e",
+      "sha256": "e7ea993b189a7d7bf7de4ca2ae9dd4a16443851644d303e868011e6d7413186d",
       "status": 200
     },
     {
@@ -2279,13 +2279,13 @@
     {
       "url": "https://www.autobridgeexport.com/ja/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "ja/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "6d2d91d4e4fe7b3ca676f7517467036a9fa55ffa3ce7d2134928355f105e81ae",
+      "sha256": "2960d7a340f7dc03f8e048581b93299376a324108ec5cb839e15c2dc6b739588",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "ja/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "09ae3b10a26a9b20202f1fb8e8301e91c6a0637c4eef928cbd7283757a8f41d1",
+      "sha256": "801e8dfd81aad1b7b0b1893e6929855d46653650089cdfd1940565e63435973c",
       "status": 200
     },
     {
@@ -2297,7 +2297,7 @@
     {
       "url": "https://www.autobridgeexport.com/ja/",
       "file": "ja/index.html",
-      "sha256": "d12a7841d05415df9a0202b57f48261388a01deb974eefb0c22feb2a1c282769",
+      "sha256": "3b23a25c2d5459e2b9a03b230d6c6a8ed58a5949cd4220c0574483deaec45272",
       "status": 200
     },
     {
@@ -2339,7 +2339,7 @@
     {
       "url": "https://www.autobridgeexport.com/ja/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "ja/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "20b1fc8dac5638e7dbdc4f5df2b39154d0bed913b29e842eef1f4e4d4d0212c9",
+      "sha256": "f8e8d261a06c1f291c407642f7062059647f2d153145cebaa38858059d647cb5",
       "status": 200
     },
     {
@@ -2513,25 +2513,25 @@
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin/",
       "file": "ja/vehicles/byd-dolphin/index.html",
-      "sha256": "2d8eba3f5075f560b5acba206e9d46a8fe0f24fe4d40959383f36d84cc0e21eb",
+      "sha256": "b806236a08b9a60051f3265f03c80bc2512434899358fbe60edfaed25aeb56e6",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/byd-dolphin-global-search-2026.html",
       "file": "ja/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "999a560278905a031df282122d1b3af9a0e3b083dd6ee1fd8224840ce3be5cb2",
+      "sha256": "7c02456e81eddd532f7451f42af5872b3a43d20234f3930a191d8315dde86ab2",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "ja/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "7b3412ba20ecfbe606513d92b4354ab43c0aca801d3290193ccf710ba1710eea",
+      "sha256": "c98ee7edd02b3e2220c6fa07fd869f927552b81acc9a90129926e5bb2ae2f590",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/chery-tiggo-8-pro-phev/",
       "file": "ja/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "293efa48eb34630cc89772df769cd4afedc20c8ca9658681e914db3cc823e07d",
+      "sha256": "cf3b7773e1fb8c18b3166a19512188ab6df744cae9ffeff0c7b35c0a107cb094",
       "status": 200
     },
     {
@@ -2543,13 +2543,13 @@
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/mg4-ev/",
       "file": "ja/vehicles/mg4-ev/index.html",
-      "sha256": "bc001920d76ac93998e6775b35f54b2bf17841f2a383f66f7298fd5cd6fe7e0d",
+      "sha256": "f13ad26223fc08963c1cbbc1352d98510e26d69d8218c890d50cf02758618e26",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "ja/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "d0cc25f990d24be418f56b96beba7668820910a97df83003f7d3fe3408cb02f2",
+      "sha256": "f8465d7c12a4454770e8c19beac50648af6745cf125dbd13b3e54bf2998e4994",
       "status": 200
     },
     {
@@ -2573,13 +2573,13 @@
     {
       "url": "https://www.autobridgeexport.com/ko/buyer-guides/export-spec-trap/",
       "file": "ko/buyer-guides/export-spec-trap/index.html",
-      "sha256": "e8c99194b35936f95fc63374fe575288ac04e9e2d58ca3911c2a36d22ac69cbb",
+      "sha256": "580cdd0b945ff80177f9c9d7a17fcb9a28630cdb8d76aa64d9cad65ff6e1c6c0",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/buyer-guides/import-documents-checklist/",
       "file": "ko/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "125186ffc13eb86342732fdef6a7a820d76732181fa55c92419d5160f789a1b5",
+      "sha256": "cb51cc02650fa499744e6605965dd2fa5bd9ca7ffa83d40fce6722f82bacbf35",
       "status": 200
     },
     {
@@ -2591,19 +2591,19 @@
     {
       "url": "https://www.autobridgeexport.com/ko/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "ko/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "c20038eaad9e5e51d995773227f2ba6e30f5a4115f984a81f51a8b770d555d74",
+      "sha256": "ce69ad4c5b9d58fd5d2ab6aeeba2c407be118d2836575c3e2647c040fb3a5db5",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/buyer-guides/wltp-vs-cltc/",
       "file": "ko/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "3c23e2a1ed644509afeeef10f8a4137bd69130d1b5cadea4ef6e7976e1f30e5c",
+      "sha256": "7c61fed64177256b2780707e50778b08d69147124d15ea026be8ccec32765664",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/contact/",
       "file": "ko/contact/index.html",
-      "sha256": "9ab70292a3289289dd1741b542c310e7404f5e400bd4c76c8640865fe70b72b4",
+      "sha256": "a94920cf47614632c28a56a41eb7fcba0f9fb395c00b7a41f67e9c25d9ba6420",
       "status": 200
     },
     {
@@ -2621,13 +2621,13 @@
     {
       "url": "https://www.autobridgeexport.com/ko/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "ko/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "a818b0c9c739f5deb7f45c9aaae227137a73358ea3acd5c51c81e8ffac627d5c",
+      "sha256": "3da73cfd4fc37ac81d131ffd3c487ec99290e01e772014367607abb9cd106663",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "ko/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "91e1ad659bfb24e136ef1d87b88ba7435c9a367740a3fd76bd4a81c3c210e000",
+      "sha256": "0cfb66c07caa949c8e17ea2937c2a47b7dd94586a4edb829cc3910143620458d",
       "status": 200
     },
     {
@@ -2639,7 +2639,7 @@
     {
       "url": "https://www.autobridgeexport.com/ko/",
       "file": "ko/index.html",
-      "sha256": "0e22133e614f23f457028a8412575b5fa88c4766666ffc8e5987b2a1a52c1193",
+      "sha256": "5bc67730f267818584624df85e323aab59a0de0c3030b3c7a54417b1c11a7a1c",
       "status": 200
     },
     {
@@ -2681,7 +2681,7 @@
     {
       "url": "https://www.autobridgeexport.com/ko/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "ko/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "f3291a3a1e131db57d78e5bd735a67793a2a09f6355913aad54aa2c4a924aac8",
+      "sha256": "fba621ccda8159a586e1bbd7c6adbe4710bb4a347638af6ca85d379874fcfc01",
       "status": 200
     },
     {
@@ -2855,25 +2855,25 @@
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin/",
       "file": "ko/vehicles/byd-dolphin/index.html",
-      "sha256": "0310a9ce6d756018d51e0487c4c3cf721a309ce6bac2da6ab08f15f2a2f9d291",
+      "sha256": "88670b152fb2d259d11d6064c3f9beea14df29897f6568e5e8ca66700ffbc633",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/byd-dolphin-global-search-2026.html",
       "file": "ko/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "3aae1b1fc7488a6288bbe4d177b89a68c803b54145f1edd107219b817b80261e",
+      "sha256": "6ec71edf0fb35fb5cfbbabc1ad4f24c2979e88c3a9e2f28fc5e8a217a8479856",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "ko/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "cf7b46872a4712510f2fbc7ec1bc02b04023e0cefac1b23ce83912f11b3d7604",
+      "sha256": "5f7a2dc6d54d96187045d2c138d8e4b6f10f7e590d7d3aa793533f8b9ccbe390",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/chery-tiggo-8-pro-phev/",
       "file": "ko/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "6a448f1615d2daa2f1bdb91631bdd44edba3b4574b799baa0dd5ff6b621fffc6",
+      "sha256": "a0567b87289571588d03f2ce204e7ec6bde5d0d02e51bab7df485e70d5099b36",
       "status": 200
     },
     {
@@ -2885,19 +2885,19 @@
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/mg4-ev/",
       "file": "ko/vehicles/mg4-ev/index.html",
-      "sha256": "a4fd004ddd5b603fb55e82b405d7f6109a6cf47b2f69cfe0e1179c384c6695ee",
+      "sha256": "2a5e5dc80114d83c9f1ed2864d3fda23b95ce97519f5bee84365ef7caf6a73b2",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "ko/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "55483fad335cd919a4d82e23145bce869fc15853b761adc3968e2bfc52b36965",
+      "sha256": "9c208804ebd987dd4d5d26be355d65a96a2fd2a4d191849414d96359beb04b76",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/mg4-ev-europe/",
       "file": "mg4-ev-europe/index.html",
-      "sha256": "cfa2f47f34b9e835d0d965cd69ded094915508443e97e739b5b000fee924eb5b",
+      "sha256": "61b623ee18340bb69cbfb5f9f110deed094a9a2f39b72b716c227f43b4a7a630",
       "status": 200
     },
     {
@@ -2939,7 +2939,7 @@
     {
       "url": "https://www.autobridgeexport.com/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "343b8e5c6415b54cb4f4fe11252f4dad5931c87866bccefdb3efc0b39a2f7490",
+      "sha256": "a2c9642cd24800eb7ff8d8a9375e27816d2f92d7afaa920747f19bf0647bf910",
       "status": 200
     },
     {
@@ -3119,13 +3119,13 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/export-spec-trap/",
       "file": "pt-br/buyer-guides/export-spec-trap/index.html",
-      "sha256": "7d7c067cc111c1ab0a664ada61c8ec908c46625b845c29ede03bde056cda54e0",
+      "sha256": "a7797e6d9252c493ae1df7006f8b9f27aa212b423e0ddc5b40d38c71b0b7faee",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/import-documents-checklist/",
       "file": "pt-br/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "cce522f4259f314854d8a47ef59a1daef9c54505300fa9b10c788cf0694ab948",
+      "sha256": "d962c1ea727a909ea2977cf64033ba1b9d861911501072af69f3a48969886b66",
       "status": 200
     },
     {
@@ -3137,19 +3137,19 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "pt-br/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "2fac93616843f29ee9892ad949ef72815ba8a2e29bb989e4023cc6bedf43f095",
+      "sha256": "33ce61fa8839d6afb8e4251889189abb78d2d31092c2713c04fe38d77e774a58",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/buyer-guides/wltp-vs-cltc/",
       "file": "pt-br/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "cee6c67da99a86a51711bc3d944b8caeb07e5e7c13ac2c4b9eb3447f4590d91e",
+      "sha256": "48e38044438ecc29499f549c2864e397fb3759874e3329a95e4ae86b37dda87c",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/contact/",
       "file": "pt-br/contact/index.html",
-      "sha256": "f7df0b66563a965e1a77bbde55faf48acb676d3bdcd73cb06a0dc05e4b8e24f4",
+      "sha256": "d0699ce7f1656c39f2b48849d14bc94ca50615a4d9a58358b79e67e91abaca6e",
       "status": 200
     },
     {
@@ -3167,13 +3167,13 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "pt-br/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "91fd6f493eaf4227845e5dc53f9716d92d1c0276b165fc47d934c5286b5d2d93",
+      "sha256": "32452842577c6f5a6327e96329e8fb348385045d22554553a697db6709f08c99",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "pt-br/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "bd3aee70a8af08bdaa56bc0c0a38977a6838eb5cd94533715558449d39ab2ee5",
+      "sha256": "06fa6de2ab6afe07365f7f763b29e41d17b9dffe4c950d7bd88c5b04a55fa186",
       "status": 200
     },
     {
@@ -3185,7 +3185,7 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/",
       "file": "pt-br/index.html",
-      "sha256": "1c31d76170116198065bc3fd5815bf8ffee5b12b5b3ce3e93f1f40aacfe1c417",
+      "sha256": "7e4694e910b6dafb5457b99c39701952959338658a4b910d978c82f4215d15c0",
       "status": 200
     },
     {
@@ -3227,7 +3227,7 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "pt-br/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "9ac4acdf5f0b416ebbad411764085bfc1dfa59476179223c10cef3f3b2ae736d",
+      "sha256": "86e39960e2460a5ed7ad4b5a23a1cf32ef5b85109a315f43ec9dc57395d43c91",
       "status": 200
     },
     {
@@ -3401,25 +3401,25 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin/",
       "file": "pt-br/vehicles/byd-dolphin/index.html",
-      "sha256": "19ee3556ca352239b4a0eeea8696306a6897f46b66ca328b03482097c865d817",
+      "sha256": "e6b35d1ca146ec6f246189863c123075ef956e89c819c8a9762de4d4a7e2b24c",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-dolphin-global-search-2026.html",
       "file": "pt-br/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "aa51e7323c4ea9a774c2ccb034c61738ad48766a6be9b1442ad0d1ab2a1c1cf2",
+      "sha256": "11a5743eba90b04a23f7f3b3f8bd9b7ac3d59140c2a801fe39e1353d31a8b3a2",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "pt-br/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "7544aa4aafca074ec6cc0ed80672dc1a9a03a1d5d1086c003ac09aedd9469f55",
+      "sha256": "ba3ccf005e5574354fa2464813c0d205a27f4baddc0cdb44c7722de559d4cb1e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/chery-tiggo-8-pro-phev/",
       "file": "pt-br/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "2f1fcc5858d7fb4279475f8410cec62ef6ec717a7e505f2d4e5b008ca177f267",
+      "sha256": "7c876090c1843eeae167cca1b377cdf3f844a9c57b531ff114eeaef6980d3e9c",
       "status": 200
     },
     {
@@ -3431,13 +3431,13 @@
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/mg4-ev/",
       "file": "pt-br/vehicles/mg4-ev/index.html",
-      "sha256": "ffb9c5149c4f1e593ac061f7e462e673b8dbfeaef7cb4f6d47579f1abfc60cbd",
+      "sha256": "f275581f5c38965249a5c92ae8361d75cf5c4d3b7e1ae2247df955c0e2c4d975",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "pt-br/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "11fe45ab9d0df3a8a76951edcf495f0948100ca0a5334c8c3d0178e45d5a0b9f",
+      "sha256": "45724a5308639df1ee87d5975b2129c99c489ddcf04b4b8107a7f82e8ee357b2",
       "status": 200
     },
     {
@@ -3473,13 +3473,13 @@
     {
       "url": "https://www.autobridgeexport.com/th/buyer-guides/export-spec-trap/",
       "file": "th/buyer-guides/export-spec-trap/index.html",
-      "sha256": "4687173cd4d32621721d9d836b1f701116297f26b0bae9e0790d224ceab7756d",
+      "sha256": "b1b1328b2535a7c3fd643c2459f91cb0e625dbc3c765f2de72f81efbecb38feb",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/buyer-guides/import-documents-checklist/",
       "file": "th/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "59a2aed063b1c36820a48c1e66420924569fb25d746d2f73a3cfb3522882d600",
+      "sha256": "b1c132036682ac233b2d89d3c49b405851a3ae6354ddf5f0292ba86bc2580b95",
       "status": 200
     },
     {
@@ -3491,19 +3491,19 @@
     {
       "url": "https://www.autobridgeexport.com/th/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "th/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "03ba7a3995acdc1133cbead8b8a6240c5a2a781ecc1491cb82dc4fc1d183ca5c",
+      "sha256": "088f05ba5c42cd9bbcf5cc3c869c03a915d7ee16bcd417fc7456f06b6b82ebd1",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/buyer-guides/wltp-vs-cltc/",
       "file": "th/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "0bfaca4eb0a27d80e9b4474b2a49e7cb239e08c6881413e9da0ed52603f5faf2",
+      "sha256": "9429690191862b9b6d0694fbf06692799a99a0318f2d0596456e860ec2a35fb1",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/contact/",
       "file": "th/contact/index.html",
-      "sha256": "f0d41f3b94226aedcf40cf7ff944d6a2ff1ecf2204b829ffc8dac37f53451717",
+      "sha256": "8e3e9ad65d44afd7152ae4ec61268a26aa8ab368e7496a6efa54238da759a62d",
       "status": 200
     },
     {
@@ -3521,13 +3521,13 @@
     {
       "url": "https://www.autobridgeexport.com/th/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "th/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "fe6ee1b39f10327f3faf29edea7c52a4e1bfa69038c6501770b31fe410f239e1",
+      "sha256": "283e341e039c51137b5ae6bc389ed2d929fa99abf859667d3f5a28ebc9ec6808",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "th/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "bed10cf0c988a4ffd85aa6afbdfaca889b43c247d87c101f44ae720ca2dd7bff",
+      "sha256": "5e6a1e27b1548c1c8e39d2d7faad72bd735154db2c0083811f3da35edca06075",
       "status": 200
     },
     {
@@ -3539,7 +3539,7 @@
     {
       "url": "https://www.autobridgeexport.com/th/",
       "file": "th/index.html",
-      "sha256": "db1366f249b838e63c7d0564fc1cdc8d086ddf2878468144b30bc2e7fb40637b",
+      "sha256": "b761f1b6f0d1bb634351af0536b2418b0ef188228ce79744b8b07abecc6e7e94",
       "status": 200
     },
     {
@@ -3581,7 +3581,7 @@
     {
       "url": "https://www.autobridgeexport.com/th/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "th/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "747bebea088329942c0802c4676ecea136b032881e10b05329c9703d78739e54",
+      "sha256": "236262806899bdec13e46ccd5a5e2caa14a23eed9e80e5f0163de42892e33896",
       "status": 200
     },
     {
@@ -3755,25 +3755,25 @@
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin/",
       "file": "th/vehicles/byd-dolphin/index.html",
-      "sha256": "390cadf5b1659c6a4e26731f13bc22912a9f0084866f00b7ce85035928add5d0",
+      "sha256": "63cfbdaa47a92fe4e93d45cda29b160ba765c6cabc8b7778946b416cff44a90e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/byd-dolphin-global-search-2026.html",
       "file": "th/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "325c75814dd2b107384dc65160b71904aeaf718c25c0448700e3b73caa061aa9",
+      "sha256": "4b5d1293c75b48dd5eb14ec3c4725daddd2b4fcd407df88ae11c6bcecd9fa84a",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "th/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "3a219405928f5f8d6672be6dc10a2e1c16dab7660063a3c169613b6ece5d0009",
+      "sha256": "d813a447e17256c09f8de7385da57139a992388ab7edabe24128e89aa2b081fd",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/chery-tiggo-8-pro-phev/",
       "file": "th/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "502b808a8035802a4914694220caf731670f1e34a83a1f6cc84709d600e4a4d6",
+      "sha256": "c95e9697313a529bf8f78a81be03ef91373508350967774427b655889568cba4",
       "status": 200
     },
     {
@@ -3785,37 +3785,37 @@
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/mg4-ev/",
       "file": "th/vehicles/mg4-ev/index.html",
-      "sha256": "836db04277115866916ad81d227163e7d2cdbe24c8eba6268e4c7fcb0b7ed07c",
+      "sha256": "80dfd3576ee995a437650f42471c51142930da5b02ad8df0307248e57e85029a",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "th/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "bc4cce6b7f25cf7fe8127e36a97f02a16a615b9a7144d016f6c1228b5cdce403",
+      "sha256": "bba0dca50a535d6b7d1bcdaace4767fb81b054cef749f74099e49820390dad6e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin/",
       "file": "vehicles/byd-dolphin/index.html",
-      "sha256": "247d5af8a822f1b2d5795c0beb5981abc9d0a75717e78b7b4b760cde1648ce77",
+      "sha256": "4916f5b5a391c2232926668db350b2cb46acbc8dd3eeb2beefd2fd817a22aa60",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vehicles/byd-dolphin-global-search-2026.html",
       "file": "vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "d1a2840981cec197a1bc27fc781b6f959aa66576c564877906107abb3a18a2f4",
+      "sha256": "2a6afae7e1b50cc2db33462a6287cf26587cc8b5d5dcb7f810e863795d942441",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "6b19921f57eb00bb584588ae382fe4b29f67ad001d0f682ccd1cd20e4d5e30d3",
+      "sha256": "7681a2b25c7302ccf1c28c1dee6f6ad3978d2a47f77ffd2b4adbb0a43470b53d",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vehicles/chery-tiggo-8-pro-phev/",
       "file": "vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "9dbc108e19fe8c0da5ea0560aa19f3ba4a6f9623121d906d9ea8b194cf181612",
+      "sha256": "3782c15885eb00c8bfe98789eecbb1a6690e0a6e1fccbd5daa8c9e90aa4fc674",
       "status": 200
     },
     {
@@ -3827,13 +3827,13 @@
     {
       "url": "https://www.autobridgeexport.com/vehicles/mg4-ev/",
       "file": "vehicles/mg4-ev/index.html",
-      "sha256": "f1c9aaed35b52b371bd26ad1c8c36053d454ad39d71175e8d8357789914f19e5",
+      "sha256": "d50c5832e244ed099b2f7b7759476ac59cf6b19103f4637e7651267f5d77473e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "2b1d0b61ab5fa217df27596884910223e6fd8bdf4e9d5e7bc07cdeb43dfa8881",
+      "sha256": "b19871b87fd091457d916c579ad2ee2e502a99fc9487e1b7a56e980198d60d6f",
       "status": 200
     },
     {
@@ -3857,13 +3857,13 @@
     {
       "url": "https://www.autobridgeexport.com/vi/buyer-guides/export-spec-trap/",
       "file": "vi/buyer-guides/export-spec-trap/index.html",
-      "sha256": "f29ab3043c74d7d14357570ce5e81ad36cb8650304be0b1e12c9d07ee0040c95",
+      "sha256": "1bfb1ad64cba00dbd17c67d777996048b8cef2e8c9461fd950e933bf3cbdf73e",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/buyer-guides/import-documents-checklist/",
       "file": "vi/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "3f5c905d0cdeaaf8017edf82d924540a5059e4f18e15348f58aac9f4d78ad341",
+      "sha256": "a7356ba8037f0d13cd1ffb45c53caa8e6a4c19ca9e780d6d7eb3778ed3ee65b8",
       "status": 200
     },
     {
@@ -3875,19 +3875,19 @@
     {
       "url": "https://www.autobridgeexport.com/vi/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "vi/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "0e1f93dfa61900105c3b446a34ec1c0943b70cb83d320683f37900ae6ae5692e",
+      "sha256": "a818045d147ffd069ff6efb35294424236f1cc8b2c138029e9c33a9a6c8641d1",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/buyer-guides/wltp-vs-cltc/",
       "file": "vi/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "808960609bff0a371c9e6d638a7de9610abbc7cc84cdb278086768e322a5911b",
+      "sha256": "db9366c999a081ff02ad5d673e6abfefa845a91cbf5ee06ed6f6a2e9cd4651ae",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/contact/",
       "file": "vi/contact/index.html",
-      "sha256": "94f8dc19766c535f4bdb3e4a8010e1d5d5cb7b62cb37b7325e316be4b361b5bd",
+      "sha256": "82e7c361e0e1a78ee0d64baa7dd8066ea26d2eb472d010db4166a6db42711c08",
       "status": 200
     },
     {
@@ -3905,13 +3905,13 @@
     {
       "url": "https://www.autobridgeexport.com/vi/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "vi/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "02b4845779453605996f843b98c210612ee68fdf40b0b33b448a46d31abc207a",
+      "sha256": "e83ca543412fc0a6f2d96b8cb0d2adbd25b356a0075ac8bbfef3b732a0718322",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "vi/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "ecccdb6247668d64b7015a1f06fd5b89b34067738fa3bdc7be6514eac08b05b3",
+      "sha256": "d1f0fb579dc0dd6f32dc16f1045b13d6eed9ee6395013c09b3e371831d571812",
       "status": 200
     },
     {
@@ -3923,7 +3923,7 @@
     {
       "url": "https://www.autobridgeexport.com/vi/",
       "file": "vi/index.html",
-      "sha256": "3f8d35f63b3608352e92a280c4253e51b53fce5b0d070476d4c12471cfaeb631",
+      "sha256": "7ab39c4a276b75b1b0d45d7564fccfa3e838012b93ecd8e2e99c1abf21e01ad9",
       "status": 200
     },
     {
@@ -3965,7 +3965,7 @@
     {
       "url": "https://www.autobridgeexport.com/vi/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "vi/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "5068748ad2c0483ce0037b2da7487909870cf82e186e7bee20c0094a3f3eb463",
+      "sha256": "ddf1119d3a106b46604db2f9dd031716750ea751babc0db58a636834bd4802aa",
       "status": 200
     },
     {
@@ -4139,25 +4139,25 @@
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin/",
       "file": "vi/vehicles/byd-dolphin/index.html",
-      "sha256": "9cdc6a9ba43e2bd7b4cfa4490f58bcdd1d945fefea0aa668b51651f156e2209e",
+      "sha256": "a47339f5d1954283d3227b5cc47f554b46ea50bf274056dc51b666a527f38686",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/byd-dolphin-global-search-2026.html",
       "file": "vi/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "4308a77d273c01d278c17c33b653aaa6dab9f6a72c08f3fb2f54e96587fe60ac",
+      "sha256": "4641aadfaaf2cee88bb22c092b2663898417caa0677040229b19bfabc351275f",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "vi/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "a0c15e601d34fe2e5badb2c86b5f480bbabbda764691975a520da898ad036775",
+      "sha256": "c5c67c2127f065e273286025095f16364c872fec7000e7c48bb27ffafb6cc1cc",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/chery-tiggo-8-pro-phev/",
       "file": "vi/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "0256d2de6f7bfe3833cdffb4f9a9c8da8addf8e4b0da0bb45d603afe64c9133f",
+      "sha256": "8c20c0016ca2a46adcff754e2e89df727ddc39b90272da9cfd59a9577c8c535d",
       "status": 200
     },
     {
@@ -4169,13 +4169,13 @@
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/mg4-ev/",
       "file": "vi/vehicles/mg4-ev/index.html",
-      "sha256": "15b8d3c3c9409f58533c2a5a9c5a7f94a6545f614666dbb00278882009f08e8b",
+      "sha256": "3653ba912fc07fdb7232836088577f3fe0d942b291d5ee5bc9294e3041d19c2c",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "vi/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "794b358b1f7de74b28a781aa74281985809fe84640f7705834ef3a173fe08f12",
+      "sha256": "89a1d40c529452f2c33d668465aace7a4075eedb9b75e33f1c4663b3171a55e2",
       "status": 200
     },
     {
@@ -4199,13 +4199,13 @@
     {
       "url": "https://www.autobridgeexport.com/zh/buyer-guides/export-spec-trap/",
       "file": "zh/buyer-guides/export-spec-trap/index.html",
-      "sha256": "cbd2542610693861d369d3d7076d1f0c5e68dca4c4a1eac918261ce146c7c082",
+      "sha256": "5b6d9176fc6dc8e3f40b031c395755df21bb579a849819abeeb9a14c04ec7d33",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/buyer-guides/import-documents-checklist/",
       "file": "zh/buyer-guides/import-documents-checklist/index.html",
-      "sha256": "0fc8cb0a870b28888a6fe66a53605ac83714ba0a80ba950a78c2bc12ca56a521",
+      "sha256": "b38f002824140e6ea706223c532f36a8f48991a9637ac768e5b8526f83278cbb",
       "status": 200
     },
     {
@@ -4217,19 +4217,19 @@
     {
       "url": "https://www.autobridgeexport.com/zh/buyer-guides/used-ev-battery-passport-what-buyers-can-check/",
       "file": "zh/buyer-guides/used-ev-battery-passport-what-buyers-can-check/index.html",
-      "sha256": "07d67248afce9866cfc676df66b056ed7d24f2f56408123e5d6fb286ed45d0c4",
+      "sha256": "28035194bdec3c5c30ad825a7e6afcf8612c9ffd9eadf13b9c7aadb3d2a14c1c",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/buyer-guides/wltp-vs-cltc/",
       "file": "zh/buyer-guides/wltp-vs-cltc/index.html",
-      "sha256": "feff4aa858de12768e559d985006bb247ac90aca20cae6705e42804a7e6dbca5",
+      "sha256": "f859799b42f2636ce80f6e97d53c8779eb16458f1275e7a76226d3fb4dba9e77",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/contact/",
       "file": "zh/contact/index.html",
-      "sha256": "18cf03b7501f7b6411613936f4cd8aad8d5aeac62c576556c88ade2d3865a7be",
+      "sha256": "ef74eb44674c7b148dfb46931f906b80de531deea08d62b4223c373ccc485b22",
       "status": 200
     },
     {
@@ -4247,13 +4247,13 @@
     {
       "url": "https://www.autobridgeexport.com/zh/guides/france-ev-subsidy-tvv-ademe-list-check.html",
       "file": "zh/guides/france-ev-subsidy-tvv-ademe-list-check.html",
-      "sha256": "1d17ae2f1098d3f4be713c738b86c73dc7c9855f71dd02e8911da26adc4f3310",
+      "sha256": "8ade4dd1e26a55ac94e8cd34b9e6168a8830a5647a58358a3ff0963d42490bc1",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/guides/nsw-apartment-ev-charging-before-deposit.html",
       "file": "zh/guides/nsw-apartment-ev-charging-before-deposit.html",
-      "sha256": "7971f1aed7324ff38722543f33084f79f37d1519b15cc2dba36755c0befcc0bd",
+      "sha256": "b9978b4626cfd6b19d023f05f4afae0c7d5b6fdfec63adf4661e68a9365974f7",
       "status": 200
     },
     {
@@ -4265,7 +4265,7 @@
     {
       "url": "https://www.autobridgeexport.com/zh/",
       "file": "zh/index.html",
-      "sha256": "a53c9cf61bc8fd718f37e0be5d0a7d39b2b86ec3c7a087beaa702dae959cb90d",
+      "sha256": "16e5dae6fd4f01ee83a1b6f737a190980365eb322b1f2bc556fdf0e4dcbafd77",
       "status": 200
     },
     {
@@ -4307,7 +4307,7 @@
     {
       "url": "https://www.autobridgeexport.com/zh/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/",
       "file": "zh/news/eu-cvd-chinese-bev-2026-duty-or-undertaking/index.html",
-      "sha256": "dec3380070b9cff586c549e33572675254a1b499735d5569a133fc6ade6b38f8",
+      "sha256": "f9af58c3ce8a56494578d8e46433787e5ff9ca30b49c348d019c5416cb0a0807",
       "status": 200
     },
     {
@@ -4481,25 +4481,25 @@
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin/",
       "file": "zh/vehicles/byd-dolphin/index.html",
-      "sha256": "4ad3f694d8c1757f139accff2a90cb38b355ee165ecd419f037c7af6e38f5f52",
+      "sha256": "fd17961a3c94b49209a5990d4d7d6a6a757a156534a9395f781c72d73a4f02ad",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/byd-dolphin-global-search-2026.html",
       "file": "zh/vehicles/byd-dolphin-global-search-2026.html",
-      "sha256": "62afce4a526cff8c8b60b5351dcb293f76bf30e0569340ddcee2df6018443e37",
+      "sha256": "dfbb153e7f87387a2ec6641801be2969fa31872a6ad7e34c0feb8904bbb5b6bd",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/",
       "file": "zh/vehicles/byd-seal-u-dm-i-uk-trim-electric-range/index.html",
-      "sha256": "33576bd8e8adb4a170c15c64057cf154bca3d7da372e752abc5b6488326fa4a9",
+      "sha256": "7cd5b3109096c04ed28406fa87d046548fe0a74439bebbb15842e32b01177491",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/chery-tiggo-8-pro-phev/",
       "file": "zh/vehicles/chery-tiggo-8-pro-phev/index.html",
-      "sha256": "5ec6f62745e70e9a99b0db2da1e488a51d77a593e62b72d9d0b743d6d30449dc",
+      "sha256": "753e584ebe353f9909a542644262993498f5e5e504592df1b8a07b09ee697706",
       "status": 200
     },
     {
@@ -4511,13 +4511,13 @@
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/mg4-ev/",
       "file": "zh/vehicles/mg4-ev/index.html",
-      "sha256": "4ca91cb90ddcf78cf49ddd66da428eae99c71f7aea975263fc4281715a28bbbc",
+      "sha256": "6c95a078f1aff3ca24b82aa3799548bf6b7a724cf1d122cbcc6e3a6cae5f66cb",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
       "file": "zh/vehicles/xpeng-g6-uk-rwd-standard-vs-long-range.html",
-      "sha256": "8ac1fb32462cdcb39c49aadda6d4b3e559759d861e2c12630f3bad8e3e8df86f",
+      "sha256": "77cf192c4e0e52c72fa3f9f9e60d31c020d92eaddb3de348d4f7cba9fe0b72f7",
       "status": 200
     },
     {
@@ -4541,7 +4541,7 @@
     {
       "url": "https://www.autobridgeexport.com/wordpress-preview.html",
       "file": "wordpress-preview.html",
-      "sha256": "599f63a4c7559f65bb3227bc5e9a67af62ea18649518575d89ba22301693ae02",
+      "sha256": "2d7cb80a6c1a8b80918a38c1ea12add7194af417a08ef95baf8335b5b2000775",
       "status": "notice"
     }
   ]
