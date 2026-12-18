@@ -1,0 +1,156 @@
+{
+  "en": {
+    "prefix": "Photo:",
+    "prefix_sep": " ",
+    "button_label": "Image credit",
+    "notes": {
+      "crop": "Cropped and resized",
+      "crop-1200": "Cropped and resized to 1200×750",
+      "crop-169": "Cropped to 16:9, resized to 1600×900"
+    }
+  },
+  "ar": {
+    "prefix": "الصورة:",
+    "prefix_sep": " ",
+    "button_label": "إسناد الصورة",
+    "notes": {
+      "crop": "تم القص وإعادة التحجيم",
+      "crop-1200": "تم القص وإعادة التحجيم إلى 1200×750",
+      "crop-169": "تم القص إلى 16:9 وإعادة التحجيم إلى 1600×900"
+    }
+  },
+  "de": {
+    "prefix": "Foto:",
+    "prefix_sep": " ",
+    "button_label": "Bildnennung",
+    "notes": {
+      "crop": "Zugeschnitten und verkleinert",
+      "crop-1200": "Zugeschnitten und auf 1200×750 verkleinert",
+      "crop-169": "Auf 16:9 beschnitten, auf 1600×900 verkleinert"
+    }
+  },
+  "es": {
+    "prefix": "Fotografía:",
+    "prefix_sep": " ",
+    "button_label": "Crédito de la imagen",
+    "notes": {
+      "crop": "Recortada y redimensionada",
+      "crop-1200": "Recortada y redimensionada a 1200×750",
+      "crop-169": "Recortada a 16:9, redimensionada a 1600×900"
+    }
+  },
+  "fr": {
+    "prefix": "Photo :",
+    "prefix_sep": " ",
+    "button_label": "Crédit photo",
+    "notes": {
+      "crop": "Rognée et redimensionnée",
+      "crop-1200": "Rognée et redimensionnée en 1200×750",
+      "crop-169": "Rognée en 16:9, redimensionnée en 1600×900"
+    }
+  },
+  "id": {
+    "prefix": "Foto:",
+    "prefix_sep": " ",
+    "button_label": "Kredit foto",
+    "notes": {
+      "crop": "Dipotong dan diubah ukuran",
+      "crop-1200": "Dipotong dan diubah ukuran ke 1200×750",
+      "crop-169": "Dipotong 16:9, diubah ukuran ke 1600×900"
+    }
+  },
+  "ja": {
+    "prefix": "写真：",
+    "prefix_sep": "",
+    "button_label": "写真の帰属",
+    "notes": {
+      "crop": "トリミング・リサイズ",
+      "crop-1200": "1200×750 にトリミング・リサイズ",
+      "crop-169": "16:9 にトリミング、1600×900 にリサイズ"
+    }
+  },
+  "ko": {
+    "prefix": "사진:",
+    "prefix_sep": " ",
+    "button_label": "사진 출처",
+    "notes": {
+      "crop": "크롭 및 크기 조정",
+      "crop-1200": "1200×750으로 크롭·조정",
+      "crop-169": "16:9로 크롭, 1600×900으로 조정"
+    }
+  },
+  "pt-br": {
+    "prefix": "Foto:",
+    "prefix_sep": " ",
+    "button_label": "Crédito da imagem",
+    "notes": {
+      "crop": "Recortada e redimensionada",
+      "crop-1200": "Recortada e redimensionada para 1200×750",
+      "crop-169": "Recortada para 16:9, redimensionada para 1600×900"
+    }
+  },
+  "th": {
+    "prefix": "ภาพ:",
+    "prefix_sep": " ",
+    "button_label": "เครดิตภาพ",
+    "notes": {
+      "crop": "ตัดและปรับขนาด",
+      "crop-1200": "ตัดและปรับขนาดเป็น 1200×750",
+      "crop-169": "ตัดเป็น 16:9 ปรับขนาดเป็น 1600×900"
+    }
+  },
+  "vi": {
+    "prefix": "Ảnh:",
+    "prefix_sep": " ",
+    "button_label": "Nguồn ảnh",
+    "notes": {
+      "crop": "Cắt và đổi kích thước",
+      "crop-1200": "Cắt và đổi kích thước thành 1200×750",
+      "crop-169": "Cắt về 16:9, đổi kích thước thành 1600×900"
+    }
+  },
+  "zh-cn": {
+    "prefix": "图：",
+    "prefix_sep": "",
+    "button_label": "图片署名",
+    "notes": {
+      "crop": "已裁剪并缩放",
+      "crop-1200": "裁剪并缩放至 1200×750",
+      "crop-169": "裁为 16:9，缩放至 1600×900"
+    }
+  },
+  "records": {
+    "https://commons.wikimedia.org/wiki/File:BYD_Dolphin_(Global_version)_IMG_9507.jpg": {
+      "author": "Alexander-93",
+      "note_variant": "crop-1200"
+    },
+    "https://commons.wikimedia.org/wiki/File:MG4_Electric_%E2%80%93_f_21042025.jpg": {
+      "author": "M 93",
+      "note_variant": "crop-169"
+    },
+    "https://commons.wikimedia.org/wiki/File:BYD_EXPLORER_NO_1_7024.jpg": {
+      "author": "Ein Dahmer",
+      "note_variant": "crop"
+    },
+    "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_8_Pro_PHEV_002.jpg": {
+      "author": "JustAnotherCarDesigner",
+      "note_variant": "crop"
+    },
+    "https://commons.wikimedia.org/wiki/File:Birgunj_Customs_Office_(Dry_Port).jpg": {
+      "author": "Saddam Hussain Ansari (Saddam19)",
+      "note_variant": "crop-1200"
+    },
+    "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg": {
+      "author": "Mariordo (Mario Roberto Duran Ortiz)",
+      "note_variant": "crop"
+    },
+    "https://commons.wikimedia.org/wiki/File:Car_carrier_GLOVIS_SIGMA_au_port_(2).jpg": {
+      "author": "Farid mernissi",
+      "note_variant": "crop-1200"
+    },
+    "https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg": {
+      "author": "Alexander Migl",
+      "note_variant": "crop"
+    }
+  }
+}
