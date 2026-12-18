@@ -1,7 +1,7 @@
 {
   "preview": "AutoBridge R20 clean WordPress static snapshot",
   "candidate": "r20-k19-20261218k19c",
-  "candidate_zip_sha256": "4d0db5f1e2e42989f39cc845bf7c3cd28ee74c48437409c8454aa0f88d89b650",
+  "candidate_zip_sha256": "2ae01ff57a4767e792a78c8f2a5d188eb600ccd7c63850612ff3104488e98546",
   "candidate_commit": "",
   "snapshot_dir": "r20-k19-20261218k19c",
   "publish_prefix": "/autobridge-wp-r20-preview/r20-k19-20261218k19c",
@@ -774,73 +774,73 @@
     {
       "url": "https://www.autobridgeexport.com/",
       "file": "index.html",
-      "sha256": "ffc014a31a55b7b8546fcb8416b983cd44bfca4179ee5a7e188e271fc65aaef2",
+      "sha256": "5939f223b53b34c209fc8b809530ee46285a3f3ea82f1802dee54e20b81f60a7",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ar/",
       "file": "ar/index.html",
-      "sha256": "2f6a15faf60177ffa4e75a0a12e6e63d961a54c3893075ec143fb668cc115911",
+      "sha256": "aa451c9894fcfe32d5f012b763d9d0fa5cda499ec84f07a771f861fe58f3d693",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/de/",
       "file": "de/index.html",
-      "sha256": "4a48e60cca4b8d440a47e8713c4ad8806d43233ef7402ff66437cc25d70b2197",
+      "sha256": "3b0db420e631c10e78edf9fb9fdaec2941e932d6c8ce7ef316d1f5c9173fdcde",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/es/",
       "file": "es/index.html",
-      "sha256": "6c099bf2592fa3c34a6f22e3930056229d36ad1ddc6069e4ac082e6510109217",
+      "sha256": "16f477714caffaa4217a590a18bc10cb2d7e91b00717bdde2b225be220c91283",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/fr/",
       "file": "fr/index.html",
-      "sha256": "33ebad2bc7b4841ea93d87c8112a216804ff78ab6ace818066f00c34c43ec6db",
+      "sha256": "8def19931f410017dbb4ab61573dc2e67c4b496996bedd385c001fe4651bec65",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/id/",
       "file": "id/index.html",
-      "sha256": "f7799d3c6f3de7e83c88eafeda572363f416a6c3bcfc5da3323ba7a00b2be578",
+      "sha256": "ee4e811eaeaa4eebbf5eecd12e1579697354d8314f273b0f51bfd292be94aea6",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ja/",
       "file": "ja/index.html",
-      "sha256": "5e0bc2dad7075dca653fe07adb23a44fbf78205a320dfc7ba083729e1b7ce01e",
+      "sha256": "038509e5537391fedaf76102c3ec456fe586ec8182a8b8191e5929cc03159c57",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/ko/",
       "file": "ko/index.html",
-      "sha256": "4655a046bec91122d1363370cc209163a9c6e31fa6b877a7bc7b801c7ec1e3cf",
+      "sha256": "8938be49e3f3a13b82cfa63bbef2551def122d1ad60e1f125efa177b70b1082f",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/pt-br/",
       "file": "pt-br/index.html",
-      "sha256": "e93ed90c51689ec57bd6f2f94844c74bc64752872e737f62881b7aa1d09d9bd3",
+      "sha256": "37b99ac841f2257781ba120c2a2a6936b0f0efb2103f1dca039f5291390b949d",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/th/",
       "file": "th/index.html",
-      "sha256": "1294c4fd1aa86d9332d78f036a3ce4534764cee5224d660f9e6828db77615000",
+      "sha256": "d6c3bb54219a636e1870668244537bd99d8198963025c86f20dcb292ab22ed2c",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/vi/",
       "file": "vi/index.html",
-      "sha256": "aebd43466176b6ad53e33bd344776d5e0636e0d16a5b54c637a44e27b4edf547",
+      "sha256": "28df09f70dfb148b06fd6d77936ed9d56dea43047c921e45291725dd20e9d37a",
       "status": 200
     },
     {
       "url": "https://www.autobridgeexport.com/zh/",
       "file": "zh/index.html",
-      "sha256": "1f3c2defbe940084aa6d67867f1413a6a3be89e97758e769c009ac4b53ee5fc4",
+      "sha256": "c385511cf9787b2d1844042d6fd992446cb7d628a6076cabdb1492761bb0d06f",
       "status": 200
     },
     {
@@ -4974,7 +4974,7 @@
     {
       "url": "https://www.autobridgeexport.com/wordpress-preview.html",
       "file": "wordpress-preview.html",
-      "sha256": "fc2f780efa69090eb1bb57ccb154033d845a6276dfd05daf5672b6f3aa14c1b5",
+      "sha256": "ac98e9f72dd3e1522388470baaf35ab565d74964427e45ad1e318c1e69abe7a6",
       "status": "notice"
     }
   ]
