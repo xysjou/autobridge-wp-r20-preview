@@ -1,7 +1,7 @@
 {
   "preview": "AutoBridge R20 clean WordPress static snapshot",
   "candidate": "r20-k19-20261220k19f",
-  "candidate_zip_sha256": "6175e29368ba68c8950a4da26d9aeb492b611f8269fd65433d465e74ec9a4baf",
+  "candidate_zip_sha256": "d98afe4b21abbb0231e4b365c95a74744968a00027d2ebb59a9df70de0e85e21",
   "candidate_commit": "",
   "snapshot_dir": "r20-k19-20261220k19f",
   "publish_prefix": "/autobridge-wp-r20-preview/r20-k19-20261220k19f",
