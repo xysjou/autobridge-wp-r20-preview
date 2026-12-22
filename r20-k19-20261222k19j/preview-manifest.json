@@ -9,7 +9,7 @@
   "page_manifest_sha256": "44ec42f5d32f908f87a14067a9b1d673013652ab51205865c386a7ae8403284e",
   "page_manifest_private_location": "private evidence archive (not served on the preview host): docs/r20-k19-launch-005/page-manifest.csv in xysjou/autobridge-drive-ops; the preview host returns 404 by design",
   "baseline_sha256": "d98afe4b21abbb0231e4b365c95a74744968a00027d2ebb59a9df70de0e85e21",
-  "reference_commit": "fb0e74d837009b99bce9b1d20b32f8ed37a766ca",
+  "reference_commit": "305452589f036950c5b961ff33784c3a275479d7",
   "agents_commit": "c0ec296dccf927c727937d9e55941347fb385108",
   "formal_urls": 697,
   "generated_pages": 701,
@@ -4974,8 +4974,12 @@
     {
       "url": "https://www.autobridgeexport.com/wordpress-preview.html",
       "file": "wordpress-preview.html",
-      "sha256": "f675285a46183e75b9b3bb6ef89a4204f4a8a6232bc5985938dafd44d517ded5",
+      "sha256": "837df1c363fabee4e2d8b64b5abc0a3f36d3a2aae13225ee6892a6f8738ea68c",
       "status": "notice"
     }
-  ]
+  ],
+  "reference_repository": "xysjou/xysjou.github.io",
+  "ops_commit": "fb0e74d837009b99bce9b1d20b32f8ed37a766ca",
+  "ops_repository": "xysjou/autobridge-drive-ops",
+  "stage": "ISOLATED_TEST_ONLY"
 }
